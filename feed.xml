@@ -6,8 +6,16 @@
   <atom:link href="https://earningmoneyonline.co.uk/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical UK money guides with real figures, honest maths and named sources. Make money, save money, side hustles, careers and buying decisions.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 27 Nov 2026 07:10:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:11:07 GMT</lastBuildDate>
   <ttl>1440</ttl>
+  <item>
+    <title></title>
+    <link>https://earningmoneyonline.co.uk/articles/paternity-leave-and-pay-194-32-what-you-get-uk.html</link>
+    <guid isPermaLink="true">https://earningmoneyonline.co.uk/articles/paternity-leave-and-pay-194-32-what-you-get-uk.html</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+    <category>Work &amp; Career</category>
+    <description>Paternity leave is 2 weeks from day one, but pay needs 26 weeks of service. It is £194.32 a week or 90% of earnings, so two weeks pays £388.64 at most.</description>
+  </item>
   <item>
     <title>Energy price cap £2,166 from 1 January: what the 26% rise costs you</title>
     <link>https://earningmoneyonline.co.uk/articles/energy-price-cap-january-2027-2166-what-the-26-percent-rise-costs-uk.html</link>
@@ -239,14 +247,6 @@
     <pubDate>Sun, 15 Nov 2026 07:00:00 +0000</pubDate>
     <category>AI Tools</category>
     <description>Prolific&#x27;s floor is £6 an hour and it recommends £9. AI annotation sites quote $15 to $150+ in dollars. What UK workers really earn, tax and scams.</description>
-  </item>
-  <item>
-    <title>Black Friday 2026 Fake Discounts: How To Check A Real Deal</title>
-    <link>https://earningmoneyonline.co.uk/articles/black-friday-2026-fake-discounts-how-to-check-uk.html</link>
-    <guid isPermaLink="true">https://earningmoneyonline.co.uk/articles/black-friday-2026-fake-discounts-how-to-check-uk.html</guid>
-    <pubDate>Sun, 15 Nov 2026 07:00:00 +0000</pubDate>
-    <category>Save Money</category>
-    <description>Black Friday is 27 November 2026. Which? found 83% of tracked deals were the same price or cheaper at other times. How to check a was price in five minutes.</description>
   </item>
 </channel>
 </rss>
