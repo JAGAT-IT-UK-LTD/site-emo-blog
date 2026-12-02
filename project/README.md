@@ -91,6 +91,8 @@ Claude Code, GitHub Copilot; last push 2026-10-15
 
 2026-12-01, Claude scheduled task emo-nightly-improve: 10 more articles improved and fact checked (driving instructor cost, electric heater vs central heating, email list cost, flexible working request, fridge freezer replace, Google core update 2026, heated airer vs tumble dryer, Help to Save, HMRC P800, iPhone 18 vs iPhone 17). Queue: 150 of 456 done.
 
+2026-12-02, Claude scheduled task emo-nightly-improve: 10 more articles improved and fact checked (loft insulation payback, Premium Bonds vs savings, redundancy pay, savings interest tax, State Pension April 2027, Statutory Sick Pay, student maintenance loan, TikTok Shop affiliate, Warm Home Discount, water meter). Queue: 160 of 456 done.
+
 2026-11-15, Claude Opus 5.5: 10 trending articles (money tricks and new kinds of income) published on R's ask, cash ISA article rewritten (the £12,000 cut was scrapped), three water articles corrected, three out of date articles moved to the front of the improve queue.
 
 2026-11-15 later, Claude Opus 5.5: calculators page, UK money dates page, one line footer on every page (full company details on Contact, Terms, Privacy), llms.txt, robots.txt keeps repo files out of search.
