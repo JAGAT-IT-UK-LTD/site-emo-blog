@@ -1,0 +1,187 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "EarningMoneyOnline home" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [aria-hidden] [ref=e5]:
+          - generic [ref=e8]: £
+        - generic [ref=e9]: EarningMoneyOnline
+      - navigation "Categories" [ref=e10]:
+        - link "Save Money" [ref=e11] [cursor=pointer]:
+          - /url: /categories/save-money.html
+        - link "Make Money" [ref=e12] [cursor=pointer]:
+          - /url: /categories/make-money.html
+        - link "Side Hustles" [ref=e13] [cursor=pointer]:
+          - /url: /categories/side-hustles.html
+        - link "Work & Career" [ref=e14] [cursor=pointer]:
+          - /url: /categories/work-career.html
+        - link "Tools & Reviews" [ref=e15] [cursor=pointer]:
+          - /url: /categories/tools-reviews.html
+        - link "UK Update" [ref=e16] [cursor=pointer]:
+          - /url: /categories/uk-update.html
+        - link "Affiliate" [ref=e17] [cursor=pointer]:
+          - /url: /categories/affiliate-marketing.html
+        - link "AI Tools" [ref=e18] [cursor=pointer]:
+          - /url: /categories/ai-tools.html
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - paragraph [ref=e22]: UK money guides
+      - heading "Make more. Spend less." [level=1] [ref=e23]: Make more.Spend less.
+      - paragraph [ref=e24]: 485 UK money guides. Real numbers, checked against GOV.UK and Ofgem.
+      - generic [ref=e25]:
+        - img "A coin above a rising savings line" [ref=e26]:
+          - generic [ref=e31]: £
+        - link "£1,723 Energy price cap" [ref=e35] [cursor=pointer]:
+          - /url: /articles/energy-price-cap-october-2026.html
+          - generic [ref=e36]: £1,723
+          - text: Energy price cap
+        - link "£252 Marriage Allowance" [ref=e37] [cursor=pointer]:
+          - /url: /articles/marriage-allowance-252-a-year-who-can-claim-uk.html
+          - generic [ref=e38]: £252
+          - text: Marriage Allowance
+        - link "£150 Warm Home Discount" [ref=e39] [cursor=pointer]:
+          - /url: /articles/warm-home-discount-150-who-gets-it-automatically-uk.html
+          - generic [ref=e40]: £150
+          - text: Warm Home Discount
+      - search [ref=e41]:
+        - generic [ref=e45]: Search guides
+        - combobox "Search guides" [ref=e46]
+        - generic [aria-hidden] [ref=e47]: /
+      - paragraph [ref=e48]:
+        - text: "Popular:"
+        - link "price cap" [ref=e49] [cursor=pointer]:
+          - /url: /articles/energy-price-cap-october-2026.html
+        - text: ·
+        - link "side hustle tax" [ref=e50] [cursor=pointer]:
+          - /url: /articles/side-hustle-tax-rules-uk.html
+        - text: ·
+        - link "Marriage Allowance" [ref=e51] [cursor=pointer]:
+          - /url: /articles/marriage-allowance-252-a-year-who-can-claim-uk.html
+    - generic [ref=e53]:
+      - heading "Pick a topic" [level=2] [ref=e54]
+      - paragraph [ref=e55]: Eight shelves. Every guide is on one.
+      - generic [ref=e56]:
+        - link "Save Money 144 guides" [ref=e57] [cursor=pointer]:
+          - /url: /categories/save-money.html
+          - generic [ref=e63]: Save Money
+          - generic [ref=e64]: 144 guides
+        - link "Make Money 62 guides" [ref=e65] [cursor=pointer]:
+          - /url: /categories/make-money.html
+          - generic [ref=e70]: Make Money
+          - generic [ref=e71]: 62 guides
+        - link "Side Hustles 39 guides" [ref=e72] [cursor=pointer]:
+          - /url: /categories/side-hustles.html
+          - generic [ref=e77]: Side Hustles
+          - generic [ref=e78]: 39 guides
+        - link "Work & Career 67 guides" [ref=e79] [cursor=pointer]:
+          - /url: /categories/work-career.html
+          - generic [ref=e84]: Work & Career
+          - generic [ref=e85]: 67 guides
+        - link "Tools & Reviews 79 guides" [ref=e86] [cursor=pointer]:
+          - /url: /categories/tools-reviews.html
+          - generic [ref=e91]: Tools & Reviews
+          - generic [ref=e92]: 79 guides
+        - link "UK Update 48 guides" [ref=e93] [cursor=pointer]:
+          - /url: /categories/uk-update.html
+          - generic [ref=e98]: UK Update
+          - generic [ref=e99]: 48 guides
+        - link "Affiliate 32 guides" [ref=e100] [cursor=pointer]:
+          - /url: /categories/affiliate-marketing.html
+          - generic [ref=e105]: Affiliate
+          - generic [ref=e106]: 32 guides
+        - link "AI Tools 14 guides" [ref=e107] [cursor=pointer]:
+          - /url: /categories/ai-tools.html
+          - generic [ref=e112]: AI Tools
+          - generic [ref=e113]: 14 guides
+    - generic [ref=e115]:
+      - heading "Do the sums yourself" [level=2] [ref=e116]
+      - paragraph [ref=e117]: Free tools, figures from GOV.UK and Ofgem.
+      - generic [ref=e118]:
+        - link "Money calculators Side hustle tax, savings tax, payback" [ref=e119] [cursor=pointer]:
+          - /url: /calculators.html
+          - generic [ref=e124]: Money calculators
+          - generic [ref=e125]: Side hustle tax, savings tax, payback
+        - link "UK money dates Nov 2026 to Apr 2027" [ref=e126] [cursor=pointer]:
+          - /url: /money-dates.html
+          - generic [ref=e131]: UK money dates
+          - generic [ref=e132]: Nov 2026 to Apr 2027
+    - generic [ref=e134]:
+      - heading "Latest guides" [level=2] [ref=e135]
+      - paragraph [ref=e136]: Newest first.
+      - generic [ref=e137]:
+        - link [ref=e138] [cursor=pointer]:
+          - /url: /articles/christmas-bonus-10-pounds-who-gets-it-2026-uk.html
+          - generic [ref=e140]:
+            - text: UK Update
+            - 'heading "DWP Christmas Bonus 2026: Who Gets the £10 and When" [level=3] [ref=e141]'
+            - text: 2 Dec 2026 · 7 min read
+        - link [ref=e142] [cursor=pointer]:
+          - /url: /articles/paternity-leave-and-pay-194-32-what-you-get-uk.html
+          - generic [ref=e144]:
+            - text: Work & Career
+            - 'heading "Paternity Leave and Pay UK: £194.32 a Week for 2 Weeks" [level=3] [ref=e145]'
+            - text: 30 Nov 2026 · 10 min read
+        - link [ref=e146] [cursor=pointer]:
+          - /url: /articles/energy-price-cap-january-2027-2166-what-the-26-percent-rise-costs-uk.html
+          - generic [ref=e148]:
+            - text: UK Update
+            - 'heading "Energy price cap £2,166 from 1 January: what the 26% rise costs you" [level=3] [ref=e149]'
+            - text: 27 Nov 2026 · 9 min read
+        - link [ref=e150] [cursor=pointer]:
+          - /url: /articles/switch-and-save-bills-uk.html
+          - generic [ref=e152]:
+            - text: Save Money
+            - 'heading "Switch and Save on Household Bills in the UK: Where the Money Is Now" [level=3] [ref=e153]'
+            - text: 26 Nov 2026 · 10 min read
+        - link [ref=e154] [cursor=pointer]:
+          - /url: /articles/vpn-uk-what-you-need.html
+          - generic [ref=e156]:
+            - text: Tools & Reviews
+            - heading "Do I Need a VPN in the UK? What It Does, What It Costs, and When to Skip It" [level=3] [ref=e157]
+            - text: 26 Nov 2026 · 9 min read
+        - link [ref=e158] [cursor=pointer]:
+          - /url: /articles/capital-gains-tax-shares-crypto-31-december-2026-deadline-uk.html
+          - generic [ref=e160]:
+            - text: Make Money
+            - 'heading "Capital Gains Tax on Shares and Crypto: The 31 December 2026 Deadline" [level=3] [ref=e161]'
+            - text: 25 Nov 2026 · 8 min read
+      - link "Browse all guides" [ref=e163] [cursor=pointer]:
+        - /url: /categories/save-money.html
+    - generic [ref=e165]:
+      - heading "Questions" [level=2] [ref=e166]
+      - paragraph [ref=e167]: The short answers.
+      - group [ref=e168]:
+        - generic "Who writes these guides? +" [ref=e169] [cursor=pointer]
+      - group [ref=e170]:
+        - generic "How are the numbers checked? +" [ref=e171] [cursor=pointer]
+      - group [ref=e172]:
+        - generic "How does the site make money? +" [ref=e173] [cursor=pointer]
+      - group [ref=e174]:
+        - generic "Is this financial advice? +" [ref=e175] [cursor=pointer]
+  - contentinfo [ref=e176]:
+    - generic [ref=e177]:
+      - navigation "Site" [ref=e178]:
+        - link "Calculators" [ref=e179] [cursor=pointer]:
+          - /url: /calculators.html
+        - link "Money dates" [ref=e180] [cursor=pointer]:
+          - /url: /money-dates.html
+        - link "About" [ref=e181] [cursor=pointer]:
+          - /url: /about.html
+        - link "Contact" [ref=e182] [cursor=pointer]:
+          - /url: /contact.html
+        - link "Privacy" [ref=e183] [cursor=pointer]:
+          - /url: /privacy/
+        - link "Terms" [ref=e184] [cursor=pointer]:
+          - /url: /terms/
+        - link "Affiliate disclosure" [ref=e185] [cursor=pointer]:
+          - /url: /affiliate-disclosure.html
+      - paragraph [ref=e186]: © 2026 EarningMoneyOnline. A trading name of JAGAT IT UK LTD. General guidance, not financial advice.
+  - dialog "Cookie consent" [ref=e187]:
+    - generic [ref=e188]:
+      - text: We use cookies to measure how the site is used, via Google Analytics. Nothing loads until you choose. See our
+      - link "privacy policy" [ref=e189] [cursor=pointer]:
+        - /url: /privacy-policy.html
+      - text: .
+    - generic [ref=e190]:
+      - button "Reject" [ref=e191] [cursor=pointer]
+      - button "Accept" [ref=e192] [cursor=pointer]

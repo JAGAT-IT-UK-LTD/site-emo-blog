@@ -55,7 +55,7 @@ if(document.readyState!=='loading'){ emoUiInit2(); } else { document.addEventLis
     bar.setAttribute("aria-label", "Cookie consent");
     bar.style.cssText =
       "position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:760px;margin:0 auto;" +
-      "background:#0f2e26;color:#eaf3ef;border:1px solid #2c5347;border-radius:12px;" +
+      "background:#121844;color:#e9eef6;border:1px solid rgba(165,180,255,.28);border-radius:12px;" +
       "padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.35);" +
       "font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5;" +
       "display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;";
@@ -64,9 +64,9 @@ if(document.readyState!=='loading'){ emoUiInit2(); } else { document.addEventLis
       'via Google Analytics' + (skimId() ? ', and to credit the shops our links send you to' : '') + '. Nothing loads until you choose. See our ' +
       '<a href="/privacy-policy.html" style="color:#e9c46a;text-decoration:underline;">privacy policy</a>.</div>' +
       '<div style="display:flex;gap:8px;flex:0 0 auto;">' +
-      '<button id="emo-cc-no" style="cursor:pointer;border:1px solid #6d8a80;background:transparent;color:#eaf3ef;' +
+      '<button id="emo-cc-no" style="cursor:pointer;border:1px solid rgba(233,238,246,.4);background:transparent;color:#e9eef6;' +
       'padding:9px 16px;border-radius:8px;font-size:14px;">Reject</button>' +
-      '<button id="emo-cc-yes" style="cursor:pointer;border:0;background:#e9c46a;color:#0f2e26;font-weight:600;' +
+      '<button id="emo-cc-yes" style="cursor:pointer;border:0;background:#e9c46a;color:#121844;font-weight:600;' +
       'padding:9px 18px;border-radius:8px;font-size:14px;">Accept</button>' +
       '</div>';
     document.body.appendChild(bar);

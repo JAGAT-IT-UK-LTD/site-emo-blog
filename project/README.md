@@ -99,6 +99,8 @@ Claude Code, GitHub Copilot; last push 2026-10-15
 
 2026-11-15 later, Claude Opus 5.5: calculators page, UK money dates page, one line footer on every page (full company details on Contact, Terms, Privacy), llms.txt, robots.txt keeps repo files out of search.
 
+2026-12-03, Claude Opus 5.5: unslop polish pass (labels in sentence case, two calculator tiles centred, cookie bar and author avatar moved from the old green to indigo, no full stops on short subheadings).
+
 ## Competitors
 TBC
 
