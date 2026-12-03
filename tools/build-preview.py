@@ -119,6 +119,9 @@ def read(rel):
 def write(rel, content):
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    if rel.endswith(".html"):
+        # author avatar: indigo, not the old green (unslop pass, 3 Dec 2026)
+        content = content.replace("%230fae7e", "%234f46e5")
     with open(path, "w", encoding="utf-8") as f:
         f.write(content)
 
@@ -391,26 +394,26 @@ def homepage(idx):
 </div></section>
 <section class="c"><div class="w">
 <h2>Pick a topic</h2>
-<p class="sub">Eight shelves. Every guide is on one.</p>
+<p class="sub">Eight shelves, every guide sits on one</p>
 <div class="tiles">%s</div>
 </div></section>
 <section class="c"><div class="w">
 <h2>Do the sums yourself</h2>
-<p class="sub">Free tools, figures from GOV.UK and Ofgem.</p>
-<div class="tiles">
+<p class="sub">Free tools, figures from GOV.UK and Ofgem</p>
+<div class="tiles two">
 <a class="tile lit" href="%scalculators.html"><span class="ic">%s</span><b>Money calculators</b><span>Side hustle tax, savings tax, payback</span></a>
 <a class="tile lit" href="%smoney-dates.html"><span class="ic">%s</span><b>UK money dates</b><span>Nov 2026 to Apr 2027</span></a>
 </div>
 </div></section>
 <section class="c"><div class="w">
 <h2>Latest guides</h2>
-<p class="sub">Newest first.</p>
+<p class="sub">Newest first</p>
 <div class="cards">%s</div>
 <div class="more"><a class="btn gh" href="%scategories/save-money.html">Browse all guides</a></div>
 </div></section>
 <section class="faq c"><div class="w">
 <h2>Questions</h2>
-<p class="sub">The short answers.</p>
+<p class="sub">The short answers</p>
 %s
 </div></section>
 </main>
