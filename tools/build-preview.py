@@ -248,6 +248,10 @@ def ld_json(meta, p=None, rel=""):
             iso = "%s-%02d-%02d" % (m.group(3), MONTHS.index(m.group(2)) + 1, int(m.group(1)))
             art["datePublished"] = iso
             art["dateModified"] = iso
+            # "Updated d Month yyyy" in the date line is the real modified date (4 Dec 2026)
+            u = re.search(r"Updated\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", text(p["when"]))
+            if u and u.group(2) in MONTHS:
+                art["dateModified"] = "%s-%02d-%02d" % (u.group(3), MONTHS.index(u.group(2)) + 1, int(u.group(1)))
         crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}]
         if p["tag"] in TAG2SLUG:
             crumbs.append({"@type": "ListItem", "position": 2, "name": p["tag"],
