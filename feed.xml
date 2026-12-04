@@ -6,8 +6,16 @@
   <atom:link href="https://earningmoneyonline.co.uk/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical UK money guides with real figures, honest maths and named sources. Make money, save money, side hustles, careers and buying decisions.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 02 Dec 2026 07:09:53 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 07:10:14 GMT</lastBuildDate>
   <ttl>1440</ttl>
+  <item>
+    <title>Pension Carry Forward: Use Last Three Years of Unused Allowance Before 5 April 2027</title>
+    <link>https://earningmoneyonline.co.uk/articles/pension-carry-forward-before-5-april-2027-unused-allowance-uk.html</link>
+    <guid isPermaLink="true">https://earningmoneyonline.co.uk/articles/pension-carry-forward-before-5-april-2027-unused-allowance-uk.html</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+    <category>Save Money</category>
+    <description>You can carry forward unused pension allowance from the last 3 tax years on top of this year’s £60,000. Here is how it works and what 5 April 2027 changes.</description>
+  </item>
   <item>
     <title>DWP Christmas Bonus 2026: Who Gets the £10 and When</title>
     <link>https://earningmoneyonline.co.uk/articles/christmas-bonus-10-pounds-who-gets-it-2026-uk.html</link>
@@ -239,14 +247,6 @@
     <pubDate>Sun, 15 Nov 2026 07:00:00 +0000</pubDate>
     <category>Save Money</category>
     <description>Saving Sessions and the grid&#x27;s Demand Flexibility Service pay pennies per kWh you cut at peak. Last full winter averaged about 48p per signed up home.</description>
-  </item>
-  <item>
-    <title>Get Paid to Train AI in the UK: What It Really Pays</title>
-    <link>https://earningmoneyonline.co.uk/articles/get-paid-to-train-ai-uk-what-it-pays.html</link>
-    <guid isPermaLink="true">https://earningmoneyonline.co.uk/articles/get-paid-to-train-ai-uk-what-it-pays.html</guid>
-    <pubDate>Sun, 15 Nov 2026 07:00:00 +0000</pubDate>
-    <category>AI Tools</category>
-    <description>Prolific&#x27;s floor is £6 an hour and it recommends £9. AI annotation sites quote $15 to $150+ in dollars. What UK workers really earn, tax and scams.</description>
   </item>
 </channel>
 </rss>
