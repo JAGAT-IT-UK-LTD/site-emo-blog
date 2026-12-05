@@ -1,6 +1,6 @@
 # New articles from R's n8n writer (Claude credit with a daily cap), published only through tools/article_gate.py. Set up 5 Dec 2026.
 # Rules: tools/n8n_articles.py docstring and docs/N8N-ARTICLE-SPEC.md.
-# Off until switched on: repo variable EMO_N8N_ARTICLES = on. Daily count: EMO_N8N_ARTICLES_PER_DAY (default 40).
+# Schedule off until switched on: repo variable EMO_N8N_ARTICLES = on. Manual runs work any time (dry=1 by default). Daily count: EMO_N8N_ARTICLES_PER_DAY (default 40).
 name: emo-n8n-articles
 on:
   schedule:
@@ -14,7 +14,8 @@ permissions:
 concurrency: {group: emo-n8n-articles, cancel-in-progress: false}
 jobs:
   write:
-    if: vars.EMO_N8N_ARTICLES == 'on'
+    # The daily schedule runs only when switched on; a manual run (dry by default) is always allowed, for testing.
+    if: github.event_name == 'workflow_dispatch' || vars.EMO_N8N_ARTICLES == 'on'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -23,11 +24,20 @@ jobs:
       - name: Write and gate new articles
         env:
           N8N_ARTICLE_URL: https://n8n.srv1569293.hstgr.cloud/webhook/jagat-emo-article
+          N8N_TOPICS_URL: https://n8n.srv1569293.hstgr.cloud/webhook/jagat-emo-topics
           N8N_KEY: ${{ secrets.N8N_KEY }}
           COUNT: ${{ github.event.inputs.count || vars.EMO_N8N_ARTICLES_PER_DAY || '40' }}
           RUN_MAX_USD: ${{ vars.EMO_N8N_ARTICLES_MAX_USD || '10' }}
           DRY: ${{ github.event.inputs.dry || '0' }}
         run: python3 tools/n8n_articles.py | tee run.txt
+      - name: Keep the pages for reading (dry runs and gate fails)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: n8n-articles-${{ github.run_id }}
+          path: ${{ runner.temp }}/n8n-articles/
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Rebuild pages, sitemap and feed
         if: ${{ (github.event.inputs.dry || '0') != '1' }}
         run: |
