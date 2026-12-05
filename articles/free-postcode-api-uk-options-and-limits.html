@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB" data-root="/" data-sv="f9329071a7" data-theme="indigo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1440">
+<!--emo:meta-->
+<title>Free Postcode API UK: Official Data, Options and Limits</title>
+<meta name="description" content="Free postcode API UK options compared: ONS Postcode Directory, OS Code-Point Open and free APIs, why full address lookup is paid, and the free tier risks.">
+<link rel="canonical" href="https://earningmoneyonline.co.uk/articles/free-postcode-api-uk-options-and-limits.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarningMoneyOnline.co.uk">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Free Postcode API UK: Official Data, Options and Limits">
+<meta property="og:description" content="Free postcode API UK options compared: ONS Postcode Directory, OS Code-Point Open and free APIs, why full address lookup is paid, and the free tier risks.">
+<meta property="og:image" content="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta property="og:url" content="https://earningmoneyonline.co.uk/articles/free-postcode-api-uk-options-and-limits.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Postcode API UK: Official Data, Options and Limits">
+<meta name="twitter:description" content="Free postcode API UK options compared: ONS Postcode Directory, OS Code-Point Open and free APIs, why full address lookup is paid, and the free tier risks.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<!--/emo:meta-->
+<link rel="icon" href="/favicon.ico?v=d034b08ced" sizes="any">
+<link rel="icon" href="/favicon.svg?v=17b3fb69fb" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png?v=46b1947cc6" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=be0d2f65ef">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/emo.css?v=2c228e86b5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap"></noscript>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Free Postcode API UK: What Is Really Free, What Costs Money, and the Limits", "description": "Free postcode API UK options compared: ONS Postcode Directory, OS Code-Point Open and free APIs, why full address lookup is paid, and the free tier risks.", "image": ["https://earningmoneyonline.co.uk/images/cover.jpg"], "author": {"@type": "Person", "name": "Ruhul Amin", "url": "https://earningmoneyonline.co.uk"}, "publisher": {"@type": "Organization", "name": "EarningMoneyOnline.co.uk", "url": "https://earningmoneyonline.co.uk", "legalName": "JAGAT IT UK LTD", "logo": "https://earningmoneyonline.co.uk/icon-512.png"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://earningmoneyonline.co.uk/articles/free-postcode-api-uk-options-and-limits.html"}, "articleSection": "Tools & Reviews", "datePublished": "2026-12-05", "dateModified": "2026-12-05"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://earningmoneyonline.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Tools & Reviews", "item": "https://earningmoneyonline.co.uk/categories/tools-reviews.html"}, {"@type": "ListItem", "position": 3, "name": "Free Postcode API UK: What Is Really Free, What Costs Money, and the Limits", "item": "https://earningmoneyonline.co.uk/articles/free-postcode-api-uk-options-and-limits.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a free postcode API in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. postcodes.io is a free, open source postcode lookup built on Ordnance Survey and ONS data. You can also download the ONS Postcode Directory or OS Code-Point Open for free and host your own lookup. Neither route gives full house by house addresses, which come from the licensed Royal Mail PAF."}}, {"@type": "Question", "name": "Is there a postcode API free for commercial use?", "acceptedAnswer": {"@type": "Answer", "text": "The ONS postcode products are under the Open Government Licence, so commercial reuse is allowed with attribution. The exception is Northern Ireland BT postcodes, which the ONS supplies for internal business use only. Commercial use of BT data needs a separate licence from Land and Property Services."}}, {"@type": "Question", "name": "Is there a free address lookup API UK businesses can use?", "acceptedAnswer": {"@type": "Answer", "text": "Not for full addresses at scale. House level addresses come from Royal Mail's Postcode Address File, about 28 million delivery points, and Ofcom notes its costs are recovered from licensees. Paid services such as Ideal Postcodes, getAddress.io and Loqate resell it, so check each one's price per lookup."}}, {"@type": "Question", "name": "How often is UK postcode data updated?", "acceptedAnswer": {"@type": "Answer", "text": "The ONS releases the ONS Postcode Directory quarterly, in February, May, August and November. Ordnance Survey updates Code-Point Open every three months. The OS Places API, which returns addresses, is updated daily. A free API is only as fresh as the files it last loaded."}}, {"@type": "Question", "name": "What is the Jagat Data API?", "acceptedAnswer": {"@type": "Answer", "text": "It is a data API that JAGAT IT UK LTD plans to offer. It is coming soon and is not live yet, so we do not link it or quote a price here. Until then, the free official datasets in this guide are the safest starting point for a postcode lookup."}}]}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
+<script defer src="/assets/emo.js?v=d9c44d3bf6"></script>
+<script defer src="/js/analytics.js?v=26cb77b01c"></script>
+<script>window.__EMO_PREVIEW={};</script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+<header class="top"><div class="w">
+<a class="logo" href="/" aria-label="EarningMoneyOnline home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop class="lg1" offset="0"/><stop offset="1" stop-color="#f0bd3a"/></linearGradient></defs><circle cx="16" cy="16" r="14.5" fill="url(#lg)" stroke="rgba(255,255,255,.7)"/><circle cx="16" cy="16" r="11" fill="none" stroke="rgba(5,7,13,.25)" stroke-dasharray="2 2.4"/><text x="16" y="22" text-anchor="middle" font-family="system-ui,Arial" font-weight="800" font-size="17" fill="#05070d">&#163;</text></svg><span>Earning<b>Money</b>Online</span></a>
+<nav class="nav" aria-label="Categories"><a class="chip" href="/categories/save-money.html">Save Money</a><a class="chip" href="/categories/make-money.html">Make Money</a><a class="chip" href="/categories/side-hustles.html">Side Hustles</a><a class="chip" href="/categories/work-career.html">Work &amp; Career</a><a class="chip" href="/categories/tools-reviews.html" aria-current="page">Tools &amp; Reviews</a><a class="chip" href="/categories/uk-update.html">UK Update</a><a class="chip" href="/categories/affiliate-marketing.html">Affiliate</a><a class="chip" href="/categories/ai-tools.html">AI Tools</a></nav>
+</div></header>
+<main>
+<section class="ph ah"><div class="w">
+<p class="crumb"><a href="/">Home</a> &middot; <a href="/categories/tools-reviews.html">Tools &amp; Reviews</a></p>
+<span class="pill"><!--emo:tag-->Tools &amp; Reviews<!--/emo:tag--></span>
+<h1><!--emo:h1-->Free Postcode API UK: What Is Really Free, What Costs Money, and the Limits<!--/emo:h1--></h1>
+<div class="by"><span><!--emo:when-->Published 5 December 2026 · 8 min read · Figures checked December 2026<!--/emo:when--></span></div>
+</div></section>
+<article class="ab">
+
+<!--emo:body-->
+<p><strong>Yes, a free postcode API UK developers can use exists, but it gives you postcode facts, not full addresses.</strong> The postcode data is open: the ONS Postcode Directory covers every UK postcode and OS Code-Point Open covers 1.7 million GB postcodes, both free to download. Full house by house addresses come from Royal Mail's Postcode Address File, about 28 million delivery points, and that is licensed, not free.</p>
+<p>So the honest answer depends on what you need. A postcode to council or postcode to map point lookup can be free. A type ahead address finder on a checkout page usually is not.</p>
+<p>This guide compares the official sources, the free hosted APIs and the paid address services, and shows the limits that catch people out. To see what postcode data can power in practice, try a free check on <a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a>, which turns one postcode into a flood answer.</p>
+
+<div class="toc"><strong>What this covers</strong>
+<ol>
+<li><a href="#sources">The official postcode data, in figures</a></li>
+<li><a href="#options">Free postcode API UK options compared</a></li>
+<li><a href="#address">Free address lookup API UK: what is really free</a></li>
+<li><a href="#risk">The risk of building on a free API</a></li>
+<li><a href="#examples">What postcode data can power: two live examples</a></li>
+<li><a href="#faq">Frequently asked</a></li>
+</ol></div>
+
+<h2 id="sources">The official UK postcode data, in figures</h2>
+<p>Almost every postcode API in the UK, free or paid, is built on the same few official datasets. Knowing them tells you what any API can and cannot give you.</p>
+<div class="tbl"><table><thead><tr><th>Dataset</th><th>What the publisher says</th><th>Source</th></tr></thead><tbody>
+<tr><td><strong>ONS Postcode Directory (ONSPD)</strong></td><td>All current and terminated UK postcodes, linked to council, health and other areas, with 1 metre grid references</td><td><a href="https://www.ons.gov.uk/methodology/geography/geographicalproducts/postcodeproducts" rel="noopener" target="_blank">ONS</a></td></tr>
+<tr><td><strong>ONSPD updates</strong></td><td>Quarterly, in February, May, August and November. Free download as CSV or TXT, no API</td><td><a href="https://www.ons.gov.uk/methodology/geography/geographicalproducts/postcodeproducts" rel="noopener" target="_blank">ONS</a></td></tr>
+<tr><td><strong>ONS licence</strong></td><td>Open Government Licence, except Northern Ireland (BT) postcodes, which are for internal business use only. Commercial use of BT data needs a separate licence from Land and Property Services</td><td><a href="https://www.ons.gov.uk/methodology/geography/licences" rel="noopener" target="_blank">ONS</a></td></tr>
+<tr><td><strong>OS Code-Point Open</strong></td><td>A location for every postcode unit in Great Britain, 1.7 million postcodes, free to use for everyone</td><td><a href="https://www.ordnancesurvey.co.uk/products/code-point-open" rel="noopener" target="_blank">Ordnance Survey</a></td></tr>
+<tr><td><strong>Code-Point Open updates</strong></td><td>Every three months, as CSV or GeoPackage. No addresses</td><td><a href="https://www.ordnancesurvey.co.uk/products/code-point-open" rel="noopener" target="_blank">Ordnance Survey</a></td></tr>
+<tr><td><strong>Royal Mail PAF</strong></td><td>About 28 million UK delivery points, owned and maintained by Royal Mail, with costs recovered from licensees. About 37,000 end users</td><td><a href="https://www.ofcom.org.uk/post/royal-mail/postcode-address-file" rel="noopener" target="_blank">Ofcom</a></td></tr>
+<tr><td><strong>OS Places API</strong></td><td>Search by postcode, UPRN or address, updated daily, listed under the OS Data Hub Premium and Public Sector plans</td><td><a href="https://www.ordnancesurvey.co.uk/products/os-places-api" rel="noopener" target="_blank">Ordnance Survey</a></td></tr>
+</tbody></table></div>
+<p>The ONS also asks you to show attribution lines when you reuse its postcode data. These credit Ordnance Survey, Royal Mail and the ONS, and they belong in your site footer or data page.</p>
+
+<h2 id="options">Free postcode API UK options compared</h2>
+<p>There are three practical routes. They suit different jobs, and many small projects mix two of them.</p>
+<div class="tbl"><table><thead><tr><th>Route</th><th>What you get</th><th>Cost</th><th>Watch for</th></tr></thead><tbody>
+<tr><td><strong>Download the ONSPD or Code-Point Open</strong> and host it yourself</td><td>Postcode to coordinates, council, ward and other areas</td><td>Free data, you pay for your own server</td><td>Quarterly refresh is your job. BT postcodes have extra terms</td></tr>
+<tr><td><strong>A free hosted postcode API</strong>, such as postcodes.io</td><td>Postcode lookup, validation, nearest postcodes and reverse geocoding</td><td>Free</td><td>No stated rate limit or uptime promise on its home page. No addresses</td></tr>
+<tr><td><strong>A paid address API</strong>, such as Ideal Postcodes, getAddress.io, Loqate or Royal Mail's own products, or OS Places</td><td>Full addresses from a postcode, often with UPRNs</td><td>Paid, usually per lookup or by plan</td><td>Price per lookup, minimum spend, and the licence on stored addresses</td></tr>
+<tr><td><strong>Jagat Data API, coming soon</strong></td><td>Our own planned data API. Not live yet</td><td>Not yet published</td><td>We will update this page when it opens</td></tr>
+</tbody></table></div>
+<p>postcodes.io describes itself as free, MIT licensed and open source on GitHub, updated with Ordnance Survey and ONS data. Its page points heavy users to a paid sister service, Ideal Postcodes, for address level data.</p>
+<p>Self hosting sounds hard, but it is one CSV and one database table. If you are building a small tool, our guide to the <a href="/articles/claude-code-build-a-small-paid-tool-uk-cost-stack.html">cost stack for a small paid tool</a> covers the hosting side.</p>
+
+<h2 id="address">Free address lookup API UK: what is really free</h2>
+<p>This is where most searches end in disappointment. The open datasets stop at the postcode. They tell you where a postcode is and which council it sits in, not which flats are inside it.</p>
+<p>House level addresses come from the PAF, and Ofcom's page says Royal Mail recovers its costs from PAF licensees. That is why almost every address finder you see on a checkout page is a paid service.</p>
+<p>Royal Mail has offered free or reduced PAF terms to some small charities and small businesses in the past. Check the current terms with Royal Mail before you rely on that, because they have changed over the years.</p>
+<p>If you only need a postcode to be valid and real, you do not need addresses at all. A free postcode API plus a free text first line of address is enough for most small forms.</p>
+
+<h2 id="risk">The risk of building on a free postcode API</h2>
+<p>A free API costs nothing until it stops. For a side project that is fine. For a page that takes payments, it is a real business risk.</p>
+<ul>
+<li><strong>Rate limits.</strong> A free service can slow or block you when traffic spikes, often on the day you most need it.</li>
+<li><strong>Changed terms.</strong> A free tier can shrink, add a key, or become paid. Your forms break until you rewrite the code.</li>
+<li><strong>No promise of uptime.</strong> postcodes.io lists no uptime promise on its home page, and dedicated support sits with its paid sister service.</li>
+<li><strong>Licence traps.</strong> The ONS says BT postcodes are for internal business use only. Showing them in a commercial product without a Land and Property Services licence breaks the terms.</li>
+<li><strong>Stale data.</strong> New build estates get new postcodes. Quarterly files miss them for up to three months, which can mean a customer who cannot complete checkout.</li>
+</ul>
+<p>The fix is cheap. Keep a downloaded copy of the ONSPD or Code-Point Open as a fallback, cache every lookup, and let users type an address by hand if the lookup fails. Our guide to <a href="/articles/no-code-tools-uk-what-they-actually-cost.html">what no code tools actually cost</a> shows how small fees add up when a free tier ends.</p>
+
+<h2 id="examples">What postcode data can power: two live examples</h2>
+<p>We run two check sites where a postcode is the whole input. We read both live home pages on 5 December 2026, and this is what they show.</p>
+<p><strong><a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a></strong> takes a postcode for a home in England. The free check returns the flood zone for rivers and the sea, the surface water band and any official flood warning or alert within 10 km, each with a date. An optional paid report adds defences, river gauge readings and a dated PDF. The site says it is independent and not linked to the Environment Agency.</p>
+<p><strong><a href="https://landlordlicencecheck.co.uk" rel="noopener" target="_blank">Landlord Licence Check</a></strong> takes a rental postcode plus the number of people and households. It gives a free first look at whether the home needs an HMO, selective or Article 4 licence, across 268 councils in England, each read from the council's own pages. A full dated report for one address costs £4.99 once. The site says it is not a council or government body.</p>
+<p><strong>How to use a postcode check in four steps.</strong></p>
+<ol>
+<li>Open <a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">floodriskpostcodecheck.co.uk</a> or <a href="https://landlordlicencecheck.co.uk" rel="noopener" target="_blank">landlordlicencecheck.co.uk</a>.</li>
+<li>Type the postcode, and for the licence check add the people and households.</li>
+<li>Read the free answer and the date it was checked.</li>
+<li>Only if you need the detail, open the example report first, then decide on the paid one.</li>
+</ol>
+<p>Both show the same lesson for builders. The postcode lookup is the easy part. The value is in joining it to another official dataset and keeping that dataset fresh. For more on flood checks, see our guide to a <a href="/articles/flood-risk-postcode-check-england-before-you-buy-or-rent.html">flood risk postcode check before you buy or rent</a>.</p>
+
+<h2 id="faq">Frequently asked</h2>
+<p><strong>Is there a free postcode API in the UK?</strong> Yes. postcodes.io is a free, open source postcode lookup built on Ordnance Survey and ONS data. You can also download the ONS Postcode Directory or OS Code-Point Open for free and host your own lookup. Neither route gives full house by house addresses, which come from the licensed Royal Mail PAF.</p>
+<p><strong>Is there a postcode API free for commercial use?</strong> The ONS postcode products are under the Open Government Licence, so commercial reuse is allowed with attribution. The exception is Northern Ireland BT postcodes, which the ONS supplies for internal business use only. Commercial use of BT data needs a separate licence from Land and Property Services.</p>
+<p><strong>Is there a free address lookup API UK businesses can use?</strong> Not for full addresses at scale. House level addresses come from Royal Mail's Postcode Address File, about 28 million delivery points, and Ofcom notes its costs are recovered from licensees. Paid services such as Ideal Postcodes, getAddress.io and Loqate resell it, so check each one's price per lookup.</p>
+<p><strong>How often is UK postcode data updated?</strong> The ONS releases the ONS Postcode Directory quarterly, in February, May, August and November. Ordnance Survey updates Code-Point Open every three months. The OS Places API, which returns addresses, is updated daily. A free API is only as fresh as the files it last loaded.</p>
+<p><strong>What is the Jagat Data API?</strong> It is a data API that JAGAT IT UK LTD plans to offer. It is coming soon and is not live yet, so we do not link it or quote a price here. Until then, the free official datasets in this guide are the safest starting point for a postcode lookup.</p>
+
+<div class="verdict"><h2>The verdict</h2>
+<p><strong>Postcodes are free, addresses are not.</strong> For lookups, maps and council data, the ONS Postcode Directory, OS Code-Point Open and free APIs built on them do the job.</p>
+<p>For full addresses, budget for a PAF based service, keep a downloaded fallback, and never let a free tier be the only thing between a customer and your checkout.</p>
+</div>
+
+<div class="resources"><h3>Sources and further reading</h3>
+<ul>
+<li><a href="https://www.ons.gov.uk/methodology/geography/geographicalproducts/postcodeproducts" rel="noopener" target="_blank">Postcode products, ONS</a>. ONSPD and NSPL contents, quarterly releases and formats. Read 5 December 2026.</li>
+<li><a href="https://www.ons.gov.uk/methodology/geography/licences" rel="noopener" target="_blank">Licences, ONS</a>. Open Government Licence, Northern Ireland terms and attribution lines. Read 5 December 2026.</li>
+<li><a href="https://www.ordnancesurvey.co.uk/products/code-point-open" rel="noopener" target="_blank">Code-Point Open, Ordnance Survey</a>. 1.7 million GB postcodes, updated every three months. Read 5 December 2026.</li>
+<li><a href="https://www.ordnancesurvey.co.uk/products/os-places-api" rel="noopener" target="_blank">OS Places API, Ordnance Survey</a>. Address search, plans and daily updates. Read 5 December 2026.</li>
+<li><a href="https://www.ofcom.org.uk/post/royal-mail/postcode-address-file" rel="noopener" target="_blank">Postcode Address File, Ofcom</a>. 28 million delivery points and cost recovery. Read 5 December 2026.</li>
+<li>postcodes.io home page, read 5 December 2026, for its free and open source status. Named, not linked, as it is not our site.</li>
+<li><a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a> and <a href="https://landlordlicencecheck.co.uk" rel="noopener" target="_blank">Landlord Licence Check</a>, home pages read 5 December 2026.</li>
+</ul></div>
+
+<div class="resources"><h3>More from this site</h3>
+<ul>
+<li><a href="/articles/claude-code-build-a-small-paid-tool-uk-cost-stack.html">Build a small paid tool: the real cost stack</a></li>
+<li><a href="/articles/best-free-software-uk-small-business.html">The best free software for a UK small business</a></li>
+<li><a href="/articles/zapier-automation-for-a-one-person-business-uk.html">Zapier automation for a one person business</a></li>
+</ul></div>
+<!--/emo:body-->
+<p class="own-note">EarningMoneyOnline and floodriskpostcodecheck.co.uk and landlordlicencecheck.co.uk are both run by JAGAT IT UK LTD.</p>
+</article>
+</main>
+<footer class="ft live"><div class="w">
+<nav aria-label="Site"><a href="/calculators.html">Calculators</a><a href="/money-dates.html">Money dates</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+<p>&copy; 2026 EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, company number 17474995. General guidance, not financial advice.</p>
+</div></footer>
+</body>
+</html>

@@ -54,7 +54,7 @@
    "phrase": "check if a UK employer has a sponsor licence",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "todo"
+   "status": "covered by sponsor-licence-check-uk-how-to-check-an-employer.html"
   },
   {
    "order": 7,
@@ -63,7 +63,7 @@
    "phrase": "certificate of sponsorship cost who pays",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "todo"
+   "status": "covered by certificate-of-sponsorship-cost-uk-who-pays.html"
   },
   {
    "order": 8,
@@ -72,7 +72,7 @@
    "phrase": "sponsor job scams UK",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "todo"
+   "status": "covered by sponsor-job-scams-uk-fee-red-flags.html"
   },
   {
    "order": 9,
@@ -117,7 +117,7 @@
    "phrase": "SIA door supervisor practice test",
    "category": "Work &amp; Career",
    "own_site": "siamocktests.co.uk",
-   "status": "todo"
+   "status": "covered by door-supervisor-course-and-exam-uk-what-to-expect.html"
   },
   {
    "order": 14,
@@ -126,7 +126,7 @@
    "phrase": "SIA licence cost UK",
    "category": "Work &amp; Career",
    "own_site": "siamocktests.co.uk",
-   "status": "todo"
+   "status": "covered by sia-licence-cost-uk-2026-fee-training-and-renewal.html"
   },
   {
    "order": 15,
@@ -135,7 +135,7 @@
    "phrase": "Driver CPC case study practice",
    "category": "Work &amp; Career",
    "own_site": "cpcmocktest.co.uk",
-   "status": "todo"
+   "status": "covered by driver-cpc-module-2-case-study-test-uk.html"
   },
   {
    "order": 16,
@@ -144,7 +144,7 @@
    "phrase": "Driver CPC 35 hours cost",
    "category": "Work &amp; Career",
    "own_site": "cpcmocktest.co.uk",
-   "status": "todo"
+   "status": "covered by driver-cpc-hours-check-uk-how-to-see-your-training.html"
   },
   {
    "order": 17,
@@ -189,7 +189,7 @@
    "phrase": "how care homes make money UK",
    "category": "Work &amp; Career",
    "own_site": "carestaffsync.co.uk",
-   "status": "todo"
+   "status": "covered by care-home-agency-staff-cost-uk.html"
   },
   {
    "order": 22,
@@ -198,7 +198,7 @@
    "phrase": "care home night shift pay UK",
    "category": "Work &amp; Career",
    "own_site": "carestaffsync.co.uk",
-   "status": "todo"
+   "status": "covered by care-worker-night-shift-pay-uk.html"
   },
   {
    "order": 23,
@@ -243,7 +243,7 @@
    "phrase": "free UK data APIs",
    "category": "Make Money",
    "own_site": "Jagat Data API, coming soon (no link until the hub URL is live)",
-   "status": "todo"
+   "status": "covered by free-postcode-api-uk-options-and-limits.html"
   },
   {
    "order": 28,
@@ -270,7 +270,7 @@
    "phrase": "free MOT history check before buying",
    "category": "Save Money",
    "own_site": "our vehicle check sites",
-   "status": "todo"
+   "status": "covered by mot-history-check-what-it-shows-and-what-it-misses.html"
   },
   {
    "order": 31,
@@ -279,7 +279,7 @@
    "phrase": "flood risk check before renting",
    "category": "Save Money",
    "own_site": "floodriskpostcodecheck.co.uk",
-   "status": "todo"
+   "status": "covered by flood-risk-postcode-check-england-before-you-buy-or-rent.html"
   },
   {
    "order": 32,
@@ -288,7 +288,307 @@
    "phrase": "radon check before buying a house",
    "category": "Save Money",
    "own_site": "radoncheck.co.uk",
-   "status": "todo"
+   "status": "covered by radon-test-cost-uk-and-how-to-check-your-area.html"
+  },
+  {
+   "order": 33,
+   "section": "vehicle-checks",
+   "slug": "car-finance-check-uk-before-buying-used.html",
+   "phrase": "car finance check uk",
+   "category": "Save Money",
+   "own_site": "evbattery.projectlists.co.uk, writeoffchecker.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Car Finance Check UK: Is That Used Car Still on Finance?"
+  },
+  {
+   "order": 34,
+   "section": "vehicle-checks",
+   "slug": "car-mileage-check-uk-how-to-spot-clocking.html",
+   "phrase": "car mileage check uk",
+   "category": "Save Money",
+   "own_site": "mileagecheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Car Mileage Check UK: How to Spot a Clocked Car Free"
+  },
+  {
+   "order": 35,
+   "section": "care-homes",
+   "slug": "care-home-agency-staff-cost-uk.html",
+   "phrase": "care home agency staff cost",
+   "category": "Save Money",
+   "own_site": "carestaffsync.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Care Home Agency Staff Cost: What the Premium Takes in 2026"
+  },
+  {
+   "order": 36,
+   "section": "care-homes",
+   "slug": "care-home-jobs-uk-what-to-check-before-you-apply.html",
+   "phrase": "care home jobs",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Care Home Jobs: What to Check Before You Apply in the UK"
+  },
+  {
+   "order": 37,
+   "section": "sponsor-jobs",
+   "slug": "care-worker-jobs-with-visa-sponsorship-uk-2026.html",
+   "phrase": "care worker jobs with visa sponsorship",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk, sponsorjobuk.com",
+   "status": "published 2026-12-05",
+   "title": "Care Worker Jobs With Visa Sponsorship: The 2026 UK Rules"
+  },
+  {
+   "order": 38,
+   "section": "care-homes",
+   "slug": "care-worker-night-shift-pay-uk.html",
+   "phrase": "care worker night shift pay",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Care Worker Night Shift Pay: Sleep-Ins, Waking Nights, NLW"
+  },
+  {
+   "order": 39,
+   "section": "sponsor-jobs",
+   "slug": "certificate-of-sponsorship-cost-uk-who-pays.html",
+   "phrase": "certificate of sponsorship cost uk",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05",
+   "title": "Certificate of Sponsorship Cost UK: £525, and Who Pays It"
+  },
+  {
+   "order": 40,
+   "section": "exams",
+   "slug": "door-supervisor-course-and-exam-uk-what-to-expect.html",
+   "phrase": "door supervisor course uk",
+   "category": "Work &amp; Career",
+   "own_site": "siamocktests.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Door Supervisor Course UK: Units, Exams and First Aid"
+  },
+  {
+   "order": 41,
+   "section": "exams",
+   "slug": "driver-cpc-hours-check-uk-how-to-see-your-training.html",
+   "phrase": "driver cpc hours check",
+   "category": "Work &amp; Career",
+   "own_site": "cpcmocktest.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Driver CPC Hours Check: How to See Your Training Record"
+  },
+  {
+   "order": 42,
+   "section": "exams",
+   "slug": "driver-cpc-module-2-case-study-test-uk.html",
+   "phrase": "driver cpc module 2",
+   "category": "Work &amp; Career",
+   "own_site": "cpcmocktest.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Driver CPC Module 2: Case Study Test, Fee and Pass Mark"
+  },
+  {
+   "order": 43,
+   "section": "apis",
+   "slug": "dvla-api-key-free-vehicle-enquiry-service.html",
+   "phrase": "dvla api key",
+   "category": "Tools &amp; Reviews",
+   "own_site": "motcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "DVLA API Key: How to Get Free Vehicle Enquiry Access"
+  },
+  {
+   "order": 44,
+   "section": "sponsor-jobs",
+   "slug": "entry-level-sponsored-jobs-uk-2026.html",
+   "phrase": "sponsored jobs uk entry level",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05",
+   "title": "Sponsored Jobs UK Entry Level: What Still Qualifies in 2026"
+  },
+  {
+   "order": 45,
+   "section": "property-checks",
+   "slug": "epc-rating-rental-rules-uk-minimum-e-and-the-2030-plan.html",
+   "phrase": "epc rating rental rules uk",
+   "category": "Save Money",
+   "own_site": "epcrentcheck.co.uk",
+   "status": "published 2026-12-05",
+   "title": "EPC Rating Rental Rules UK: Band E Now, Fines up to £5,000"
+  },
+  {
+   "order": 46,
+   "section": "vehicle-checks",
+   "slug": "ev-battery-health-check-uk-used-electric-car.html",
+   "phrase": "ev battery health check uk",
+   "category": "Save Money",
+   "own_site": "evbattery.projectlists.co.uk, www.mg.co.uk, www.nissan.co.uk, www.renault.co.uk, www.volkswagen.co.uk",
+   "status": "published 2026-12-05",
+   "title": "EV Battery Health Check UK: Check a Used Electric Car First"
+  },
+  {
+   "order": 47,
+   "section": "property-checks",
+   "slug": "flood-risk-postcode-check-england-before-you-buy-or-rent.html",
+   "phrase": "flood risk postcode check",
+   "category": "Save Money",
+   "own_site": "floodriskpostcodecheck.co.uk, www.floodre.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Flood Risk Postcode Check: England Before You Buy or Rent"
+  },
+  {
+   "order": 48,
+   "section": "apis",
+   "slug": "free-postcode-api-uk-options-and-limits.html",
+   "phrase": "free postcode api uk",
+   "category": "Tools &amp; Reviews",
+   "own_site": "floodriskpostcodecheck.co.uk, landlordlicencecheck.co.uk, www.ordnancesurvey.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Free Postcode API UK: Official Data, Options and Limits"
+  },
+  {
+   "order": 49,
+   "section": "care-homes",
+   "slug": "how-to-become-a-care-worker-uk-no-experience.html",
+   "phrase": "how to become a care worker in the uk with no experience",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "published 2026-12-05",
+   "title": "How to Become a Care Worker in the UK With No Experience"
+  },
+  {
+   "order": 50,
+   "section": "property-checks",
+   "slug": "landlord-licence-check-uk-selective-licensing.html",
+   "phrase": "landlord licence check",
+   "category": "Save Money",
+   "own_site": "landlordlicencecheck.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Landlord Licence Check: Selective Licensing and Fines"
+  },
+  {
+   "order": 51,
+   "section": "exams",
+   "slug": "life-in-the-uk-test-booking-step-by-step.html",
+   "phrase": "life in the uk test booking",
+   "category": "UK Update",
+   "own_site": "lifeintheukmocktests.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Life in the UK Test Booking: Step by Step Guide for 2026"
+  },
+  {
+   "order": 52,
+   "section": "property-checks",
+   "slug": "listed-building-check-by-postcode-uk.html",
+   "phrase": "listed building check by postcode",
+   "category": "Save Money",
+   "own_site": "listedcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Listed Building Check by Postcode: Is Your Home Listed?"
+  },
+  {
+   "order": 53,
+   "section": "vehicle-checks",
+   "slug": "mot-history-check-what-it-shows-and-what-it-misses.html",
+   "phrase": "mot history check",
+   "category": "Save Money",
+   "own_site": "motcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "MOT History Check: What It Shows and What It Misses"
+  },
+  {
+   "order": 54,
+   "section": "property-checks",
+   "slug": "radon-test-cost-uk-and-how-to-check-your-area.html",
+   "phrase": "radon test cost uk",
+   "category": "Save Money",
+   "own_site": "radoncheck.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Radon Test Cost UK: Prices and How to Check Your Area"
+  },
+  {
+   "order": 55,
+   "section": "vehicle-checks",
+   "slug": "service-history-check-uk-by-reg.html",
+   "phrase": "service history check uk",
+   "category": "Save Money",
+   "own_site": "servicehistory.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Service History Check UK: How to Check a Car by Reg"
+  },
+  {
+   "order": 56,
+   "section": "property-checks",
+   "slug": "short-term-let-rules-london-90-night-limit.html",
+   "phrase": "short term let rules in london",
+   "category": "Save Money",
+   "own_site": "shorttermletcheck.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Short Term Let Rules in London: The 90 Night Limit"
+  },
+  {
+   "order": 57,
+   "section": "exams",
+   "slug": "sia-licence-check-uk-how-to-check-a-licence.html",
+   "phrase": "sia licence check uk",
+   "category": "Work &amp; Career",
+   "own_site": "siamocktests.co.uk",
+   "status": "published 2026-12-05",
+   "title": "SIA Licence Check UK: How to Check a Licence for Free"
+  },
+  {
+   "order": 58,
+   "section": "exams",
+   "slug": "sia-licence-cost-uk-2026-fee-training-and-renewal.html",
+   "phrase": "sia licence cost uk 2026",
+   "category": "Work &amp; Career",
+   "own_site": "siamocktests.co.uk",
+   "status": "published 2026-12-05",
+   "title": "SIA Licence Cost UK 2026: Fee, Training and Renewal"
+  },
+  {
+   "order": 59,
+   "section": "sponsor-jobs",
+   "slug": "sponsor-job-scams-uk-fee-red-flags.html",
+   "phrase": "sponsor job scams uk",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05",
+   "title": "Sponsor Job Scams UK: The Fee Red Flags and How to Check"
+  },
+  {
+   "order": 60,
+   "section": "sponsor-jobs",
+   "slug": "sponsor-licence-check-uk-how-to-check-an-employer.html",
+   "phrase": "sponsor licence check uk",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05",
+   "title": "Sponsor Licence Check UK: How to Check an Employer in 2026"
+  },
+  {
+   "order": 61,
+   "section": "property-checks",
+   "slug": "tree-preservation-order-check-uk.html",
+   "phrase": "tree preservation order check",
+   "category": "Save Money",
+   "own_site": "treecheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Tree Preservation Order Check: Is Your Tree Protected?"
+  },
+  {
+   "order": 62,
+   "section": "vehicle-checks",
+   "slug": "write-off-check-uk-cat-s-and-cat-n-explained.html",
+   "phrase": "write off check uk",
+   "category": "Save Money",
+   "own_site": "writeoffchecker.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Write Off Check UK: Cat S and Cat N Explained Before You Buy"
   }
  ]
 }

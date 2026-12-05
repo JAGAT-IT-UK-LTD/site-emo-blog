@@ -1,0 +1,49 @@
+# New articles from R's n8n writer (Claude credit with a daily cap), published only through tools/article_gate.py. Set up 5 Dec 2026.
+# Rules: tools/n8n_articles.py docstring and docs/N8N-ARTICLE-SPEC.md.
+# Off until switched on: repo variable EMO_N8N_ARTICLES = on. Daily count: EMO_N8N_ARTICLES_PER_DAY (default 40).
+name: emo-n8n-articles
+on:
+  schedule:
+    - cron: "15 6 * * *"   # 06:15 UTC, early in the n8n day so the daily cap is fresh
+  workflow_dispatch:
+    inputs:
+      count: {description: "Articles to try (max 80)", default: "5"}
+      dry: {description: "1 = call n8n and gate only, publish nothing", default: "1"}
+permissions:
+  contents: write
+concurrency: {group: emo-n8n-articles, cancel-in-progress: false}
+jobs:
+  write:
+    if: vars.EMO_N8N_ARTICLES == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Write and gate new articles
+        env:
+          N8N_ARTICLE_URL: https://n8n.srv1569293.hstgr.cloud/webhook/jagat-emo-article
+          N8N_KEY: ${{ secrets.N8N_KEY }}
+          COUNT: ${{ github.event.inputs.count || vars.EMO_N8N_ARTICLES_PER_DAY || '40' }}
+          RUN_MAX_USD: ${{ vars.EMO_N8N_ARTICLES_MAX_USD || '10' }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+        run: python3 tools/n8n_articles.py | tee run.txt
+      - name: Rebuild pages, sitemap and feed
+        if: ${{ (github.event.inputs.dry || '0') != '1' }}
+        run: |
+          if grep -q '^PUBLISHED=0' run.txt; then echo "nothing published"; exit 0; fi
+          python3 -I tools/sync-sitemap-feed.py
+          python3 -I tools/build-preview.py --live
+      - name: Commit
+        if: ${{ (github.event.inputs.dry || '0') != '1' }}
+        run: |
+          # One commit per run, so the box deploys once (uk-vps is short of memory). Straight to main like emo-n8n-improve.
+          rm -f run.txt
+          [ -f .n8n-articles-summary.txt ] || { echo "no summary"; exit 0; }
+          cp .n8n-articles-summary.txt /tmp/summary.txt; rm -f .n8n-articles-summary.txt
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then echo "no changes"; exit 0; fi
+          git config user.name "emo-n8n-articles"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          { echo "content: n8n new articles $(date -u +%Y-%m-%d)"; echo; cat /tmp/summary.txt; echo; echo "Every article passed tools/article_gate.py."; echo "Agent: n8n writer/Claude Sonnet 5.5"; echo "Task: EMO 1,500 articles in December"; } > /tmp/msg.txt
+          git add -A && git commit -q -F /tmp/msg.txt
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
