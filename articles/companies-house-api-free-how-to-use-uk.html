@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB" data-root="/" data-sv="0b2708f2c0" data-theme="indigo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1440">
+<!--emo:meta-->
+<title>Companies House API: Free Key, Rate Limits and How to Use It</title>
+<meta name="description" content="The Companies House API is free: get a key, send it by basic auth and stay under 600 requests in 5 minutes. Plus how people earn from free company data.">
+<link rel="canonical" href="https://earningmoneyonline.co.uk/articles/companies-house-api-free-how-to-use-uk.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarningMoneyOnline.co.uk">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Companies House API: Free Key, Rate Limits and How to Use It">
+<meta property="og:description" content="The Companies House API is free: get a key, send it by basic auth and stay under 600 requests in 5 minutes. Plus how people earn from free company data.">
+<meta property="og:image" content="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta property="og:url" content="https://earningmoneyonline.co.uk/articles/companies-house-api-free-how-to-use-uk.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Companies House API: Free Key, Rate Limits and How to Use It">
+<meta name="twitter:description" content="The Companies House API is free: get a key, send it by basic auth and stay under 600 requests in 5 minutes. Plus how people earn from free company data.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<!--/emo:meta-->
+<link rel="icon" href="/favicon.ico?v=d034b08ced" sizes="any">
+<link rel="icon" href="/favicon.svg?v=17b3fb69fb" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png?v=46b1947cc6" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=be0d2f65ef">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/emo.css?v=2c228e86b5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap"></noscript>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Companies House API: How to Get a Free Key, Stay Under the Rate Limit and Earn From It", "description": "The Companies House API is free: get a key, send it by basic auth and stay under 600 requests in 5 minutes. Plus how people earn from free company data.", "image": ["https://earningmoneyonline.co.uk/images/cover.jpg"], "author": {"@type": "Person", "name": "Ruhul Amin", "url": "https://earningmoneyonline.co.uk"}, "publisher": {"@type": "Organization", "name": "EarningMoneyOnline.co.uk", "url": "https://earningmoneyonline.co.uk", "legalName": "JAGAT IT UK LTD", "logo": "https://earningmoneyonline.co.uk/icon-512.png"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://earningmoneyonline.co.uk/articles/companies-house-api-free-how-to-use-uk.html"}, "articleSection": "Make Money", "datePublished": "2026-12-05", "dateModified": "2026-12-05"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://earningmoneyonline.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Make Money", "item": "https://earningmoneyonline.co.uk/categories/make-money.html"}, {"@type": "ListItem", "position": 3, "name": "Companies House API: How to Get a Free Key, Stay Under the Rate Limit and Earn From It", "item": "https://earningmoneyonline.co.uk/articles/companies-house-api-free-how-to-use-uk.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Companies House API free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The GOV.UK API catalogue says the Companies House API provides access to all the public data it holds on companies free of charge. You need a free developer account and an API key. A separate paid XML gateway search service exists, costing £4.70 a month plus charges for data or documents."}}, {"@type": "Question", "name": "How do I get a Companies House API key?", "acceptedAnswer": {"@type": "Answer", "text": "Register a user account on the Companies House developer hub, create an application and add an API key to it. Send the key as the username in HTTP basic authentication and leave the password blank. You can test calls in the explorer on each reference page before writing any code."}}, {"@type": "Question", "name": "What are the Companies House API rate limits?", "acceptedAnswer": {"@type": "Answer", "text": "You can make up to 600 requests within a five minute period. Requests above that get a 429 Too Many Requests response for the rest of the window, then the count resets. Companies House says applications that need a higher limit can contact it, and it will help where it can."}}, {"@type": "Question", "name": "Is there a free company data API for bulk data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Besides the live API, Companies House publishes a free snapshot of basic company data for live companies as zipped CSV files. The single file dated 5 December 2026 is 470MB, and the snapshot is updated within 5 working days of each month end. It is provided free and unsupported."}}, {"@type": "Question", "name": "Can I use Companies House data in a paid product?", "acceptedAnswer": {"@type": "Answer", "text": "Generally yes, if you follow the licence. Public sector data like this is usually published under the Open Government Licence v3, which allows commercial reuse with attribution. Check the licence for each dataset you use, and never present a name match as a confirmed identity."}}]}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
+<script defer src="/assets/emo.js?v=d9c44d3bf6"></script>
+<script defer src="/js/analytics.js?v=26cb77b01c"></script>
+<script>window.__EMO_PREVIEW={};</script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+<header class="top"><div class="w">
+<a class="logo" href="/" aria-label="EarningMoneyOnline home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop class="lg1" offset="0"/><stop offset="1" stop-color="#f0bd3a"/></linearGradient></defs><circle cx="16" cy="16" r="14.5" fill="url(#lg)" stroke="rgba(255,255,255,.7)"/><circle cx="16" cy="16" r="11" fill="none" stroke="rgba(5,7,13,.25)" stroke-dasharray="2 2.4"/><text x="16" y="22" text-anchor="middle" font-family="system-ui,Arial" font-weight="800" font-size="17" fill="#05070d">&#163;</text></svg><span>Earning<b>Money</b>Online</span></a>
+<nav class="nav" aria-label="Categories"><a class="chip" href="/categories/save-money.html">Save Money</a><a class="chip" href="/categories/make-money.html" aria-current="page">Make Money</a><a class="chip" href="/categories/side-hustles.html">Side Hustles</a><a class="chip" href="/categories/work-career.html">Work &amp; Career</a><a class="chip" href="/categories/tools-reviews.html">Tools &amp; Reviews</a><a class="chip" href="/categories/uk-update.html">UK Update</a><a class="chip" href="/categories/affiliate-marketing.html">Affiliate</a><a class="chip" href="/categories/ai-tools.html">AI Tools</a></nav>
+</div></header>
+<main>
+<section class="ph ah"><div class="w">
+<p class="crumb"><a href="/">Home</a> &middot; <a href="/categories/make-money.html">Make Money</a></p>
+<span class="pill"><!--emo:tag-->Make Money<!--/emo:tag--></span>
+<h1><!--emo:h1-->Companies House API: How to Get a Free Key, Stay Under the Rate Limit and Earn From It<!--/emo:h1--></h1>
+<div class="by"><span><!--emo:when-->Published 5 December 2026 · 8 min read · Figures checked December 2026<!--/emo:when--></span></div>
+</div></section>
+<article class="ab">
+
+<!--emo:body-->
+<p><strong>Yes, the Companies House API is free: Companies House says it gives access to all the public data it holds on companies free of charge, with a limit of 600 requests every five minutes per application.</strong> You need a free account and an API key, sent by HTTP basic authentication. It covers company profiles, officers and people with significant control across a register of 5,485,994 companies at the end of September 2026.</p>
+<p>This guide shows how to get a key, how to stay under the rate limit, and how the API can earn you money. It also shows <a href="https://directorcheck.projectlists.co.uk/">DirectorScreen UK</a>, our own site, as an example of a finished product built on this free data.</p>
+
+<h2 id="what">Companies House API: what you get for free</h2>
+<p>The Companies House Public Data API is read only. You can search for companies and officers, and fetch a company's profile, officers, people with significant control and filing history.</p>
+<p>The developer suite also has a Streaming API for real time changes to the register, a Document API for downloading filing documents, and a sandbox that generates test data. Companies House describes the data returned as live and real time.</p>
+<p>If you need every company at once rather than one at a time, there is also a free bulk download of basic company data for live companies, delivered as zipped CSV files.</p>
+
+<h2 id="figures">The figures that matter before you build</h2>
+<p>All figures below were checked on 5 December 2026 against the source shown.</p>
+<div class="tbl"><table><thead><tr><th>Item</th><th>Figure</th><th>Source</th></tr></thead><tbody>
+<tr><td>Cost of the Companies House API</td><td>Free of charge</td><td><a href="https://www.api.gov.uk/ch/companies-house/" rel="noopener" target="_blank">GOV.UK API catalogue</a></td></tr>
+<tr><td>Rate limit per application</td><td>600 requests in 5 minutes</td><td><a href="https://developer-specs.company-information.service.gov.uk/guides/rateLimiting" rel="noopener" target="_blank">Companies House developer guide</a></td></tr>
+<tr><td>Response once you go over the limit</td><td>HTTP 429 for the rest of the window</td><td><a href="https://developer-specs.company-information.service.gov.uk/guides/rateLimiting" rel="noopener" target="_blank">Companies House developer guide</a></td></tr>
+<tr><td>Companies on the register, end of September 2026</td><td>5,485,994</td><td><a href="https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026" rel="noopener" target="_blank">Companies House statistics</a></td></tr>
+<tr><td>New incorporations, July to September 2026</td><td>193,789</td><td><a href="https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026" rel="noopener" target="_blank">Companies House statistics</a></td></tr>
+<tr><td>Dissolutions, July to September 2026</td><td>214,754</td><td><a href="https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026" rel="noopener" target="_blank">Companies House statistics</a></td></tr>
+<tr><td>Free bulk company data, single file dated 5 December 2026</td><td>470MB zipped CSV</td><td><a href="https://download.companieshouse.gov.uk/en_output.html" rel="noopener" target="_blank">Companies House download</a></td></tr>
+<tr><td>XML gateway search service, a paid alternative</td><td>£4.70 a month plus data charges</td><td><a href="https://www.gov.uk/guidance/companies-house-data-products" rel="noopener" target="_blank">GOV.UK data products</a></td></tr>
+</tbody></table></div>
+<p>The churn figures are why live data matters. Over 400,000 companies were formed or dissolved in a single quarter, so a list you downloaded last month is already out of date for some of them.</p>
+
+<h2 id="key">Companies House API key: how to get one</h2>
+<p>Getting a key takes a few minutes and costs nothing.</p>
+<ol>
+<li><strong>Register.</strong> Create a user account on the Companies House developer hub.</li>
+<li><strong>Create an application.</strong> Add an API key to it. Stream keys and OAuth web clients are separate credentials for other uses.</li>
+<li><strong>Try it in the browser.</strong> Each reference page has an explorer, so you can test a call before you write code.</li>
+<li><strong>Call the API.</strong> Send the key as the username in HTTP basic authentication and leave the password blank. The base address is <code>https://api.company-information.service.gov.uk</code>.</li>
+</ol>
+<p>A first call from the command line looks like this, with your own key and an 8 character company number:</p>
+<pre><code>curl -u YOUR_API_KEY: https://api.company-information.service.gov.uk/company/COMPANY_NUMBER</code></pre>
+<p>Keep the key out of public code. Put it in an environment variable or a secrets store, never in a front end web page where anyone can read it.</p>
+
+<h2 id="limits">Rate limits: how to stay under 600 requests</h2>
+<p>The limit is 600 requests in any five minute window, which averages out at two a second. Go over and every request gets a 429 Too Many Requests reply until the window resets.</p>
+<p>Three habits keep you safe. Cache answers you have already fetched, because a company profile rarely changes hour to hour. Spread batch jobs out instead of firing them all at once. And use the bulk download for whole register work, keeping the API for live lookups.</p>
+<p>If your product genuinely needs more, Companies House says applications that need a higher limit can contact it for help. Ask before you build around a number you do not have.</p>
+
+<h2 id="free-data">Free company data API: how people earn from it</h2>
+<p>Free public data is the raw material for many paid tools. The value you add is the work around it: matching, checking against other lists, presenting results clearly and keeping a dated record.</p>
+<p>Common ideas include supplier checks for small firms, lead lists built from new incorporations by area or SIC code, and alerts when a client files late or changes directors. Our guide on <a href="make-money-from-apis-uk-freelance-and-products.html">making money from APIs</a> covers pricing and the freelance route, and <a href="free-postcode-api-uk-options-and-limits.html">free postcode APIs</a> and the <a href="dvla-api-key-free-vehicle-enquiry-service.html">free DVLA API key</a> show two more public sources you can combine.</p>
+<p>Check the licence before you sell anything built on public data. The sources DirectorScreen UK lists, including the Companies House Public Data API, are published under the Open Government Licence v3.</p>
+
+<h2 id="risk">The risk of skipping a company check</h2>
+<p>For a developer, the cost of ignoring the rate limit is a broken product: every customer request fails with a 429 until the window resets.</p>
+<p>For a business, the bigger loss comes from not checking who you deal with. If a payment reaches a person on the UK Sanctions List, OFSI can impose a penalty of up to £1,000,000 or 50% of the estimated value of the breach, whichever is greater. A criminal breach can carry up to 7 years in prison.</p>
+<p>Our full guide to <a href="sanctions-check-uk-company-and-director.html">sanctions checks on a UK company and director</a> explains the rules in more detail.</p>
+
+<h2 id="ours">DirectorScreen UK: the same data, no code</h2>
+<p>If you only need to check a supplier or client, you do not have to build anything. DirectorScreen UK is a free UK sanctions check for companies and directors. Its data sources page lists the Companies House Public Data API, the register of disqualified directors and the UK Sanctions List, which it keeps its own copy of and refreshes daily.</p>
+<p>Enter a company number and it screens every current director and person with significant control in one pass. The free check shows the company's name, number and status, how many people were screened, and whether each register returned something to review, nothing, or could not be checked.</p>
+<p>It is honest about its limits. A name match is not a confirmed identity, the site is not a government service, and it says it does not meet customer due diligence rules under the Money Laundering Regulations 2017. It does not offer its own API. A paid full report adds graded matches and a dated PDF for your file.</p>
+<h3>How to use it in four steps</h3>
+<ol>
+<li><strong>Find the company number.</strong> It is the 8 character number on invoices, website footers and letterheads.</li>
+<li><strong>Run the check.</strong> Enter it on the <a href="https://directorcheck.projectlists.co.uk/company-director-check">DirectorScreen UK company director check</a>.</li>
+<li><strong>Review any flags.</strong> Compare each possible match's birth month, year and address with the real director.</li>
+<li><strong>Repeat before big payments.</strong> Lists change daily, so check again before each large payment and keep your notes.</li>
+</ol>
+
+<h2 id="faq">Frequently asked</h2>
+<p><strong>Is the Companies House API free?</strong> Yes. The GOV.UK API catalogue says the Companies House API provides access to all the public data it holds on companies free of charge. You need a free developer account and an API key. A separate paid XML gateway search service exists, costing £4.70 a month plus charges for data or documents.</p>
+<p><strong>How do I get a Companies House API key?</strong> Register a user account on the Companies House developer hub, create an application and add an API key to it. Send the key as the username in HTTP basic authentication and leave the password blank. You can test calls in the explorer on each reference page before writing any code.</p>
+<p><strong>What are the Companies House API rate limits?</strong> You can make up to 600 requests within a five minute period. Requests above that get a 429 Too Many Requests response for the rest of the window, then the count resets. Companies House says applications that need a higher limit can contact it, and it will help where it can.</p>
+<p><strong>Is there a free company data API for bulk data?</strong> Yes. Besides the live API, Companies House publishes a free snapshot of basic company data for live companies as zipped CSV files. The single file dated 5 December 2026 is 470MB, and the snapshot is updated within 5 working days of each month end. It is provided free and unsupported.</p>
+<p><strong>Can I use Companies House data in a paid product?</strong> Generally yes, if you follow the licence. Public sector data like this is usually published under the Open Government Licence v3, which allows commercial reuse with attribution. Check the licence for each dataset you use, and never present a name match as a confirmed identity.</p>
+
+<h2 id="sources">Sources and further reading</h2>
+<ul>
+<li><a href="https://www.api.gov.uk/ch/companies-house/" rel="noopener" target="_blank">GOV.UK API catalogue: Companies House</a></li>
+<li><a href="https://developer.company-information.service.gov.uk/get-started" rel="noopener" target="_blank">Companies House developer hub: get started</a></li>
+<li><a href="https://developer.company-information.service.gov.uk/authentication" rel="noopener" target="_blank">Companies House developer hub: authentication</a></li>
+<li><a href="https://developer-specs.company-information.service.gov.uk/guides/rateLimiting" rel="noopener" target="_blank">Companies House: rate limiting</a></li>
+<li><a href="https://download.companieshouse.gov.uk/en_output.html" rel="noopener" target="_blank">Companies House: free company data product</a></li>
+<li><a href="https://www.gov.uk/guidance/companies-house-data-products" rel="noopener" target="_blank">GOV.UK: Companies House data products</a></li>
+<li><a href="https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026/incorporated-companies-in-the-uk-july-to-september-2026" rel="noopener" target="_blank">Companies House: incorporated companies in the UK, July to September 2026</a></li>
+<li><a href="https://www.gov.uk/government/publications/financial-sanctions-enforcement-and-monetary-penalties-guidance/financial-sanctions-enforcement-and-monetary-penalties-guidance" rel="noopener" target="_blank">OFSI: enforcement and monetary penalties guidance</a></li>
+</ul>
+<!--/emo:body-->
+<p class="own-note">EarningMoneyOnline and directorcheck.projectlists.co.uk are both run by JAGAT IT UK LTD.</p>
+</article>
+</main>
+<footer class="ft live"><div class="w">
+<nav aria-label="Site"><a href="/calculators.html">Calculators</a><a href="/money-dates.html">Money dates</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+<p>&copy; 2026 EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, company number 17474995. General guidance, not financial advice.</p>
+</div></footer>
+</body>
+</html>
