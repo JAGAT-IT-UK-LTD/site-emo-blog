@@ -99,6 +99,7 @@ Claude Code, GitHub Copilot; last push 2026-10-15
 
 2026-11-15 later, Claude Opus 5.5: calculators page, UK money dates page, one line footer on every page (full company details on Contact, Terms, Privacy), llms.txt, robots.txt keeps repo files out of search.
 
+2026-12-05, Claude Opus 5.5: traffic drop traced to the Google November 2026 core update (10 to 24 Nov). Nightly n8n rewrite paused (repo variable EMO_N8N_IMPROVE=off). Articles that link a JAGAT site now carry "EarningMoneyOnline and <site> are both run by JAGAT IT UK LTD." FAQPage schema on 453 articles, legal name in publisher data. New article spec docs/N8N-ARTICLE-SPEC.md and gate tools/article_gate.py.
 2026-12-04, Claude Opus 5.5: five high impression, zero click pages rewritten for the queries Google shows them for (best cashback credit cards, best budget phone, driving licence fees, new garage door cost, jobs without a degree). New titles, answer first openings, comparison tables, FAQ, every figure checked today. tools/build-preview.py now uses the "Updated" date for JSON-LD dateModified.
 2026-12-03, Claude Opus 5.5: unslop polish pass (labels in sentence case, two calculator tiles centred, cookie bar and author avatar moved from the old green to indigo, no full stops on short subheadings).
 

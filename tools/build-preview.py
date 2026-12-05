@@ -227,10 +227,24 @@ def icon(name, size=22):
 SITE = "https://earningmoneyonline.co.uk"
 
 
+def faq_pairs(body):
+    """Question and answer pairs from the article's "Frequently asked" section, for FAQPage data (5 Dec 2026, GEO)."""
+    m = re.search(r"<h2[^>]*>\s*Frequently asked.*?</h2>(.*?)(?=<h2|$)", body, re.S | re.I)
+    if not m:
+        return []
+    sec, out = m.group(1), []
+    for q, a in re.findall(r"<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|$)", sec, re.S | re.I):
+        out.append((text(q), " ".join(text(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", a, re.S))))
+    for q, a in re.findall(r"<p[^>]*>\s*<strong>(.*?)</strong>(.*?)</p>", sec, re.S | re.I):
+        out.append((text(q), text(a)))
+    return [(q, a) for q, a in out if q.endswith("?") and len(a) > 20]
+
+
 def ld_json(meta, p=None, rel=""):
     """Structured data in the page itself (analytics.js skips its own copy when this exists)."""
     desc = html.unescape(grab(r'<meta name="description" content="([^"]*)"', meta))
-    publisher = {"@type": "Organization", "name": "EarningMoneyOnline.co.uk", "url": SITE}
+    publisher = {"@type": "Organization", "name": "EarningMoneyOnline.co.uk", "url": SITE,
+                 "legalName": "JAGAT IT UK LTD", "logo": SITE + "/icon-512.png"}
     canon = grab(r'<link rel="canonical" href="([^"]*)"', meta) or SITE + "/" + rel
     if p is None or not rel.startswith("articles/"):
         blocks = [{"@context": "https://schema.org", "@type": "WebSite", "name": "EarningMoneyOnline.co.uk",
@@ -258,6 +272,10 @@ def ld_json(meta, p=None, rel=""):
                            "item": SITE + "/categories/" + TAG2SLUG[p["tag"]] + ".html"})
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title, "item": canon})
         blocks = [art, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs}]
+        faq = faq_pairs(p["body"])
+        if len(faq) >= 2:
+            blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     return "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(b, ensure_ascii=False).replace("</", "<\\/")
                    for b in blocks)
 
@@ -476,6 +494,31 @@ def fix_href(h, page_dir):
     return p + ("#" + frag if frag else "")
 
 
+# Sites run by JAGAT IT UK LTD. An article that links one gets a plain ownership line
+# (UK DMCC Act 2024 hidden advertising rules, ASA CAP code, Google spam policy). 5 Dec 2026.
+OWN_SITES = ("sponsorjobuk.com", "serumocktestonline.co.uk", "lifeintheukmocktests.co.uk", "siamocktests.co.uk",
+             "cpcmocktest.co.uk", "carestaffsync.co.uk", "radoncheck.co.uk", "floodriskpostcodecheck.co.uk",
+             "plantmachinerycheck.co.uk", "epcrentcheck.co.uk", "postcodeiq.co.uk", "phoneanswering.uk",
+             "landlordlicencecheck.co.uk", "shorttermletcheck.co.uk", "writeoffchecker.co.uk", "boatregister.co.uk",
+             "caravanhistorycheck.co.uk", "motorhomehistorycheck.co.uk", "cardrivinginstructor.co.uk",
+             "manvanwithequipment.co.uk", "savemoneytricks.co.uk", "earningfreemoney.co.uk", "aimovieseller.co.uk",
+             "jagatitlimited.com", "tutorjagat.com", "rentjagat.com", "marriagejagat.com", "projectlists.co.uk")
+
+
+def own_note(inner):
+    """One short line naming every JAGAT site the article links, or "" when it links none."""
+    hosts = []
+    for h in re.findall(r'href="https?://([^/"?#]+)', inner, re.I):
+        h = h.lower()
+        h = h[4:] if h.startswith("www.") else h
+        if any(h == d or h.endswith("." + d) for d in OWN_SITES) and h not in hosts:
+            hosts.append(h)
+    if not hosts:
+        return ""
+    names = hosts[0] if len(hosts) == 1 else ", ".join(hosts[:-1]) + " and " + hosts[-1]
+    return '<p class="own-note">EarningMoneyOnline and %s are both run by JAGAT IT UK LTD.</p>\n' % E(names)
+
+
 def page(rel):
     """Rebuild one article style page (an article or a static page like about.html)."""
     s = read(rel)
@@ -508,10 +551,10 @@ def page(rel):
 <article class="ab">
 %s
 %s
-</article>
+%s</article>
 </main>
 """ % (header(cslug), crumb, ('<span class="pill">%s</span>' % wrap("tag", E(tag))) if tag else "",
-       wrap("h1", p["h1"]), by, av_mark, sf, wrap("body", inner))
+       wrap("h1", p["h1"]), by, av_mark, sf, wrap("body", inner), own_note(inner))
     write(rel, head(p["meta"], FONT + (ld_json(p["meta"], p, rel) if LIVE else "")) + body + footer())
 
 
