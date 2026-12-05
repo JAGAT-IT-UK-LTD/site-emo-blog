@@ -518,8 +518,11 @@ def own_note(inner):
             hosts.append(h)
     if not hosts:
         return ""
-    names = hosts[0] if len(hosts) == 1 else ", ".join(hosts[:-1]) + " and " + hosts[-1]
-    return '<p class="own-note">EarningMoneyOnline and %s are both run by JAGAT IT UK LTD.</p>\n' % E(names)
+    if len(hosts) == 1:
+        line = "EarningMoneyOnline and %s are both run by JAGAT IT UK LTD." % hosts[0]
+    else:  # three or more names: "both" would be wrong (fixed 5 Dec 2026)
+        line = "EarningMoneyOnline, %s and %s are all run by JAGAT IT UK LTD." % (", ".join(hosts[:-1]), hosts[-1])
+    return '<p class="own-note">%s</p>\n' % E(line)
 
 
 def page(rel):
