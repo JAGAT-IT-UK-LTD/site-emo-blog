@@ -4,6 +4,7 @@
 Run by .github/workflows/emo-n8n-articles.yml. Env:
   N8N_ARTICLE_URL   n8n writer webhook (POST JSON, one article per call)
   N8N_KEY           shared key, sent as header x-jagat-key
+  N8N_TOPICS_URL    optional n8n daily topic ideas (GET); new slugs are appended to the queue first
   COUNT             articles to try in this run (default 40, max 80)
   RUN_MAX_USD       stop when this run's Claude cost passes this (default 10)
   DRY               "1" = call n8n and run the gate, but publish nothing
@@ -31,7 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "data", "n8n-article-queue.json")
 LOG = os.path.join(ROOT, "docs", "N8N-ARTICLES-LOG.md")
 TEMPLATE = os.path.join(ROOT, "articles", "free-sponsor-jobs-uk-how-to-find-visa-sponsorship.html")
-REVIEW = os.environ.get("RUNNER_TEMP") or __import__("tempfile").mkdtemp()  # outside the repo: nginx serves repo files
+REVIEW = os.path.join(os.environ.get("RUNNER_TEMP") or __import__("tempfile").mkdtemp(), "n8n-articles")  # outside the repo: nginx serves repo files; uploaded as an artifact on dry runs
 SITE = "https://earningmoneyonline.co.uk"
 TODAY = date.today()
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -114,6 +115,65 @@ def fill(item, r):
     return s
 
 
+OWN = [  # keyword in slug or phrase -> our product domain (first match wins)
+    ("mileage", "mileagecheck.projectlists.co.uk"), ("service-history", "servicehistory.projectlists.co.uk"),
+    ("ev-battery", "evbattery.projectlists.co.uk"), ("import", "importcheck.projectlists.co.uk"),
+    ("ex-taxi", "extaxi.projectlists.co.uk"), ("salvage", "salvagebid.projectlists.co.uk"),
+    ("depreciation", "futurevalue.projectlists.co.uk"), ("parking", "pcnappeal.projectlists.co.uk"),
+    ("motorhome", "caravanhistorycheck.co.uk"), ("caravan", "caravanhistorycheck.co.uk"), ("boat", "boatregister.co.uk"),
+    ("plant", "plantmachinerycheck.co.uk"), ("flood", "floodriskpostcodecheck.co.uk"), ("radon", "radoncheck.co.uk"),
+    ("epc", "epcrentcheck.co.uk"), ("landlord", "landlordlicencecheck.co.uk"), ("short-term-let", "shorttermletcheck.co.uk"),
+    ("listed", "listedcheck.projectlists.co.uk"), ("tree", "treecheck.projectlists.co.uk"), ("cil", "cilcheck.projectlists.co.uk"),
+    ("dbs", "dbscheck.projectlists.co.uk"), ("sanction", "directorcheck.projectlists.co.uk"), ("director", "directorcheck.projectlists.co.uk"),
+    ("sia", "siamocktests.co.uk"), ("door-supervisor", "siamocktests.co.uk"), ("cpc", "cpcmocktest.co.uk"),
+    ("seru", "serumocktestonline.co.uk"), ("life-in-the-uk", "lifeintheukmocktests.co.uk"),
+    ("care", "carestaffsync.co.uk"), ("carer", "carestaffsync.co.uk"), ("sponsor", "sponsorjobuk.com"), ("visa", "sponsorjobuk.com"),
+    ("skilled-worker", "sponsorjobuk.com"), ("mot", "motcheck.projectlists.co.uk"), ("car", "motcheck.projectlists.co.uk"),
+]
+SECTION_DEFAULT = {"sponsor-jobs": "sponsorjobuk.com", "care-homes": "carestaffsync.co.uk", "vehicle-checks": "motcheck.projectlists.co.uk"}
+
+
+def map_own(idea):
+    """n8n ideas sometimes say "our vehicle check sites" or "coming soon"; turn that into one real domain or ""."""
+    raw = idea.get("own_site", "") or ""
+    m = re.search(r"([a-z0-9.-]+\.(?:co\.uk|com|uk))", raw)
+    if m:
+        return m.group(1)
+    if idea.get("section") == "apis" or "coming soon" in raw.lower():
+        return "Jagat Data API, coming soon (no link until the hub URL is live)"
+    key = (idea.get("slug", "") + " " + idea.get("phrase", "").replace(" ", "-")).lower()
+    for word, dom in OWN:
+        if word in key:
+            return dom
+    return SECTION_DEFAULT.get(idea.get("section"), "")
+
+
+def merge_topics(data, url, key):
+    """Append n8n's daily topic ideas to the queue: new slugs only, own site mapped to a real domain."""
+    if not url:
+        return 0
+    try:
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"x-jagat-key": key}), timeout=120).read())
+    except Exception as e:
+        print("topics: %s" % e)
+        return 0
+    have = {q["slug"] for q in data["items"]} | set(os.listdir(os.path.join(ROOT, "articles")))
+    order = max([q.get("order", 0) for q in data["items"]] or [0])
+    added = 0
+    for idea in r.get("ideas") or []:
+        slug = re.sub(r"[^a-z0-9-]", "", (idea.get("slug") or "").replace(".html", "").lower())
+        if not slug or slug + ".html" in have:
+            continue
+        order += 1
+        data["items"].append({"order": order, "section": idea.get("section", ""), "slug": slug + ".html",
+                              "phrase": idea.get("phrase", ""), "category": idea.get("category", "Save Money"),
+                              "own_site": map_own(idea), "status": "todo", "source": "n8n topics %s" % TODAY.isoformat()})
+        have.add(slug + ".html")
+        added += 1
+    print("topics: %d new ideas added to the queue" % added)
+    return added
+
+
 def gate(path):
     p = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "article_gate.py"), path], capture_output=True, text=True)
     return p.returncode == 0, [l.strip("- ").strip() for l in p.stdout.splitlines() if l.startswith("  - ")]
@@ -127,6 +187,7 @@ def main():
     cap = float(os.environ.get("RUN_MAX_USD") or 10)
     dry = os.environ.get("DRY") == "1"
     data = json.load(open(QUEUE, encoding="utf-8"))
+    merge_topics(data, os.environ.get("N8N_TOPICS_URL", ""), key)
     todo = sorted((q for q in data["items"] if q.get("status") == "todo"), key=lambda q: q.get("order", 9999))
     spent, tried, published, review, lines = 0.0, 0, [], [], []
     for q in todo:
@@ -157,12 +218,9 @@ def main():
             published.append(q["slug"])
             lines.append("- %s: published" % q["slug"])
         elif ok:
-            os.remove(tmp)
-            lines.append("- %s: passed the gate (dry run)" % q["slug"])
+            lines.append("- %s: passed the gate (dry run, page kept for reading)" % q["slug"])
         else:
-            if dry:
-                os.remove(tmp)
-            else:
+            if not dry:
                 q.update(status="review", note="; ".join(why)[:300])
             review.append(q["slug"])
             lines.append("- %s: gate failed, %s" % (q["slug"], "; ".join(why)[:300]))
