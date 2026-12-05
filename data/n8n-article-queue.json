@@ -1,0 +1,294 @@
+{
+ "updated": "2026-12-05",
+ "note": "Topic queue for NEW articles. Every item must pass tools/article_gate.py and follow docs/N8N-ARTICLE-SPEC.md. Pace: 5 a day in week 1, raised to 15/30/50 only when 60% of last week's new URLs are indexed and impressions hold. Take the lowest order with status todo. Verify own_site live before describing it; name others, do not link them.",
+ "items": [
+  {
+   "order": 1,
+   "section": "sponsor-jobs",
+   "slug": "free-sponsor-jobs-uk-how-to-find-visa-sponsorship.html",
+   "phrase": "free sponsor jobs UK",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05"
+  },
+  {
+   "order": 2,
+   "section": "sponsor-jobs",
+   "slug": "easy-sponsor-jobs-uk-2026-roles-that-still-qualify.html",
+   "phrase": "easy sponsor jobs UK",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05"
+  },
+  {
+   "order": 3,
+   "section": "exams",
+   "slug": "life-in-the-uk-test-practice-free-and-paid-mock-tests.html",
+   "phrase": "Life in the UK test practice",
+   "category": "UK Update",
+   "own_site": "lifeintheukmocktests.co.uk",
+   "status": "published 2026-12-05"
+  },
+  {
+   "order": 4,
+   "section": "exams",
+   "slug": "seru-assessment-practice-mock-tests-uk.html",
+   "phrase": "SERU assessment practice",
+   "category": "Work &amp; Career",
+   "own_site": "serumocktestonline.co.uk",
+   "status": "published 2026-12-05"
+  },
+  {
+   "order": 5,
+   "section": "care-homes",
+   "slug": "care-worker-pay-uk-2026-how-care-homes-pay-and-earn.html",
+   "phrase": "care worker pay UK",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "published 2026-12-05"
+  },
+  {
+   "order": 6,
+   "section": "sponsor-jobs",
+   "slug": "check-uk-employer-sponsor-licence-register.html",
+   "phrase": "check if a UK employer has a sponsor licence",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 7,
+   "section": "sponsor-jobs",
+   "slug": "certificate-of-sponsorship-cost-who-pays-uk.html",
+   "phrase": "certificate of sponsorship cost who pays",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 8,
+   "section": "sponsor-jobs",
+   "slug": "sponsor-job-scams-uk-fees-red-flags.html",
+   "phrase": "sponsor job scams UK",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 9,
+   "section": "sponsor-jobs",
+   "slug": "switch-to-skilled-worker-visa-inside-uk-steps.html",
+   "phrase": "switch to Skilled Worker visa inside the UK",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 10,
+   "section": "sponsor-jobs",
+   "slug": "skilled-worker-visa-salary-threshold-2026-explained.html",
+   "phrase": "Skilled Worker salary threshold 2026",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 11,
+   "section": "sponsor-jobs",
+   "slug": "immigration-skills-charge-employer-cost-uk.html",
+   "phrase": "immigration skills charge employer cost",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 12,
+   "section": "sponsor-jobs",
+   "slug": "sponsor-jobs-for-graduates-uk-graduate-visa-switch.html",
+   "phrase": "sponsor jobs for graduates UK",
+   "category": "Work &amp; Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "todo"
+  },
+  {
+   "order": 13,
+   "section": "exams",
+   "slug": "sia-door-supervisor-test-practice-uk.html",
+   "phrase": "SIA door supervisor practice test",
+   "category": "Work &amp; Career",
+   "own_site": "siamocktests.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 14,
+   "section": "exams",
+   "slug": "sia-licence-cost-uk-training-and-application.html",
+   "phrase": "SIA licence cost UK",
+   "category": "Work &amp; Career",
+   "own_site": "siamocktests.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 15,
+   "section": "exams",
+   "slug": "driver-cpc-module-2-case-study-practice.html",
+   "phrase": "Driver CPC case study practice",
+   "category": "Work &amp; Career",
+   "own_site": "cpcmocktest.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 16,
+   "section": "exams",
+   "slug": "driver-cpc-periodic-training-35-hours-cost-uk.html",
+   "phrase": "Driver CPC 35 hours cost",
+   "category": "Work &amp; Career",
+   "own_site": "cpcmocktest.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 17,
+   "section": "exams",
+   "slug": "car-theory-test-practice-free-vs-paid-uk.html",
+   "phrase": "car theory test practice UK",
+   "category": "UK Update",
+   "own_site": "",
+   "status": "todo"
+  },
+  {
+   "order": 18,
+   "section": "exams",
+   "slug": "drone-flyer-id-test-practice-uk.html",
+   "phrase": "drone Flyer ID test practice",
+   "category": "UK Update",
+   "own_site": "",
+   "status": "todo"
+  },
+  {
+   "order": 19,
+   "section": "exams",
+   "slug": "life-in-the-uk-test-pass-mark-and-retakes.html",
+   "phrase": "Life in the UK test pass mark",
+   "category": "UK Update",
+   "own_site": "lifeintheukmocktests.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 20,
+   "section": "exams",
+   "slug": "seru-assessment-fail-what-happens-next.html",
+   "phrase": "failed SERU assessment what next",
+   "category": "Work &amp; Career",
+   "own_site": "serumocktestonline.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 21,
+   "section": "care-homes",
+   "slug": "how-care-homes-make-money-uk-fees-explained.html",
+   "phrase": "how care homes make money UK",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 22,
+   "section": "care-homes",
+   "slug": "care-home-night-shift-pay-uk.html",
+   "phrase": "care home night shift pay UK",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 23,
+   "section": "care-homes",
+   "slug": "senior-carer-pay-and-how-to-get-promoted-uk.html",
+   "phrase": "senior carer pay UK",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 24,
+   "section": "care-homes",
+   "slug": "care-agency-vs-care-home-work-pay-uk.html",
+   "phrase": "care agency vs care home pay",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 25,
+   "section": "care-homes",
+   "slug": "care-certificate-free-how-long-uk.html",
+   "phrase": "care certificate free how long",
+   "category": "Work &amp; Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 26,
+   "section": "care-homes",
+   "slug": "care-home-staff-rota-software-small-homes-uk.html",
+   "phrase": "care home rota software UK",
+   "category": "Tools &amp; Reviews",
+   "own_site": "carestaffsync.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 27,
+   "section": "apis",
+   "slug": "free-uk-data-apis-for-side-projects.html",
+   "phrase": "free UK data APIs",
+   "category": "Make Money",
+   "own_site": "Jagat Data API, coming soon (no link until the hub URL is live)",
+   "status": "todo"
+  },
+  {
+   "order": 28,
+   "section": "apis",
+   "slug": "make-money-from-apis-uk-freelance-and-products.html",
+   "phrase": "make money with APIs UK",
+   "category": "Make Money",
+   "own_site": "Jagat Data API, coming soon (no link until the hub URL is live)",
+   "status": "todo"
+  },
+  {
+   "order": 29,
+   "section": "apis",
+   "slug": "paid-vs-free-api-limits-what-small-businesses-need.html",
+   "phrase": "paid vs free API UK",
+   "category": "Tools &amp; Reviews",
+   "own_site": "Jagat Data API, coming soon (no link until the hub URL is live)",
+   "status": "todo"
+  },
+  {
+   "order": 30,
+   "section": "save-money",
+   "slug": "free-mot-history-check-before-buying-used-car.html",
+   "phrase": "free MOT history check before buying",
+   "category": "Save Money",
+   "own_site": "our vehicle check sites",
+   "status": "todo"
+  },
+  {
+   "order": 31,
+   "section": "save-money",
+   "slug": "flood-risk-check-before-renting-or-buying-uk.html",
+   "phrase": "flood risk check before renting",
+   "category": "Save Money",
+   "own_site": "floodriskpostcodecheck.co.uk",
+   "status": "todo"
+  },
+  {
+   "order": 32,
+   "section": "save-money",
+   "slug": "radon-check-before-buying-a-house-uk.html",
+   "phrase": "radon check before buying a house",
+   "category": "Save Money",
+   "own_site": "radoncheck.co.uk",
+   "status": "todo"
+  }
+ ]
+}
