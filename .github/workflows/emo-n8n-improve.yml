@@ -1,0 +1,57 @@
+# Nightly article improvement through R's n8n (Claude credit with a daily cap), set up 5 Dec 2026.
+# Replaces the Mac Claude app task emo-nightly-improve (paused in docs/IMPROVE-RULES.md and tools/improve.py).
+# Rules: tools/n8n_improve.py docstring. Kill switch: repo variable EMO_N8N_IMPROVE = off.
+name: emo-n8n-improve
+on:
+  schedule:
+    - cron: "30 22 * * *"   # 22:30 UTC = 22:30 London in winter, before the n8n daily cap resets at London midnight
+  workflow_dispatch:
+    inputs:
+      count: {description: "Articles to try (max 20)", default: "15"}
+      dry: {description: "1 = check only, write nothing", default: "0"}
+permissions:
+  contents: write
+concurrency: {group: emo-n8n-improve, cancel-in-progress: false}
+jobs:
+  improve:
+    if: vars.EMO_N8N_IMPROVE != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Improve the weakest articles
+        env:
+          N8N_IMPROVE_URL: https://n8n.srv1569293.hstgr.cloud/webhook/jagat-emo-improve
+          N8N_KEY: ${{ secrets.N8N_KEY }}
+          COUNT: ${{ github.event.inputs.count || vars.EMO_N8N_COUNT || '15' }}
+          NIGHT_MAX_USD: ${{ vars.EMO_N8N_NIGHT_MAX_USD || '2.5' }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+        run: python3 tools/n8n_improve.py | tee run.txt
+      - name: Rebuild pages
+        if: ${{ (github.event.inputs.dry || '0') != '1' }}
+        run: |
+          if grep -q '^IMPROVED=0' run.txt; then echo "nothing improved"; exit 0; fi
+          python3 -I tools/build-preview.py --live
+      - name: Commit
+        if: ${{ (github.event.inputs.dry || '0') != '1' }}
+        env:
+          DIRECT: ${{ vars.EMO_N8N_AUTOMERGE || 'true' }}
+        run: |
+          # GITHUB_TOKEN may not open PRs in this repo (can_approve_pull_request_reviews is false), so the run
+          # commits straight to main (live in about 5 minutes) or, with EMO_N8N_AUTOMERGE=false, to a branch for review.
+          rm -f run.txt
+          [ -f .n8n-improve-summary.txt ] || { echo "no summary"; exit 0; }
+          cp .n8n-improve-summary.txt /tmp/summary.txt; rm -f .n8n-improve-summary.txt
+          if git diff --quiet; then echo "no changes"; exit 0; fi
+          git config user.name "Grok One Mac"
+          git config user.email "ruhulsedu001@users.noreply.github.com"
+          { echo "content: n8n nightly improve $(date -u +%Y-%m-%d)"; echo; cat /tmp/summary.txt; echo; echo "Dates, URLs, canonicals and links unchanged. Checked by tools/n8n_improve.py."; echo "Agent: Grok One Mac/n8n Claude"; } > /tmp/msg.txt
+          if [ "$DIRECT" = "true" ]; then
+            git add -A && git commit -q -F /tmp/msg.txt
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+          else
+            BR="n8n-improve/$(date -u +%Y-%m-%d)-${{ github.run_id }}"
+            git checkout -b "$BR" && git add -A && git commit -q -F /tmp/msg.txt && git push -q origin "$BR"
+            echo "Pushed branch $BR for review"
+          fi

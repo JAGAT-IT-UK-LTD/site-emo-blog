@@ -1,4 +1,6 @@
 {
+ "paused": true,
+ "paused_note": "5 Dec 2026, R said yes: the Mac task emo-nightly-improve is stopped. It bumped Updated, Figures checked and sitemap lastmod on every rewrite. Replaced by tools/n8n_improve.py (GitHub Action emo-n8n-improve).",
  "updated": "2026-11-15",
  "per_night": 10,
  "items": [

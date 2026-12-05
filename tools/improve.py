@@ -97,6 +97,9 @@ def load():
 
 
 def nxt(n):
+    if load().get("paused"):
+        print("PAUSED since 5 Dec 2026: nightly improvement moved to n8n (.github/workflows/emo-n8n-improve.yml). Do nothing tonight and stop.")
+        return
     for q in [q for q in load()["items"] if q["status"] != "done"][:n]:
         print(q["slug"])
 

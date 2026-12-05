@@ -1,3 +1,13 @@
+# PAUSED, 5 Dec 2026: do not run
+
+R said yes on 5 Dec 2026 to stop the Mac Claude app task `emo-nightly-improve`. If you are that task: do nothing, make no branch, no commit and no PR, and stop now.
+
+Why: after the 24 Nov 2026 core update Google impressions fell from about 4,349 to 214 a week. Each rewrite bumped the Updated date, Figures checked and the sitemap lastmod, and added named household examples, which looks like date churn and made up case studies.
+
+What replaces it: `.github/workflows/emo-n8n-improve.yml` runs `tools/n8n_improve.py` at 22:30 UTC. It sends the weakest articles (order in `data/n8n-improve-queue.json`) one by one to R's n8n, where Claude improves readability and honesty within a daily credit cap. It never adds figures, people or quotes, never changes links, URLs or dates. Log: `docs/N8N-IMPROVE-LOG.md`. Kill switch: repo variable `EMO_N8N_IMPROVE` = `off`.
+
+The rules below are kept for reference only.
+
 # Nightly improvement rules, EarningMoneyOnline
 
 R asked on 9 Nov 2026: every night at 11 pm improve 10 existing articles. Better SEO and keywords, more gripping, easy to read like a book page. No new articles, no big change at once.

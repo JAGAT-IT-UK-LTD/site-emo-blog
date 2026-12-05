@@ -42,7 +42,11 @@ Search Console 28 days: 29 clicks, 7.44K impressions, average position 51.4, 325
 ## Cloudflare cache
 Cloudflare caches CSS and JS for 4 hours. The preview asset URLs carry a content hash (`?v=`) for that reason. The live `css/style.css` has no hash, so a change to it can take up to 4 hours to show.
 
-## Nightly improvement (from 9 Nov 2026)
+## Nightly improvement (from 5 Dec 2026: n8n)
+- The Mac task `emo-nightly-improve` is PAUSED (R said yes, 5 Dec 2026): `docs/IMPROVE-RULES.md` and `tools/improve.py next` tell it to stop. R or Claude should also switch it off in the Claude app on the Mac.
+- New: GitHub Action `emo-n8n-improve` (22:30 UTC) runs `tools/n8n_improve.py`, which sends up to 15 of the weakest articles (`data/n8n-improve-queue.json`) to R's n8n workflow "EMO nightly article improve" (Claude Sonnet, daily credit cap). Checks before writing: same links, images and tables, no new figures, body not shorter than 85%, title and description lengths. Never touches dates or sitemap lastmod. Commits straight to main, live in about 5 minutes (repo variable `EMO_N8N_AUTOMERGE` = `false` pushes a branch for review instead, `EMO_N8N_IMPROVE` = `off` to stop runs). Secret `N8N_KEY`.
+
+## Old nightly improvement (9 Nov to 4 Dec 2026)
 - R asked: every night at 11 pm improve 10 existing articles (SEO, keywords, gripping and easy to read). No new articles.
 - Scheduled task `emo-nightly-improve` on this Mac (Claude app must be open; if it is closed at 11 pm the run starts when it opens).
 - Order: `data/improve-queue.json`, rules: `docs/IMPROVE-RULES.md`, log: `docs/IMPROVE-LOG.md`, helper: `tools/improve.py` (queue, next, check, done, status).
