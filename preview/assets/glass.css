@@ -214,6 +214,7 @@ h2{font-size:clamp(24px,4.2vw,34px);line-height:1.15;letter-spacing:-.02em;margi
 .tbl tr:last-child td{border-bottom:0}
 @media(min-width:760px){.ab{margin:6px auto 30px;padding:56px 56px 52px;font-size:20px;border-radius:22px}.ab:before{inset:14px}}
 .ab p[style]{color:var(--soft)!important;font-size:.85em!important}
+.ab .own-note{color:var(--soft);font-size:.85em;border-top:1px solid rgba(15,23,42,.1);padding-top:.9em;margin-top:1.6em}
 
 /* category list */
 .list{margin-top:8px}
