@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-05",
- "note": "Topic queue for NEW articles. Every item must pass tools/article_gate.py and follow docs/N8N-ARTICLE-SPEC.md. Pace: 5 a day in week 1, raised to 15/30/50 only when 60% of last week's new URLs are indexed and impressions hold. Take the lowest order with status todo. Verify own_site live before describing it; name others, do not link them.",
+ "note": "Topic queue for NEW articles. Every item must pass tools/article_gate.py and follow docs/N8N-ARTICLE-SPEC.md. Pace (R, 5 Dec 2026): about 40 a day to reach 1,500 live in December; index share is watched and reported, it does not slow the pace. Take the lowest order with status todo. Verify own_site live before describing it; name others, do not link them.",
  "items": [
   {
    "order": 1,
@@ -81,7 +81,7 @@
    "phrase": "switch to Skilled Worker visa inside the UK",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 10,
@@ -90,7 +90,7 @@
    "phrase": "Skilled Worker salary threshold 2026",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 11,
@@ -99,7 +99,7 @@
    "phrase": "immigration skills charge employer cost",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 12,
@@ -108,7 +108,7 @@
    "phrase": "sponsor jobs for graduates UK",
    "category": "Work &amp; Career",
    "own_site": "sponsorjobuk.com",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 13,
@@ -171,7 +171,7 @@
    "phrase": "Life in the UK test pass mark",
    "category": "UK Update",
    "own_site": "lifeintheukmocktests.co.uk",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 20,
@@ -180,7 +180,7 @@
    "phrase": "failed SERU assessment what next",
    "category": "Work &amp; Career",
    "own_site": "serumocktestonline.co.uk",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 21,
@@ -207,7 +207,7 @@
    "phrase": "senior carer pay UK",
    "category": "Work &amp; Career",
    "own_site": "carestaffsync.co.uk",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 24,
@@ -216,7 +216,7 @@
    "phrase": "care agency vs care home pay",
    "category": "Work &amp; Career",
    "own_site": "carestaffsync.co.uk",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 25,
@@ -225,7 +225,7 @@
    "phrase": "care certificate free how long",
    "category": "Work &amp; Career",
    "own_site": "carestaffsync.co.uk",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 26,
@@ -234,7 +234,7 @@
    "phrase": "care home rota software UK",
    "category": "Tools &amp; Reviews",
    "own_site": "carestaffsync.co.uk",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 27,
@@ -252,7 +252,7 @@
    "phrase": "make money with APIs UK",
    "category": "Make Money",
    "own_site": "Jagat Data API, coming soon (no link until the hub URL is live)",
-   "status": "writing by hand 2026-12-05"
+   "status": "published 2026-12-05"
   },
   {
    "order": 29,
@@ -589,6 +589,215 @@
    "own_site": "writeoffchecker.co.uk",
    "status": "published 2026-12-05",
    "title": "Write Off Check UK: Cat S and Cat N Explained Before You Buy"
+  },
+  {
+   "order": 63,
+   "section": "vehicle-checks",
+   "slug": "boat-history-check-by-hull-number-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "boatregister.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Boat History Check by Hull Number UK: Stolen and Finance",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 64,
+   "section": "vehicle-checks",
+   "slug": "car-depreciation-calculator-uk-by-reg.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "futurevalue.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Car Depreciation Calculator UK: Value in 3 Years by Reg",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 65,
+   "section": "property-checks",
+   "slug": "community-infrastructure-levy-cil-check-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "cilcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Community Infrastructure Levy: Check Your CIL Bill First",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 66,
+   "section": "property-checks",
+   "slug": "crime-rate-by-postcode-uk-how-to-check.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "nearby.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Crime Rate by Postcode: How to Check It and What It Misses",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 67,
+   "section": "exams",
+   "slug": "door-supervisor-jobs-uk-pay-hours-and-licence.html",
+   "phrase": "",
+   "category": "Work & Career",
+   "own_site": "siamocktests.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Door Supervisor Jobs UK: Pay, Hours and the SIA Licence",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 68,
+   "section": "vehicle-checks",
+   "slug": "ex-taxi-check-by-reg-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "extaxi.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Ex Taxi Check: How to Tell if a Used Car Was a Taxi or PHV",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 69,
+   "section": "care-homes",
+   "slug": "home-care-travel-time-pay-uk-minimum-wage.html",
+   "phrase": "",
+   "category": "Work & Career",
+   "own_site": "carestaffsync.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Care Worker Travel Time Pay: The Minimum Wage Check UK",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 70,
+   "section": "vehicle-checks",
+   "slug": "import-car-vin-check-europe-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "importcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Import Car VIN Check: European Car History Before You Buy",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 71,
+   "section": "property-checks",
+   "slug": "is-this-a-good-area-to-buy-a-house-uk-checks.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "homebuyer.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Is This a Good Area to Buy a House? The UK Checks to Run",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 72,
+   "section": "vehicle-checks",
+   "slug": "is-this-used-car-overpriced-how-to-check.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "dealcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Is This Used Car Overpriced? How to Check Before You Pay",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 73,
+   "section": "property-checks",
+   "slug": "major-projects-near-my-postcode-blight-check.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "blightcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Major Projects Near Me: Check a Postcode Before You Buy",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 74,
+   "section": "vehicle-checks",
+   "slug": "motorhome-history-check-uk-before-buying.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "caravanhistorycheck.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Motorhome History Check UK: Finance, Write Offs and Damp",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 75,
+   "section": "vehicle-checks",
+   "slug": "parking-charge-notice-appeal-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "pcnappeal.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Parking Charge Notice Appeal UK: Free Grounds and Deadlines",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 76,
+   "section": "vehicle-checks",
+   "slug": "plant-machinery-check-before-buying-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "plantmachinerycheck.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Plant Machinery Check UK: Avoid Buying Stolen Plant",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 77,
+   "section": "vehicle-checks",
+   "slug": "salvage-auction-car-prices-uk-what-to-bid.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "salvagebid.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Salvage Auction Cars UK: What to Bid on a Cat S or Cat N",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 78,
+   "section": "apis",
+   "slug": "sanctions-check-uk-company-and-director.html",
+   "phrase": "",
+   "category": "Work & Career",
+   "own_site": "directorcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Sanctions Check UK: How to Screen a Company and Directors",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 79,
+   "section": "sponsor-jobs",
+   "slug": "sponsored-jobs-uk-london-sectors-and-pay.html",
+   "phrase": "",
+   "category": "Work & Career",
+   "own_site": "sponsorjobuk.com",
+   "status": "published 2026-12-05",
+   "title": "Sponsored Jobs UK London: Sectors, Pay and the Visa Bar",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 80,
+   "section": "vehicle-checks",
+   "slug": "used-van-check-before-buying-uk.html",
+   "phrase": "",
+   "category": "Save Money",
+   "own_site": "motcheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Used Van Check UK: MOT History, Mileage and Fleet Vans",
+   "source": "written by hand 2026-12-05"
+  },
+  {
+   "order": 81,
+   "section": "exams",
+   "slug": "which-dbs-check-do-i-need-basic-standard-enhanced.html",
+   "phrase": "",
+   "category": "Work & Career",
+   "own_site": "dbscheck.projectlists.co.uk",
+   "status": "published 2026-12-05",
+   "title": "Which DBS Check Do I Need? Basic, Standard or Enhanced",
+   "source": "written by hand 2026-12-05"
   }
  ]
 }

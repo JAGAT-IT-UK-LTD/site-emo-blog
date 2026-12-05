@@ -77,9 +77,30 @@ def articles():
     return out
 
 
+URL_BLOCK = re.compile(r"[ \t]*<url>\s*<loc>([^<]+)</loc>.*?</url>\n?", re.S)
+
+
+def dedupe(s):
+    # Older entries are written over several lines; the one line pattern missed them and added
+    # 26 URLs a second time (found 5 Dec 2026). Keep the first block for each URL.
+    seen = set()
+
+    def keep(m):
+        if m.group(1) in seen:
+            return ""
+        seen.add(m.group(1))
+        return m.group(0)
+    return URL_BLOCK.sub(keep, s)
+
+
+def set_lastmod(s, loc, old, new):
+    return re.sub(r"(<loc>%s</loc>\s*<lastmod>)%s(</lastmod>)" % (re.escape(loc), re.escape(old)),
+                  lambda m: m.group(1) + new + m.group(2), s, count=1)
+
+
 def sync_sitemap(arts, check):
-    s = read("sitemap.xml")
-    have = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", s))
+    s = dedupe(read("sitemap.xml"))
+    have = dict(re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", s))
     missing, bumped = [], 0
     for a in arts:
         loc = "%s/articles/%s" % (SITE, a["f"])
@@ -87,8 +108,7 @@ def sync_sitemap(arts, check):
         if loc not in have:
             missing.append((loc, lm))
         elif have[loc] < lm:
-            s = s.replace("<loc>%s</loc><lastmod>%s</lastmod>" % (loc, have[loc]),
-                          "<loc>%s</loc><lastmod>%s</lastmod>" % (loc, lm))
+            s = set_lastmod(s, loc, have[loc], lm)
             bumped += 1
     if check:
         for loc, _ in missing:
@@ -104,7 +124,7 @@ def sync_sitemap(arts, check):
     for loc, lm in pages.items():
         old = have.get(loc)
         if old and old < lm:
-            s = s.replace("<loc>%s</loc><lastmod>%s</lastmod>" % (loc, old), "<loc>%s</loc><lastmod>%s</lastmod>" % (loc, lm))
+            s = set_lastmod(s, loc, old, lm)
     add = "".join('  <url><loc>%s</loc><lastmod>%s</lastmod><priority>0.9</priority></url>\n' % m for m in missing)
     s = s.replace("</urlset>", add + "</urlset>")
     write("sitemap.xml", s)
