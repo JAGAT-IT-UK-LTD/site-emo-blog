@@ -265,7 +265,7 @@ if(document.readyState!=='loading'){ emoUiInit2(); } else { document.addEventLis
     }
 
     /* 2. Organization, once per page */
-    ld({'@context':'https://schema.org','@type':'Organization','@id':SITE+'/#org','name':'EarningMoneyOnline.co.uk','url':SITE,'description':'UK personal finance and consumer guides with real figures and named sources.','areaServed':{'@type':'Country','name':'United Kingdom'},'founder':{'@type':'Person','name':'Ruhul Amin'},'publishingPrinciples':SITE+'/affiliate-disclosure.html'});
+    ld({'@context':'https://schema.org','@type':'Organization','@id':SITE+'/#org','name':'EarningMoneyOnline.co.uk','url':SITE,'description':'UK personal finance and consumer guides with real figures and named sources.','areaServed':{'@type':'Country','name':'United Kingdom'},'legalName':'JAGAT IT UK LTD','founder':{'@type':'Person','name':'Ruhul Amin'},'publishingPrinciples':SITE+'/affiliate-disclosure.html'});
 
     if(!isArticle) return;
 
@@ -273,7 +273,8 @@ if(document.readyState!=='loading'){ emoUiInit2(); } else { document.addEventLis
     var heads=[].slice.call(document.querySelectorAll('h2'));
     var faqH=null;
     for(var i=0;i<heads.length;i++){ if(/^frequently asked/i.test(txt(heads[i]))){ faqH=heads[i]; break; } }
-    if(faqH){
+    var hasFaq=[].some.call(document.querySelectorAll('script[type="application/ld+json"]'),function(x){return /"FAQPage"/.test(x.textContent);});
+    if(faqH && !hasFaq){ /* the build already writes FAQPage on most articles (5 Dec 2026) */
       var qs=[], n=faqH.nextElementSibling;
       while(n && n.tagName!=='H2'){
         if(n.tagName==='P'){
