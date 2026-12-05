@@ -21,3 +21,4 @@ android/keystore/
 # Local Claude app files (preview server config)
 .claude/
 .n8n-improve-summary.txt
+__pycache__/
