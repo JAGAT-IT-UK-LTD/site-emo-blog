@@ -82,8 +82,11 @@ GSAP = ('<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"
         'crossorigin="anonymous" defer></script>')
 FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+        # Loaded without blocking the first paint (5 Dec 2026 speed pass); display=swap keeps the same final look.
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@'
-        '0,7..72,400;0,7..72,700;1,7..72,400&display=swap">\n')
+        '0,7..72,400;0,7..72,700;1,7..72,400&display=swap" media="print" onload="this.media=\'all\'">\n'
+        '<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@'
+        '0,7..72,400;0,7..72,700;1,7..72,400&display=swap"></noscript>\n')
 TRADING = ("EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, "
            "company number 17474995. Registered office: 164 High Street, London Colney, St Albans, "
            "Hertfordshire, England, AL2 1QF.")
