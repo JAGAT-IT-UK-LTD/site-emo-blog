@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB" data-root="/" data-sv="d5da5692f5" data-theme="indigo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1440">
+<!--emo:meta-->
+<title>MOT History API: How to Get Access and the DVSA Limits</title>
+<meta name="description" content="MOT history API access: register with DVSA, wait up to 5 working days, then make 500,000 calls a day. The key, token, rate limits and bulk files explained.">
+<link rel="canonical" href="https://earningmoneyonline.co.uk/articles/mot-history-api-uk-how-to-get-access.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarningMoneyOnline.co.uk">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="MOT History API: How to Get Access and the DVSA Limits">
+<meta property="og:description" content="MOT history API access: register with DVSA, wait up to 5 working days, then make 500,000 calls a day. The key, token, rate limits and bulk files explained.">
+<meta property="og:image" content="https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta property="og:url" content="https://earningmoneyonline.co.uk/articles/mot-history-api-uk-how-to-get-access.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MOT History API: How to Get Access and the DVSA Limits">
+<meta name="twitter:description" content="MOT history API access: register with DVSA, wait up to 5 working days, then make 500,000 calls a day. The key, token, rate limits and bulk files explained.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<!--/emo:meta-->
+<link rel="icon" href="/favicon.ico?v=d034b08ced" sizes="any">
+<link rel="icon" href="/favicon.svg?v=17b3fb69fb" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png?v=46b1947cc6" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=be0d2f65ef">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/emo.css?v=2c228e86b5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap"></noscript>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "MOT History API: How to Get Access, the DVSA Key and the Rate Limits", "description": "MOT history API access: register with DVSA, wait up to 5 working days, then make 500,000 calls a day. The key, token, rate limits and bulk files explained.", "image": ["https://earningmoneyonline.co.uk/images/cover.jpg"], "author": {"@type": "Person", "name": "Ruhul Amin", "url": "https://earningmoneyonline.co.uk"}, "publisher": {"@type": "Organization", "name": "EarningMoneyOnline.co.uk", "url": "https://earningmoneyonline.co.uk", "legalName": "JAGAT IT UK LTD", "logo": "https://earningmoneyonline.co.uk/icon-512.png"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://earningmoneyonline.co.uk/articles/mot-history-api-uk-how-to-get-access.html"}, "articleSection": "Make Money", "datePublished": "2026-12-06", "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://earningmoneyonline.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Make Money", "item": "https://earningmoneyonline.co.uk/categories/make-money.html"}, {"@type": "ListItem", "position": 3, "name": "MOT History API: How to Get Access, the DVSA Key and the Rate Limits", "item": "https://earningmoneyonline.co.uk/articles/mot-history-api-uk-how-to-get-access.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the MOT history API free?", "acceptedAnswer": {"@type": "Answer", "text": "DVSA's documentation and registration pages, read on 6 December 2026, do not list any charge for the MOT history API, and anyone can apply as an individual or a business. They also do not say in writing that it is free. If cost matters to your business plan, ask DVSA support before you build."}}, {"@type": "Question", "name": "How do I get a DVSA MOT API key?", "acceptedAnswer": {"@type": "Answer", "text": "Fill in the registration form on DVSA's MOT history API documentation site with your name, contact email and postal address. DVSA reviews it within up to 5 working days. You then receive a client ID, client secret and API key, and you use them to request an OAuth 2.0 token for each session."}}, {"@type": "Question", "name": "What are the MOT API rate limits?", "acceptedAnswer": {"@type": "Answer", "text": "DVSA allows 500,000 requests a day, an average of 15 requests a second and bursts of 10. Going over any limit returns HTTP 429. Going over the daily quota restricts your key for 24 hours from that moment, and it is reinstated automatically afterwards, so build a counter into your code."}}, {"@type": "Question", "name": "Can I download all MOT data in bulk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, approved users can call the bulk download endpoint. It returns a full file generated every Sunday and delta files generated daily, each covering the previous 24 hours. New files are available from 8am. DVSA notes that heavy vehicle detail in the files is not yet complete."}}, {"@type": "Question", "name": "Do I need the API just to check one car?", "acceptedAnswer": {"@type": "Answer", "text": "No. GOV.UK's own check MOT history service and our free MOTCheck UK site both show a vehicle's MOT results and mileage from the registration number alone. The API only makes sense when you need the data inside your own app, dealer system or fleet spreadsheet."}}]}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
+<script defer src="/assets/emo.js?v=d9c44d3bf6"></script>
+<script defer src="/js/analytics.js?v=26cb77b01c"></script>
+<script>window.__EMO_PREVIEW={};</script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+<header class="top"><div class="w">
+<a class="logo" href="/" aria-label="EarningMoneyOnline home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop class="lg1" offset="0"/><stop offset="1" stop-color="#f0bd3a"/></linearGradient></defs><circle cx="16" cy="16" r="14.5" fill="url(#lg)" stroke="rgba(255,255,255,.7)"/><circle cx="16" cy="16" r="11" fill="none" stroke="rgba(5,7,13,.25)" stroke-dasharray="2 2.4"/><text x="16" y="22" text-anchor="middle" font-family="system-ui,Arial" font-weight="800" font-size="17" fill="#05070d">&#163;</text></svg><span>Earning<b>Money</b>Online</span></a>
+<nav class="nav" aria-label="Categories"><a class="chip" href="/categories/save-money.html">Save Money</a><a class="chip" href="/categories/make-money.html" aria-current="page">Make Money</a><a class="chip" href="/categories/side-hustles.html">Side Hustles</a><a class="chip" href="/categories/work-career.html">Work &amp; Career</a><a class="chip" href="/categories/tools-reviews.html">Tools &amp; Reviews</a><a class="chip" href="/categories/uk-update.html">UK Update</a><a class="chip" href="/categories/affiliate-marketing.html">Affiliate</a><a class="chip" href="/categories/ai-tools.html">AI Tools</a></nav>
+</div></header>
+<main>
+<section class="ph ah"><div class="w">
+<p class="crumb"><a href="/">Home</a> &middot; <a href="/categories/make-money.html">Make Money</a></p>
+<span class="pill"><!--emo:tag-->Make Money<!--/emo:tag--></span>
+<h1><!--emo:h1-->MOT History API: How to Get Access, the DVSA Key and the Rate Limits<!--/emo:h1--></h1>
+<div class="by"><span><!--emo:when-->Published 6 December 2026 · 9 min read · Figures checked December 2026<!--/emo:when--></span></div>
+</div></section>
+<article class="ab">
+
+<!--emo:body-->
+<p><strong>The MOT history API is DVSA's official REST service for MOT test data, and you get access by registering on DVSA's documentation site.</strong> Review takes up to 5 working days. Once approved, you send an API key plus an OAuth 2.0 token with each call, and you can make up to 500,000 requests a day at an average of 15 a second. It covers cars, vans and motorcycles tested in Great Britain since 2005 and in Northern Ireland since 2017.</p>
+<p>This guide is for developers and small businesses who want MOT data inside an app, a dealer tool or a fleet sheet. If you only need to check one car before you buy it, you do not need the API at all: our free <a href="https://motcheck.projectlists.co.uk" rel="noopener" target="_blank">MOTCheck UK</a> shows the same official MOT record by registration, with no sign up.</p>
+
+<div class="short-version"><strong>The short version</strong>
+<ul>
+<li>Register at DVSA's MOT history API documentation site, as an individual or for a business. You give your name, contact email and postal address.</li>
+<li>Every request needs two things: an <strong>X-API-Key</strong> header and a bearer token from Microsoft Entra ID, using the client credentials flow.</li>
+<li>Limits: <strong>500,000 requests a day</strong>, an average of <strong>15 a second</strong>, bursts of <strong>10</strong>. Break the daily quota and the key is restricted for 24 hours.</li>
+</ul></div>
+
+<div class="toc"><strong>What this covers</strong>
+<ol>
+<li><a href="#figures">MOT history API rules in figures</a></li>
+<li><a href="#key">How to get a DVSA MOT API key</a></li>
+<li><a href="#limits">MOT API rate limits and how to stay inside them</a></li>
+<li><a href="#bulk">MOT data for developers: calls or bulk files?</a></li>
+<li><a href="#risk">What it costs you to get this wrong</a></li>
+<li><a href="#steps">When you do not need the API: MOTCheck UK in four steps</a></li>
+<li><a href="#faq">Frequently asked</a></li>
+</ol></div>
+
+<h2 id="figures">MOT history API rules in figures</h2>
+<p>Every figure below comes from DVSA's own API documentation or from GOV.UK, read on 6 December 2026. The documentation is the document that binds you, so check it again before you launch.</p>
+<div class="tbl"><table><thead><tr><th>Rule</th><th>The figure</th><th>Source</th></tr></thead><tbody>
+<tr><td>Daily quota</td><td>500,000 requests a day</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/rate-limits/" rel="noopener" target="_blank">DVSA rate limits</a></td></tr>
+<tr><td>Average rate and burst</td><td>15 requests a second on average, bursts of 10</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/rate-limits/" rel="noopener" target="_blank">DVSA rate limits</a></td></tr>
+<tr><td>Going over the daily quota</td><td>Key restricted for 24 hours, then reinstated automatically</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/rate-limits/" rel="noopener" target="_blank">DVSA rate limits</a></td></tr>
+<tr><td>Access token life</td><td>60 minutes from issue</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/authentication/" rel="noopener" target="_blank">DVSA authentication</a></td></tr>
+<tr><td>Client secret</td><td>Expires every 2 years, reminders 30 and 14 days before</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/authentication/" rel="noopener" target="_blank">DVSA authentication</a></td></tr>
+<tr><td>Unused API key</td><td>Revoked after 90 days without use</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/authentication/" rel="noopener" target="_blank">DVSA authentication</a></td></tr>
+<tr><td>Registration review</td><td>Up to 5 working days, longer when busy</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/register" rel="noopener" target="_blank">DVSA registration</a></td></tr>
+<tr><td>Coverage, cars, vans and motorcycles</td><td>Great Britain since 2005, Northern Ireland since 2017</td><td><a href="https://documentation.history.mot.api.gov.uk/" rel="noopener" target="_blank">DVSA MOT history API</a></td></tr>
+<tr><td>Bulk data</td><td>Full file every Sunday, delta files daily, available from 8am</td><td><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/download-vehicle-mot-history-data/" rel="noopener" target="_blank">DVSA bulk download</a></td></tr>
+<tr><td>Fine for driving without a valid MOT</td><td>Up to £1,000</td><td><a href="https://www.gov.uk/getting-an-mot" rel="noopener" target="_blank">GOV.UK, getting an MOT</a></td></tr>
+<tr><td>Maximum MOT fee, car</td><td>£54.85</td><td><a href="https://www.gov.uk/getting-an-mot/mot-test-fees" rel="noopener" target="_blank">GOV.UK, MOT fees</a></td></tr>
+</tbody></table></div>
+<p class="meta">Read on 6 December 2026. None of the DVSA pages we read state a charge for the API, but none confirm it is free either, so check with DVSA support if price matters to your plan.</p>
+
+<h2 id="key">How to get a DVSA MOT API key</h2>
+<p>The registration page says you can apply on behalf of an organisation, a business or as an individual. The form asks for your name, a contact email and a postal address, and DVSA links its privacy notice for you to read first.</p>
+<p>Once approved, DVSA sends your credentials. Authentication then works in two layers:</p>
+<ol>
+<li><strong>A bearer token.</strong> You request it from Microsoft Entra ID at the login.microsoftonline.com token endpoint, using your client ID and secret with the client credentials flow. The scope is tapi.dvsa.gov.uk/.default.</li>
+<li><strong>The API key.</strong> Send it in the X-API-Key header next to the Authorization header on every call.</li>
+</ol>
+<p>Cache the token. DVSA says tokens last 60 minutes and warns that asking for a new one on every request causes errors. Note that its own sample response shows a shorter expiry value, so read the expires_in field your token actually returns.</p>
+
+<h2 id="limits">MOT API rate limits and how to stay inside them</h2>
+<p>Go over any limit and you receive HTTP 429 Too Many Requests. Go over the daily quota and the key is restricted for 24 hours from the moment you crossed it. Your app is effectively offline until the next day.</p>
+<p>Three habits keep you safe:</p>
+<ul>
+<li>Queue requests and release them at a steady rate below 15 a second, with no more than 10 at once.</li>
+<li>Store each answer. An MOT record only changes when a new test happens, so you rarely need to fetch the same car twice in a day.</li>
+<li>Count calls yourself and stop well before 500,000, so a bug or a scraper on your site cannot lock you out.</li>
+</ul>
+
+<h2 id="bulk">MOT data for developers: calls or bulk files?</h2>
+<p>If your product needs many vehicles, the bulk route is kinder to your quota. The bulk-download endpoint returns links to the latest full file, generated every Sunday, plus a delta file for each day since.</p>
+<p>DVSA gives an example: call it on a Wednesday and you get five links, one full file and four daily deltas. Load the full file once a week, apply the deltas each morning after 8am, and you hold a near current copy without hitting the live endpoint for every lookup.</p>
+<p>The MOT history API is one of several free government APIs a small business can build on. Our guide to the <a href="/articles/dvla-api-key-free-vehicle-enquiry-service.html">DVLA vehicle enquiry API key</a> covers tax and MOT status from DVLA, and <a href="/articles/make-money-from-apis-uk-freelance-and-products.html">how to make money with APIs in the UK</a> covers turning open data into paid work.</p>
+
+<h2 id="risk">What it costs you to get this wrong</h2>
+<p>For a developer, the losses are practical. A key that sits unused for 90 days is revoked, so a seasonal tool can come back in spring to find it no longer works. A client secret that runs past its 2 year expiry stops your tokens, and DVSA only emails you twice before that happens.</p>
+<p>For the drivers and buyers your product serves, the stakes are money. GOV.UK says driving without a valid MOT can bring a fine of up to £1,000. A used car bought without reading its MOT history can carry a mileage that went backwards, or advisories that turn into a failed test at up to £54.85 a time plus repairs.</p>
+<p>So if you build on this data, show the mileage at each test clearly, and flag any reading that is lower than the one before. That is the single most useful thing the record can tell a buyer.</p>
+
+<h2 id="steps">When you do not need the API: MOTCheck UK in four steps</h2>
+<p>Many people searching for an MOT API only want to check a handful of cars. Registering, waiting up to 5 working days and writing token code is a lot of work for that.</p>
+<p><a href="https://motcheck.projectlists.co.uk" rel="noopener" target="_blank">MOTCheck UK</a> is our free site that reads the official MOT record for you. We read its live pages on 6 December 2026. It shows every MOT test with its mileage, every advisory and defect, and a clocking verdict that flags any mileage lower than the reading before. It is free and needs no sign up. It says plainly that it is not DVSA, DVLA or a government service, and that finance, write-off and stolen data are not part of the free check.</p>
+<ol>
+<li>Open <a href="https://motcheck.projectlists.co.uk" rel="noopener" target="_blank">MOTCheck UK</a> on your phone or laptop.</li>
+<li>Type the registration number of the car, van or motorcycle.</li>
+<li>Read the list of tests from newest to oldest, with the mileage, advisories and defects at each one.</li>
+<li>Check the clocking verdict. If a mileage drops, ask the seller why before you pay anything.</li>
+</ol>
+<p>MOTCheck UK does not offer an API or developer access on the pages we read. If you need the data inside your own software, the DVSA route above is the one to use. For what the MOT record can and cannot tell you, read our guide to <a href="/articles/mot-history-check-what-it-shows-and-what-it-misses.html">what an MOT history check shows and misses</a>.</p>
+
+<h2 id="faq">Frequently asked</h2>
+<p><strong>Is the MOT history API free?</strong> DVSA's documentation and registration pages, read on 6 December 2026, do not list any charge for the MOT history API, and anyone can apply as an individual or a business. They also do not say in writing that it is free. If cost matters to your business plan, ask DVSA support before you build.</p>
+<p><strong>How do I get a DVSA MOT API key?</strong> Fill in the registration form on DVSA's MOT history API documentation site with your name, contact email and postal address. DVSA reviews it within up to 5 working days. You then receive a client ID, client secret and API key, and you use them to request an OAuth 2.0 token for each session.</p>
+<p><strong>What are the MOT API rate limits?</strong> DVSA allows 500,000 requests a day, an average of 15 requests a second and bursts of 10. Going over any limit returns HTTP 429. Going over the daily quota restricts your key for 24 hours from that moment, and it is reinstated automatically afterwards, so build a counter into your code.</p>
+<p><strong>Can I download all MOT data in bulk?</strong> Yes, approved users can call the bulk download endpoint. It returns a full file generated every Sunday and delta files generated daily, each covering the previous 24 hours. New files are available from 8am. DVSA notes that heavy vehicle detail in the files is not yet complete.</p>
+<p><strong>Do I need the API just to check one car?</strong> No. GOV.UK's own check MOT history service and our free MOTCheck UK site both show a vehicle's MOT results and mileage from the registration number alone. The API only makes sense when you need the data inside your own app, dealer system or fleet spreadsheet.</p>
+
+<div class="verdict"><h2>The verdict</h2>
+<p><strong>The MOT history API is open to individuals and businesses, and its limits are generous for a small product.</strong> The traps are operational: a revoked key after 90 quiet days, a 24 hour lockout after a quota breach, and a secret that expires every 2 years. If you only need to check a car, skip the code and use a free MOT history check instead.</p>
+</div>
+
+<div class="resources"><h3>Sources and further reading</h3>
+<ul>
+<li><a href="https://documentation.history.mot.api.gov.uk/" rel="noopener" target="_blank">MOT history API documentation, DVSA</a>. Coverage by vehicle type and year.</li>
+<li><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/rate-limits/" rel="noopener" target="_blank">Rate limits, DVSA</a>. 500,000 a day, 15 a second, bursts of 10, the 24 hour restriction.</li>
+<li><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/authentication/" rel="noopener" target="_blank">Authentication, DVSA</a>. Token flow, 60 minute tokens, 2 year secrets, 90 day revocation.</li>
+<li><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/register" rel="noopener" target="_blank">Register for the MOT history API, DVSA</a>. Who can apply and the 5 working day review.</li>
+<li><a href="https://documentation.history.mot.api.gov.uk/mot-history-api/download-vehicle-mot-history-data/" rel="noopener" target="_blank">Download vehicle and MOT history data, DVSA</a>. Weekly bulk and daily delta files.</li>
+<li><a href="https://www.gov.uk/getting-an-mot" rel="noopener" target="_blank">Getting an MOT, GOV.UK</a> and <a href="https://www.gov.uk/getting-an-mot/mot-test-fees" rel="noopener" target="_blank">MOT test fees, GOV.UK</a>. The £1,000 fine and the £54.85 car fee.</li>
+<li><a href="https://motcheck.projectlists.co.uk" rel="noopener" target="_blank">MOTCheck UK</a>, our own site, read on 6 December 2026.</li>
+</ul></div>
+
+<div class="resources"><h3>More from this site</h3>
+<ul>
+<li><a href="/articles/dvla-api-key-free-vehicle-enquiry-service.html">DVLA API key: the free vehicle enquiry service</a></li>
+<li><a href="/articles/companies-house-api-free-how-to-use-uk.html">Companies House API: a free key and the rate limit</a></li>
+<li><a href="/articles/free-postcode-api-uk-options-and-limits.html">Free postcode API UK: options and limits</a></li>
+</ul></div>
+<!--/emo:body-->
+<p class="own-note">EarningMoneyOnline and motcheck.projectlists.co.uk are both run by JAGAT IT UK LTD.</p>
+</article>
+</main>
+<footer class="ft live"><div class="w">
+<nav aria-label="Site"><a href="/calculators.html">Calculators</a><a href="/money-dates.html">Money dates</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+<p>&copy; 2026 EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, company number 17474995. General guidance, not financial advice.</p>
+</div></footer>
+</body>
+</html>
