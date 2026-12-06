@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB" data-root="/" data-sv="d5da5692f5" data-theme="indigo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1440">
+<!--emo:meta-->
+<title>Land Registry Price Paid Data: Free Downloads and the API</title>
+<meta name="description" content="Land Registry price paid data is free: every England and Wales sale since 1995, updated monthly. How to download it, query it and the licence rules.">
+<link rel="canonical" href="https://earningmoneyonline.co.uk/articles/land-registry-price-paid-data-api-uk.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EarningMoneyOnline.co.uk">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Land Registry Price Paid Data: Free Downloads and the API">
+<meta property="og:description" content="Land Registry price paid data is free: every England and Wales sale since 1995, updated monthly. How to download it, query it and the licence rules.">
+<meta property="og:image" content="https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta property="og:url" content="https://earningmoneyonline.co.uk/articles/land-registry-price-paid-data-api-uk.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Land Registry Price Paid Data: Free Downloads and the API">
+<meta name="twitter:description" content="Land Registry price paid data is free: every England and Wales sale since 1995, updated monthly. How to download it, query it and the licence rules.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<!--/emo:meta-->
+<link rel="icon" href="/favicon.ico?v=d034b08ced" sizes="any">
+<link rel="icon" href="/favicon.svg?v=17b3fb69fb" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png?v=46b1947cc6" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=be0d2f65ef">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/emo.css?v=2c228e86b5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap"></noscript>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Land Registry Price Paid Data: Free Sold Prices, Downloads and the API", "description": "Land Registry price paid data is free: every England and Wales sale since 1995, updated monthly. How to download it, query it and the licence rules.", "image": ["https://earningmoneyonline.co.uk/images/cover.jpg"], "author": {"@type": "Person", "name": "Ruhul Amin", "url": "https://earningmoneyonline.co.uk"}, "publisher": {"@type": "Organization", "name": "EarningMoneyOnline.co.uk", "url": "https://earningmoneyonline.co.uk", "legalName": "JAGAT IT UK LTD", "logo": "https://earningmoneyonline.co.uk/icon-512.png"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://earningmoneyonline.co.uk/articles/land-registry-price-paid-data-api-uk.html"}, "articleSection": "Make Money", "datePublished": "2026-12-06", "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://earningmoneyonline.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Make Money", "item": "https://earningmoneyonline.co.uk/categories/make-money.html"}, {"@type": "ListItem", "position": 3, "name": "Land Registry Price Paid Data: Free Sold Prices, Downloads and the API", "item": "https://earningmoneyonline.co.uk/articles/land-registry-price-paid-data-api-uk.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Land Registry price paid data free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. HM Land Registry publishes price paid data for England and Wales free under the Open Government Licence. You can download the complete file, yearly or monthly files, or search it online. You must show the credit line it gives, and the address data has extra limits set by Royal Mail and Ordnance Survey."}}, {"@type": "Question", "name": "How can I see house prices by postcode free?", "acceptedAnswer": {"@type": "Answer", "text": "Use HM Land Registry's price paid report builder on landregistry.data.gov.uk. Type a postcode, choose the property type and dates, and ask for up to 100, 1,000 or all results. It shows sales registered since 1995 in England and Wales. Recent months may be incomplete because registrations lag the sale."}}, {"@type": "Question", "name": "Is there a price paid API?", "acceptedAnswer": {"@type": "Answer", "text": "HM Land Registry publishes the data as linked data with a SPARQL query page, and its JSON linked data requests returned sale records without a key when we tested them on 6 December 2026. It publishes no rate limit on the pages we read, so for heavy use, load the monthly files into your own database."}}, {"@type": "Question", "name": "How often is sold house prices data updated?", "acceptedAnswer": {"@type": "Answer", "text": "HM Land Registry updates price paid data on the 20th working day of each month. The release on 27 November 2026 added sales for September 2026. Because sales take about 2 weeks to 2 months to be registered, the two most recent months in any release are incomplete."}}, {"@type": "Question", "name": "Why is a sale missing from price paid data?", "acceptedAnswer": {"@type": "Answer", "text": "Some sales are not included. HM Land Registry leaves out transfers not for value, gifts, right to buy sales at a discount, transfers subject to an existing mortgage, share transfers such as on divorce, and compulsory purchases. A sale may also simply not be registered yet, since the lag can reach 2 months."}}]}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
+<script defer src="/assets/emo.js?v=d9c44d3bf6"></script>
+<script defer src="/js/analytics.js?v=26cb77b01c"></script>
+<script>window.__EMO_PREVIEW={};</script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+<header class="top"><div class="w">
+<a class="logo" href="/" aria-label="EarningMoneyOnline home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop class="lg1" offset="0"/><stop offset="1" stop-color="#f0bd3a"/></linearGradient></defs><circle cx="16" cy="16" r="14.5" fill="url(#lg)" stroke="rgba(255,255,255,.7)"/><circle cx="16" cy="16" r="11" fill="none" stroke="rgba(5,7,13,.25)" stroke-dasharray="2 2.4"/><text x="16" y="22" text-anchor="middle" font-family="system-ui,Arial" font-weight="800" font-size="17" fill="#05070d">&#163;</text></svg><span>Earning<b>Money</b>Online</span></a>
+<nav class="nav" aria-label="Categories"><a class="chip" href="/categories/save-money.html">Save Money</a><a class="chip" href="/categories/make-money.html" aria-current="page">Make Money</a><a class="chip" href="/categories/side-hustles.html">Side Hustles</a><a class="chip" href="/categories/work-career.html">Work &amp; Career</a><a class="chip" href="/categories/tools-reviews.html">Tools &amp; Reviews</a><a class="chip" href="/categories/uk-update.html">UK Update</a><a class="chip" href="/categories/affiliate-marketing.html">Affiliate</a><a class="chip" href="/categories/ai-tools.html">AI Tools</a></nav>
+</div></header>
+<main>
+<section class="ph ah"><div class="w">
+<p class="crumb"><a href="/">Home</a> &middot; <a href="/categories/make-money.html">Make Money</a></p>
+<span class="pill"><!--emo:tag-->Make Money<!--/emo:tag--></span>
+<h1><!--emo:h1-->Land Registry Price Paid Data: Free Sold Prices, Downloads and the API<!--/emo:h1--></h1>
+<div class="by"><span><!--emo:when-->Published 6 December 2026 · 8 min read · Figures checked December 2026<!--/emo:when--></span></div>
+</div></section>
+<article class="ab">
+
+<!--emo:body-->
+<p><strong>Land Registry price paid data is free: HM Land Registry publishes every residential sale in England and Wales lodged for registration since 1 January 1995.</strong> It is updated on the 20th working day of each month and released under the Open Government Licence. You can download it as CSV, search it by postcode in the official report builder, or query it as linked data. The newest release, of 27 November 2026, adds sales for September 2026.</p>
+<p>This guide is for developers, analysts and buyers who want sold house prices data rather than asking prices. Price data tells you what a street is worth. It does not tell you whether the street floods, which is why we pair it with our free <a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a> postcode check before anyone pays.</p>
+
+<div class="short-version"><strong>The short version</strong>
+<ul>
+<li>The data is free, under the Open Government Licence, with a fixed credit line you must show.</li>
+<li>Registrations lag sales by about <strong>2 weeks to 2 months</strong>, so the latest two months are incomplete.</li>
+<li>Gifts, right to buy sales at a discount and other transfers not for value are left out.</li>
+<li>The address fields carry Royal Mail and Ordnance Survey limits, so check your use case before you build a product.</li>
+</ul></div>
+
+<div class="toc"><strong>What this covers</strong>
+<ol>
+<li><a href="#figures">Land Registry price paid data in figures</a></li>
+<li><a href="#ways">Three ways to get sold house prices data</a></li>
+<li><a href="#api">Is there a price paid API?</a></li>
+<li><a href="#gaps">What the data leaves out</a></li>
+<li><a href="#risk">The risk of buying on price data alone</a></li>
+<li><a href="#steps">Before you offer: four checks by postcode</a></li>
+<li><a href="#faq">Frequently asked</a></li>
+</ol></div>
+
+<h2 id="figures">Land Registry price paid data in figures</h2>
+<p>We opened every source below on 6 December 2026.</p>
+<div class="tbl"><table><thead><tr><th>Fact</th><th>Figure</th><th>Source</th></tr></thead><tbody>
+<tr><td>Coverage</td><td>Sales in England and Wales lodged for registration, from 1 January 1995</td><td><a href="https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads" rel="noopener" target="_blank">HM Land Registry downloads</a></td></tr>
+<tr><td>Update schedule</td><td>20th working day of each month</td><td><a href="https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads" rel="noopener" target="_blank">HM Land Registry downloads</a></td></tr>
+<tr><td>Latest release</td><td>27 November 2026, with September 2026 sales</td><td><a href="https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads" rel="noopener" target="_blank">HM Land Registry downloads</a></td></tr>
+<tr><td>Size of each yearly file</td><td>115 MB to 230 MB</td><td><a href="https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads" rel="noopener" target="_blank">HM Land Registry downloads</a></td></tr>
+<tr><td>Lag between sale and registration</td><td>About 2 weeks to 2 months</td><td><a href="https://www.gov.uk/guidance/about-the-price-paid-data" rel="noopener" target="_blank">About the price paid data</a></td></tr>
+<tr><td>Average UK house price, September 2026</td><td>£273,000, up 1.2% in a year</td><td><a href="https://www.gov.uk/government/news/uk-house-price-index-for-september-2026" rel="noopener" target="_blank">UK House Price Index</a></td></tr>
+<tr><td>Average price, England and Wales, September 2026</td><td>£293,000 and £215,000</td><td><a href="https://www.gov.uk/government/news/uk-house-price-index-for-september-2026" rel="noopener" target="_blank">UK House Price Index</a></td></tr>
+<tr><td>Residential sales of £40,000 or more, September 2026</td><td>95,000, seasonally adjusted</td><td><a href="https://www.gov.uk/government/news/uk-house-price-index-for-september-2026" rel="noopener" target="_blank">UK House Price Index</a></td></tr>
+<tr><td>Properties in England at risk of flooding</td><td>About 6.2 million</td><td><a href="https://www.gov.uk/government/publications/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024" rel="noopener" target="_blank">Environment Agency, NaFRA 2024</a></td></tr>
+</tbody></table></div>
+
+<h2 id="ways">Three ways to get sold house prices data</h2>
+<p><strong>1. The bulk download.</strong> GOV.UK offers the complete file, yearly files and a monthly change file, as text or CSV. The files have no header row, so map the columns from the guidance: transaction ID, price, date, postcode, property type, new build flag, tenure, the address parts and a category.</p>
+<p><strong>2. The report builder.</strong> HM Land Registry's search at landregistry.data.gov.uk lets you filter by postcode, street, town, property type, new build, tenure, price range and dates. You can ask for at most 100 results, at most 1,000, or all. This is the easiest way to see house prices by postcode free, without writing code.</p>
+<p><strong>3. Linked data and SPARQL.</strong> The same site publishes the data as linked data and has a SPARQL query page for people who know the query language.</p>
+<p>The monthly change file matters if you keep your own copy. It carries a record status column, found only in the monthly file, which tells you how to apply each record to your own copy.</p>
+
+<h2 id="api">Is there a price paid API?</h2>
+<p>There is no separate keyed product, but the linked data site works like an open API. We tested a JSON request filtered by postcode on 6 December 2026. It returned sale records, with tenure and other fields, and needed no key or sign up.</p>
+<p>HM Land Registry does not publish a rate limit on the pages we read. Treat it gently. For anything bigger than a few lookups, load the monthly files into your own database and query that instead.</p>
+<p>The licence lets you build on it. The download page says the data is under the Open Government Licence, and asks you to show the line: Contains HM Land Registry data © Crown copyright and database right 2021.</p>
+<p>The catch is the addresses. Royal Mail and Ordnance Survey address data may be used for personal or non-commercial use, and to display residential property price information services. For other uses of the Royal Mail address data, the page says to contact Royal Mail. Our <a href="/articles/free-postcode-api-uk-options-and-limits.html">free postcode API guide</a> explains why addresses carry these limits.</p>
+
+<h2 id="gaps">What the data leaves out</h2>
+<p>A street with few results is not always a quiet street. The guidance lists sales that are excluded, including:</p>
+<ul>
+<li>sales not lodged with HM Land Registry, and transfers not for value;</li>
+<li>right to buy sales at a discount, and gifts;</li>
+<li>transfers subject to an existing mortgage, and share transfers such as on divorce;</li>
+<li>compulsory purchase and court ordered transfers.</li>
+</ul>
+<p>The category column helps too. Category A is a standard sale of one home at full value. Category B, identified from October 2013, covers repossessions, buy to let sales with a mortgage and sales to companies. Filter to A if you want a clean market price.</p>
+<p>Price paid data also says nothing about who owns a home today or what charges sit on it. For that you need the title register, covered in our guide to <a href="/articles/land-registry-title-check-cost-uk.html">the Land Registry title check</a>.</p>
+
+<h2 id="risk">The risk of buying on price data alone</h2>
+<p>Sold prices are a fair guide to value, but they hide two things that can cost a buyer heavily.</p>
+<p>The first is timing. Because registrations lag sales by up to 2 months, the newest deals are missing. In a market where prices rose just 1.2% across the UK in a year, a few recent lower sales can change what a fair offer looks like.</p>
+<p>The second is risk the price cannot show. The Environment Agency counts about 6.2 million properties in England at risk of flooding from rivers, the sea or surface water. It puts the average cost of flooding to a home at around £30,000. Two houses on the same street can sell for similar prices while only one sits in a surface water flow path.</p>
+
+<h2 id="steps">Before you offer: four checks by postcode</h2>
+<p>Use the price data for value, then check what it cannot show. <a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a> is our flood risk postcode check for homes in England. We read its live pages on 6 December 2026. It does not show house prices. The free check shows the Flood Zone, the surface water band and any live warning within 10 km, each with its date. A paid dated PDF report adds river gauges, warning areas, mortgage and insurance notes and a Flood Re checklist, for one payment with no account.</p>
+<ol>
+<li>Search the street's sold prices in the HM Land Registry report builder, filtered to standard Category A sales.</li>
+<li>Compare like with like: same property type, tenure and new build status, sold in the last 2 years.</li>
+<li>Run the postcode through <a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a> for the free flood zone and surface water answer.</li>
+<li>If the free answer shows risk, get the full report before you offer, and ask your insurer for a quote first.</li>
+</ol>
+<p>Our guide to <a href="/articles/postcode-check-before-moving-uk-what-to-look-up.html">what to look up before moving</a> lists the other free postcode checks.</p>
+
+<h2 id="faq">Frequently asked</h2>
+<p><strong>Is Land Registry price paid data free?</strong> Yes. HM Land Registry publishes price paid data for England and Wales free under the Open Government Licence. You can download the complete file, yearly or monthly files, or search it online. You must show the credit line it gives, and the address data has extra limits set by Royal Mail and Ordnance Survey.</p>
+<p><strong>How can I see house prices by postcode free?</strong> Use HM Land Registry's price paid report builder on landregistry.data.gov.uk. Type a postcode, choose the property type and dates, and ask for up to 100, 1,000 or all results. It shows sales registered since 1995 in England and Wales. Recent months may be incomplete because registrations lag the sale.</p>
+<p><strong>Is there a price paid API?</strong> HM Land Registry publishes the data as linked data with a SPARQL query page, and its JSON linked data requests returned sale records without a key when we tested them on 6 December 2026. It publishes no rate limit on the pages we read, so for heavy use, load the monthly files into your own database.</p>
+<p><strong>How often is sold house prices data updated?</strong> HM Land Registry updates price paid data on the 20th working day of each month. The release on 27 November 2026 added sales for September 2026. Because sales take about 2 weeks to 2 months to be registered, the two most recent months in any release are incomplete.</p>
+<p><strong>Why is a sale missing from price paid data?</strong> Some sales are not included. HM Land Registry leaves out transfers not for value, gifts, right to buy sales at a discount, transfers subject to an existing mortgage, share transfers such as on divorce, and compulsory purchases. A sale may also simply not be registered yet, since the lag can reach 2 months.</p>
+
+<div class="verdict"><h2>The verdict</h2>
+<p><strong>Land Registry price paid data is the most reliable free source of sold prices in England and Wales.</strong> Use the report builder for a street, the monthly files for a product, and the credit line in either case. Then check what the price cannot show, such as flood risk, before you make an offer.</p>
+</div>
+
+<div class="resources"><h3>Sources and further reading</h3>
+<ul>
+<li><a href="https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads" rel="noopener" target="_blank">Price Paid Data downloads, HM Land Registry, GOV.UK</a>. Coverage, update day, file sizes, licence and address limits.</li>
+<li><a href="https://www.gov.uk/guidance/about-the-price-paid-data" rel="noopener" target="_blank">About the price paid data, GOV.UK</a>. Fields, categories, exclusions and the time lag.</li>
+<li><a href="https://landregistry.data.gov.uk/app/ppd" rel="noopener" target="_blank">Search the price paid dataset, HM Land Registry</a>. The report builder.</li>
+<li><a href="https://www.gov.uk/government/news/uk-house-price-index-for-september-2026" rel="noopener" target="_blank">UK House Price Index for September 2026, GOV.UK</a>. Average prices and sales volumes.</li>
+<li><a href="https://www.gov.uk/government/publications/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024" rel="noopener" target="_blank">National assessment of flood and coastal erosion risk in England 2024</a> and the <a href="https://www.gov.uk/government/news/flood-action-week-households-need-to-know-their-flood-risk-after-2023s-record-breaking-weather" rel="noopener" target="_blank">Environment Agency, November 2023</a>. Flood figures.</li>
+<li><a href="https://floodriskpostcodecheck.co.uk" rel="noopener" target="_blank">FloodCheck UK</a>, our own site, read on 6 December 2026.</li>
+</ul></div>
+
+<div class="resources"><h3>More from this site</h3>
+<ul>
+<li><a href="/articles/make-money-from-apis-uk-freelance-and-products.html">Make money with APIs in the UK</a></li>
+<li><a href="/articles/epc-api-uk-how-to-get-epc-data.html">EPC API: how to get EPC data</a></li>
+<li><a href="/articles/flood-risk-postcode-check-england-before-you-buy-or-rent.html">Flood risk postcode check in England</a></li>
+</ul></div>
+<!--/emo:body-->
+<p class="own-note">EarningMoneyOnline and floodriskpostcodecheck.co.uk are both run by JAGAT IT UK LTD.</p>
+</article>
+</main>
+<footer class="ft live"><div class="w">
+<nav aria-label="Site"><a href="/calculators.html">Calculators</a><a href="/money-dates.html">Money dates</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></nav>
+<p>&copy; 2026 EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, company number 17474995. General guidance, not financial advice.</p>
+</div></footer>
+</body>
+</html>
