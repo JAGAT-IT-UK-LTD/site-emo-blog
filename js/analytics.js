@@ -62,7 +62,7 @@ if(document.readyState!=='loading'){ emoUiInit2(); } else { document.addEventLis
     bar.innerHTML =
       '<div style="flex:1 1 320px;min-width:240px;">We use cookies to measure how the site is used, ' +
       'via Google Analytics' + (skimId() ? ', and to credit the shops our links send you to' : '') + '. Nothing loads until you choose. See our ' +
-      '<a href="/privacy-policy.html" style="color:#e9c46a;text-decoration:underline;">privacy policy</a>.</div>' +
+      '<a href="/privacy/" style="color:#e9c46a;text-decoration:underline;">privacy policy</a>.</div>' +
       '<div style="display:flex;gap:8px;flex:0 0 auto;">' +
       '<button id="emo-cc-no" style="cursor:pointer;border:1px solid rgba(233,238,246,.4);background:transparent;color:#e9eef6;' +
       'padding:9px 16px;border-radius:8px;font-size:14px;">Reject</button>' +

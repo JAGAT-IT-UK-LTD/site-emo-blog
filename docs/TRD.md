@@ -35,6 +35,6 @@ uk-vps, static nginx container। Folder `/root/earningmoneyonline`, প্র�
 5. Font system stack, কোনো web font না।
 
 ## 8. আইন
-JAGAT IT UK LTD, company number 17474995, ICO ZC257468। Cookie consent আছে `js/analytics.js` এ, GA শুধু Accept এর পরে চলে। Privacy `/privacy/` আর `/privacy-policy.html`, terms `/terms/`, affiliate disclosure `/affiliate-disclosure.html`। নতুন footer এ trading name লাইন আর registered office।
+JAGAT IT UK LTD, company number 17474995, ICO ZC257468। Cookie consent আছে `js/analytics.js` এ, GA শুধু Accept এর পরে চলে। Privacy `/privacy/`, terms `/terms/`, affiliate disclosure `/affiliate-disclosure.html`। নতুন footer এ trading name লাইন আর registered office।
 
 Preview page এ `js/analytics.js` নেই, তাই preview তে GA বা cookie চলে না। Live করার সময় ওটা আবার যোগ হবে।
