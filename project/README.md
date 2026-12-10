@@ -111,6 +111,8 @@ Claude Code, GitHub Copilot; last push 2026-10-15
 2026-12-04, Claude Opus 5.5: five high impression, zero click pages rewritten for the queries Google shows them for (best cashback credit cards, best budget phone, driving licence fees, new garage door cost, jobs without a degree). New titles, answer first openings, comparison tables, FAQ, every figure checked today. tools/build-preview.py now uses the "Updated" date for JSON-LD dateModified.
 2026-12-03, Claude Opus 5.5: unslop polish pass (labels in sentence case, two calculator tiles centred, cookie bar and author avatar moved from the old green to indigo, no full stops on short subheadings).
 
+2026-12-10, Muse (subagent, workstream 3): About page guide count fixed — "more than 80 guides" → "more than 650 guides" (Task #79, PR #80, merged 4f55c520). Verified: 659 files in articles/, 651 article URLs in the live sitemap.
+
 ## Competitors
 TBC
 
