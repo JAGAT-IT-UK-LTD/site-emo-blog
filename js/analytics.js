@@ -160,7 +160,7 @@ if(document.readyState!=='loading'){ emoUiInit2(); } else { document.addEventLis
     var ab = document.createElement('div');
     ab.className='authorbox';
     ab.innerHTML = '<img src="'+AV+'" alt="Ruhul Amin"><div><h3>Ruhul Amin</h3>'+
-      '<p>Founder of EarningMoneyOnline.co.uk. Based in Hertfordshire, he writes UK money guides the way he wishes someone had explained them to him: with the actual numbers, the rules that apply, and the parts the adverts leave out. Every guide on this site is written and checked by hand.</p></div>';
+      '<p>Founder of EarningMoneyOnline.co.uk. He writes UK money guides the way he wishes someone had explained them to him: with the actual numbers, the rules that apply, and the parts the adverts leave out. Every guide on this site is written and checked by hand.</p></div>';
     body.appendChild(ab);
   });
 })();

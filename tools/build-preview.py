@@ -396,7 +396,7 @@ def homepage(idx):
              art_href("marriage-allowance-252-a-year-who-can-claim-uk.html"),
              art_href("warm-home-discount-150-who-gets-it-automatically-uk.html"))
     faq = [
-        ("Who writes these guides?", "Ruhul Amin, based in Hertfordshire. Every guide is written with the actual UK figures and the rules that apply."),
+        ("Who writes these guides?", "Ruhul Amin. Every guide is written with the actual UK figures and the rules that apply."),
         ("How are the numbers checked?", "Against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Each guide lists its sources at the end and says when the figures were checked."),
         ("How does the site make money?", 'Some links are affiliate links. If you buy through one, the site may earn a small commission at no extra cost to you. <a href="/affiliate-disclosure.html">Affiliate disclosure</a>.'),
         ("Is this financial advice?", "No. It is general guidance. Rates and rules change, so check the linked source before you act."),
