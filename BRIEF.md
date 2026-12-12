@@ -6,6 +6,7 @@ earningmoneyonline.co.uk, a plain HTML blog about earning money online (456 arti
 ## Where it is live
 - https://earningmoneyonline.co.uk, 200 on 6 Nov 2026. `www` also 200 (no redirect to the bare name).
 - No healthz (`/healthz` 404). Live `index.html` was byte for byte the same as `main` on 6 Nov 2026. Live sitemap and repo sitemap both have 410 URLs.
+- 12 Dec 2026: footer on every page shows only "EarningMoneyOnline is a trading name of JAGAT IT UK LTD." (no company number); number and office stay on Terms, Privacy, Contact (ICO on Privacy and Contact). Generator `tools/build-preview.py` footer() changed too. Test: `BASE=https://earningmoneyonline.co.uk bash scripts/test-footer.sh`.
 - 9 Nov 2026: R said go on, so every page now uses the new design (navy indigo Liquid Glass, articles as a book page in Literata). /preview/ stays as the test bed (noindex).
 
 ## Content state
