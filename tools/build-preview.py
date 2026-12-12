@@ -87,9 +87,9 @@ FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '0,7..72,400;0,7..72,700;1,7..72,400&display=swap" media="print" onload="this.media=\'all\'">\n'
         '<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@'
         '0,7..72,400;0,7..72,700;1,7..72,400&display=swap"></noscript>\n')
-TRADING = ("EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, "
-           "company number 17474995. Registered office: 164 High Street, London Colney, St Albans, "
-           "Hertfordshire, England, AL2 1QF.")
+# Footer rule (12 Dec 2026): the footer shows only the trading name; number, office and ICO live on
+# Terms, Privacy and Contact.
+TRADING = "EarningMoneyOnline is a trading name of JAGAT IT UK LTD."
 
 E = html.escape
 
@@ -350,7 +350,7 @@ def footer():
         '<button type="button" data-t="green" aria-pressed="false">B</button></div>\n')
     return """<footer class="ft%s"><div class="w">
 <nav aria-label="Site"><a href="/calculators.html">Calculators</a><a href="/money-dates.html">Money dates</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure.html">Affiliate disclosure</a></nav>
-<p>&copy; %d EarningMoneyOnline is a trading name of JAGAT IT UK LTD, registered in England and Wales, company number 17474995. General guidance, not financial advice.</p>
+<p>&copy; %d EarningMoneyOnline is a trading name of JAGAT IT UK LTD. General guidance, not financial advice.</p>
 </div></footer>
 %s</body>
 </html>
