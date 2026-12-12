@@ -9,6 +9,7 @@ earningmoneyonline.co.uk, a plain HTML blog about earning money online (456 arti
 - 9 Nov 2026: R said go on, so every page now uses the new design (navy indigo Liquid Glass, articles as a book page in Literata). /preview/ stays as the test bed (noindex).
 
 ## Content state
+- 12 Dec 2026: /contact.html scrolled sideways about 11 px at 375 wide (the support email is one long word inside the article card). Fix: `.ab a{overflow-wrap:anywhere}` in `preview/assets/glass.css`, pages rebuilt for the new CSS hash. Note: `/contact` without `.html` is a 404 (nginx serves only the file name); every site link uses `/contact.html`.
 - 9 Nov 2026: the 8 September articles are published (dated 9 Nov 2026, every figure checked again that day). Biggest fix: Severn Trent bills used water on 95% of supply, so the metered rate is £4.0945 a cubic metre, not £4.1758.
 - 9 Nov 2026: six articles whose dates had passed now say what happened: Budget 28 Oct 2026 (Chancellor John Healey; savings and property income tax 24/44/49% from April 2027; trading allowance £3,000; National Living Wage £13.21), Bank Rate 5 Nov 2026 (raised to 4%, vote 8 to 1, next decision 17 Dec), Bank Rate 17 Sep (held at 3.75%), two mortgage pieces, September CPI 3.5% and the April 2027 uprating. They are marked done in `data/improve-queue.json`.
 - `sitemap.xml` was missing 26 older articles as well; `tools/sync-sitemap-feed.py` adds every article and rebuilds `feed.xml` (newest 30). `feed.xml` had not changed since 21 Aug.
