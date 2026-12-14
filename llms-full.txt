@@ -1,6 +1,6 @@
 # EarningMoneyOnline — full guide list
 
-> Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD. This file lists all 672 guides on the site, grouped by category, newest first in each category. Updated 14 December 2026.
+> Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD. This file lists all 687 guides on the site, grouped by category, newest first in each category. Updated 14 December 2026.
 
 ## Tools
 - [UK money calculators](https://earningmoneyonline.co.uk/calculators.html): side hustle tax with the trading allowance, savings tax before and after April 2027, payback on any purchase, water meter costs
@@ -14,8 +14,9 @@
 - [Terms](https://earningmoneyonline.co.uk/terms/)
 
 
-## Save Money (219 guides)
+## Save Money (220 guides)
 
+- [Care Home Costs in 2026: Must You Sell Your House in the UK?](https://earningmoneyonline.co.uk/articles/care-home-costs-2026-must-you-sell-your-house-uk.html): Care home fees average £1,322 a week for residential care in late 2026. England capital limits, house disregards, deferred payments and help self-funders miss. (checked 2026-12-14)
 - [Why I Built SaveMoneyTricks: Scam Guides First, Saving Tips Second](https://earningmoneyonline.co.uk/articles/savemoneytricks-scam-guides-story-uk.html): The story behind savemoneytricks.co.uk, why its scam category came first, and the checks that save UK households the most money. (checked 2026-12-14)
 - [Credit Card Interest at 21.48%: What a £2,000 Christmas Balance Costs to Clear](https://earningmoneyonline.co.uk/articles/credit-card-interest-christmas-balance-cost-uk.html): Credit card interest averages 21.48% on balances charged interest (Bank of England, October 2026). A £2,000 Christmas balance costs £240.26 in interest to clear (checked 2026-12-09)
 - [Ghost Broker: 78% of Drivers Don't Know What One Is — How to Spot the Scam](https://earningmoneyonline.co.uk/articles/ghost-broker-car-insurance-fraud-uk.html): Ghost broker scam: 78% of UK adults don't know what a ghost broker is and only 18% know how to check a broker is legitimate (AA, December 2026). How the scam wo (checked 2026-12-09)
@@ -319,8 +320,12 @@
 - [Make Money With AI in the UK: Your First £1,000, and the Routes That Died](https://earningmoneyonline.co.uk/articles/make-money-with-ai-uk.html): UK contracts citing generative AI paid a median £563 a day in 2026, but AI written blog posts barely sell. Four routes to a first £1,000, with timelines. (checked 2026-08-18)
 - [Affiliate Marketing in the UK for Beginners: What It Really Pays in 2026](https://earningmoneyonline.co.uk/articles/affiliate-marketing-uk-beginners.html): Affiliate marketing UK for beginners: Amazon pays 0% to 6%, and most first years earn little. What it pays, the ASA rules, tax and a worked example. (checked 2026-07-21)
 
-## Side Hustles (46 guides)
+## Side Hustles (50 guides)
 
+- [What Sells on Vinted UK in Winter 2026: Real Margins on a £16.79 Sale](https://earningmoneyonline.co.uk/articles/what-sells-on-vinted-uk-winter-2026-real-margins.html): What sells on Vinted UK in winter 2026, with the £16.79 average sale, buyer fees, a £4 sourcing example, unsold stock, time costs and HMRC reporting explained. (checked 2026-12-14)
+- [TikTok Shop UK Seller Fees: What a £25 Product Really Leaves You](https://earningmoneyonline.co.uk/articles/tiktok-shop-uk-seller-fees-25-pound-product.html): TikTok Shop UK fees worked out on a £25 beauty product: 9% commission, affiliate costs, postage, returns, Black Friday 2026 growth and the risks behind the headlines. (checked 2026-12-14)
+- [Refurbished Phones and Laptops on eBay UK: The Real Margin After Fees and Faults](https://earningmoneyonline.co.uk/articles/refurbished-phones-laptops-ebay-uk-real-margin.html): Refurbished demand is growing on eBay UK, but a £250 phone bought for £200 leaves about £26.47 before returns. Fees, IMEI checks, battery risks and the honest verdict. (checked 2026-12-14)
+- [January Sales Reselling in the UK 2027: A Checklist for Buying Stock That Actually Sells](https://earningmoneyonline.co.uk/articles/january-sales-reselling-uk-2027-checklist.html): January 2027 reselling checklist: what to buy in the sales, eBay business fees for trainers, toys and consoles, a £60 worked example, returns and HMRC reporting. (checked 2026-12-14)
 - [Selling on Gumroad From the UK: Fees, the Free-First Funnel and What Actually Sells](https://earningmoneyonline.co.uk/articles/gumroad-uk-beginner-guide-fees-free-first-funnel.html): Gumroad UK guide: direct and Discover fees worked out in full, the free-first funnel, what actually sells, and the £1,000 trading allowance. (checked 2026-12-14)
 - [Selling Digital Products on Etsy From the UK: Fees, AI Rules and Realistic Earnings](https://earningmoneyonline.co.uk/articles/etsy-uk-beginner-guide-digital-products-fees.html): Etsy UK digital product fees explained: keep about £8.38 of a £10 sale, plus AI disclosure rules, banned products and realistic earnings scenarios. (checked 2026-12-14)
 - [Amazon KDP From the UK: Royalties, Niches and Realistic Earnings for Beginners](https://earningmoneyonline.co.uk/articles/amazon-kdp-uk-beginner-guide-royalties-niches.html): Amazon KDP UK beginner guide: 70% and 35% ebook royalties, paperback printing costs, niches, AI disclosure and realistic earnings ranges. (checked 2026-12-14)
@@ -368,8 +373,10 @@
 - [Declutter and Sell Your Stuff in the UK: Fees, Tax and Where to Sell](https://earningmoneyonline.co.uk/articles/declutter-and-sell-uk.html): Declutter and sell your stuff tax free. Platforms tell HMRC after 30 sales or about £1,700, but personal items are rarely taxed. Fees and where to sell. (checked 2026-07-21)
 - [Selling Retro Games in the UK: Where the Real Profit Is](https://earningmoneyonline.co.uk/articles/retro-gaming-resell-uk.html): Selling retro games in the UK: where to buy, what sells, how to spot fakes, eBay fees, and a worked month netting £302 for 26 hours. The honest maths. (checked 2026-07-21)
 
-## Work & Career (139 guides)
+## Work & Career (141 guides)
 
+- [Sponsor Licence Revoked as a Care Worker: The New Protection and the 120-Day Window](https://earningmoneyonline.co.uk/articles/sponsor-licence-revoked-care-worker-120-days-uk.html): Care sponsor revoked? The September 2026 Home Office guidance, the planned 120 days plus 60 days from 1 February 2027, switching salary floors, first-week checklist and agent fee red flags. (checked 2026-12-14)
+- [Care Worker Settlement: Five Years or Ten? Check Your First Application Date](https://earningmoneyonline.co.uk/articles/care-worker-settlement-5-years-10-years-2027-uk.html): Care worker settlement after the earned settlement reforms: the one-off five-year route for applications before 12 May 2025, the £25,000 earnings test, the £50,271 line and the dropped 15-year plan. (checked 2026-12-14)
 - [AI Jobs Pay in the UK: Prompt Engineers Up 19.2% — What It Actually Takes](https://earningmoneyonline.co.uk/articles/ai-jobs-pay-uk-2026.html): AI jobs pay in the UK: Prompt Engineer / AI App Dev median £87,500, up 19.2% in a year, AI / ML Engineer £70,000, up 15.1% (Langley James, December 2026). What (checked 2026-12-09)
 - [Immigration Salary List: 23 Jobs Lose the £33,400 Discount on 31 December 2026](https://earningmoneyonline.co.uk/articles/immigration-salary-list-31-december-2026-jobs-lose-discount-uk.html): The Immigration Salary List ends for 23 jobs on 31 December 2026: the Skilled Worker salary floor rises from £33,400 to £41,700, and the Graduate visa shrinks t (checked 2026-12-09)
 - [ADI Part 2 Driving Ability Test: Faults Allowed, Cost and How to Pass](https://earningmoneyonline.co.uk/articles/adi-part-2-driving-ability-test-faults-and-cost-uk.html): ADI part 2 is a one hour driving ability test: £111 a go, no more than 6 driving faults, 3 attempts, and only 55.3% of tests passed in 2025 to 2026. (checked 2026-12-06)
@@ -597,8 +604,9 @@
 - [Best AI tools for a UK small business in 2026: what is worth paying for](https://earningmoneyonline.co.uk/articles/best-ai-tools-uk-small-business.html): The best AI tools for a UK small business, priced today: Copilot from £13.80 a user, ChatGPT and Claude teams $20 a seat. What is worth it, what to cancel. (checked 2026-07-21)
 - [Best Budget Phone in the UK 2026: Five Cheap Picks That Last](https://earningmoneyonline.co.uk/articles/best-budget-smartphone-uk.html): The best budget phone in the UK is the £399 Pixel 9a, updated to 2032. See five cheap picks from £219 with update dates checked on maker sites. (checked 2026-07-21)
 
-## UK Update (61 guides)
+## UK Update (62 guides)
 
+- [NHS Waiting List 2026: The 18-Week Right, Work and Your Money](https://earningmoneyonline.co.uk/articles/nhs-waiting-list-2026-18-week-right-work-money-uk.html): 7.40 million NHS pathways were waiting in England in October 2026 and only 65.8% were within 18 weeks. Patient choice, cancellation slots, sick pay and travel help explained. (checked 2026-12-14)
 - [Selling Online This Christmas: When HMRC Needs to Know and the £1,000 Trading Allowance](https://earningmoneyonline.co.uk/articles/selling-online-christmas-2026-hmrc-1000-trading-allowance.html): Selling on eBay, Etsy, Vinted or Amazon this Christmas? How the £1,000 trading allowance works for 2026–27, when platforms report you to HMRC, and when to register for Self Assessment. (checked 2026-12-14)
 - [NHS News December 2026: Flu Surge, 98,434 Vacancies and the Sponsorship Deadlines](https://earningmoneyonline.co.uk/articles/nhs-news-december-2026-jobs-sponsorship-uk.html): NHS news for December 2026: flu hospitalisations almost double, 98,434 vacancies in England, Band 2 and Band 5 pay, and the 31 December 2026 sponsorship deadline for some (checked 2026-12-14)
 - [Self Assessment: File by 30 December 2026 to Pay a Bill Under £3,000 Through Your Tax Code](https://earningmoneyonline.co.uk/articles/self-assessment-30-december-2026-pay-through-tax-code-uk.html): File your 2025/26 Self Assessment return online by 11:59pm on 30 December 2026 and HMRC can collect a bill under £3,000 through your PAYE tax code over 12 month (checked 2026-12-09)
