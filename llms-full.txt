@@ -1,6 +1,6 @@
 # EarningMoneyOnline — full guide list
 
-> Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD. This file lists all 661 guides on the site, grouped by category, newest first in each category. Updated 14 December 2026.
+> Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD. This file lists all 664 guides on the site, grouped by category, newest first in each category. Updated 14 December 2026.
 
 ## Tools
 - [UK money calculators](https://earningmoneyonline.co.uk/calculators.html): side hustle tax with the trading allowance, savings tax before and after April 2027, payback on any purchase, water meter costs
@@ -235,8 +235,11 @@
 - [Best Cashback Credit Cards UK 2026: Six Cards Compared, and the Maths the Adverts Skip](https://earningmoneyonline.co.uk/articles/best-cashback-credit-cards-uk.html): Santander pays 3% on fuel and eating out in year one, Amex 0.5% on everyday spend. Most earn £30 to £150 a year. Cash withdrawals cost 3% — use a debit card. (checked 2026-07-21)
 - [How to Cut Energy Bills in the UK: What Really Saves Money](https://earningmoneyonline.co.uk/articles/cut-energy-bills-uk.html): The energy price cap is £1,723 a year until 31 December 2026. How to cut energy bills in the UK, the free fixes that save most, and help you can claim. (checked 2026-07-21)
 
-## Make Money (73 guides)
+## Make Money (76 guides)
 
+- [Amazon and eBay Product Research with AI: The Cross Matching Method](https://earningmoneyonline.co.uk/articles/amazon-ebay-product-research-ai-cross-matching-uk.html): Product research for Amazon FBA and eBay UK: cross-check Temu, eBay, Amazon, AliExpress and Alibaba, find bundle and language gaps, and run the maths before buying. (checked 2026-12-14)
+- [Trending Products Under £10 to Sell on Amazon and eBay UK](https://earningmoneyonline.co.uk/articles/trending-products-under-10-pounds-sell-uk.html): Trending products under £10 for Amazon and eBay UK: the size, weight, returns, seasonality and fees criteria that decide profit, example types and honest risks. (checked 2026-12-14)
+- [Trending Products Under £20 to Sell on Amazon and eBay UK](https://earningmoneyonline.co.uk/articles/trending-products-under-20-pounds-sell-uk.html): Trending products under £20 for Amazon and eBay UK: how the criteria shift from sub-£10 items, a worked margin example with ranges, example types and risks. (checked 2026-12-14)
 - [Confirmation Statement Late: Fines, Strike Off and How to Put It Right](https://earningmoneyonline.co.uk/articles/companies-house-confirmation-statement-late-uk.html): Confirmation statement late? No automatic penalty, but a fine of up to £5,000 and strike off are possible. The £50 fee, the deadlines and how to file. (checked 2026-12-06)
 - [EPC API: How to Get EPC Data, Bulk Downloads and the Licence Rules](https://earningmoneyonline.co.uk/articles/epc-api-uk-how-to-get-epc-data.html): EPC API access now runs through GOV.UK One Login: a bearer token, 6,000 calls every 5 minutes and bulk CSV files. Plus the address licence rule to respect. (checked 2026-12-06)
 - [Flood Risk API UK: Free Environment Agency Data, Flood Zones and the Licence](https://earningmoneyonline.co.uk/articles/flood-risk-api-uk-environment-agency-data.html): Flood risk API UK: the Environment Agency's flood monitoring API is free with no key and updates every 15 minutes. Flood zone downloads and licence rules. (checked 2026-12-06)
