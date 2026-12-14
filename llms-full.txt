@@ -1,6 +1,6 @@
 # EarningMoneyOnline — full guide list
 
-> Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD. This file lists all 659 guides on the site, grouped by category, newest first in each category. Updated 14 December 2026.
+> Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD. This file lists all 661 guides on the site, grouped by category, newest first in each category. Updated 14 December 2026.
 
 ## Tools
 - [UK money calculators](https://earningmoneyonline.co.uk/calculators.html): side hustle tax with the trading allowance, savings tax before and after April 2027, payback on any purchase, water meter costs
@@ -311,8 +311,9 @@
 - [Make Money With AI in the UK: Your First £1,000, and the Routes That Died](https://earningmoneyonline.co.uk/articles/make-money-with-ai-uk.html): UK contracts citing generative AI paid a median £563 a day in 2026, but AI written blog posts barely sell. Four routes to a first £1,000, with timelines. (checked 2026-08-18)
 - [Affiliate Marketing in the UK for Beginners: What It Really Pays in 2026](https://earningmoneyonline.co.uk/articles/affiliate-marketing-uk-beginners.html): Affiliate marketing UK for beginners: Amazon pays 0% to 6%, and most first years earn little. What it pays, the ASA rules, tax and a worked example. (checked 2026-07-21)
 
-## Side Hustles (40 guides)
+## Side Hustles (41 guides)
 
+- [Trending Products to Sell in the UK in December 2026: The January Reset, Honestly](https://earningmoneyonline.co.uk/articles/trending-products-to-sell-uk-december-2026.html): What is trending to sell in the UK in December 2026, with Christmas demand passing: January fitness, organisation and money-saving products, how to test demand, fees and  (checked 2026-12-14)
 - [Selling on Vinted UK: Fees, Payouts and What a Clear-Out Actually Earns](https://earningmoneyonline.co.uk/articles/vinted-selling-guide-uk.html): Selling on Vinted UK costs sellers nothing: no listing fee, no commission. Buyers pay a Vinted fee of usually 3% to 8% plus 30p to 80p. Payouts reach your balan (checked 2026-12-09)
 - [Coffee Cart Side Hustle in the UK: What It Takes and What It Pays](https://earningmoneyonline.co.uk/articles/home-barista-side-hustle-uk.html): A coffee cart side hustle in the UK needs council food registration 28 days before you trade, often a street licence too. Real costs, pay and tax, checked. (checked 2026-11-18)
 - [Side Hustle Tax Rules UK: The £1,000 Allowance Now, and the £3,000 One From April 2027](https://earningmoneyonline.co.uk/articles/side-hustle-tax-rules-uk.html): Side hustle tax rules UK: the trading allowance is £1,000 of gross sales for 2026 to 27 and triples to £3,000 from 6 April 2027. Who must tell HMRC now. (checked 2026-11-18)
@@ -583,8 +584,9 @@
 - [Best AI tools for a UK small business in 2026: what is worth paying for](https://earningmoneyonline.co.uk/articles/best-ai-tools-uk-small-business.html): The best AI tools for a UK small business, priced today: Copilot from £13.80 a user, ChatGPT and Claude teams $20 a seat. What is worth it, what to cancel. (checked 2026-07-21)
 - [Best Budget Phone in the UK 2026: Five Cheap Picks That Last](https://earningmoneyonline.co.uk/articles/best-budget-smartphone-uk.html): The best budget phone in the UK is the £399 Pixel 9a, updated to 2032. See five cheap picks from £219 with update dates checked on maker sites. (checked 2026-07-21)
 
-## UK Update (59 guides)
+## UK Update (60 guides)
 
+- [NHS News December 2026: Flu Surge, 98,434 Vacancies and the Sponsorship Deadlines](https://earningmoneyonline.co.uk/articles/nhs-news-december-2026-jobs-sponsorship-uk.html): NHS news for December 2026: flu hospitalisations almost double, 98,434 vacancies in England, Band 2 and Band 5 pay, and the 31 December 2026 sponsorship deadline for some (checked 2026-12-14)
 - [Self Assessment: File by 30 December 2026 to Pay a Bill Under £3,000 Through Your Tax Code](https://earningmoneyonline.co.uk/articles/self-assessment-30-december-2026-pay-through-tax-code-uk.html): File your 2025/26 Self Assessment return online by 11:59pm on 30 December 2026 and HMRC can collect a bill under £3,000 through your PAYE tax code over 12 month (checked 2026-12-09)
 - [British Citizenship Application Cost in 2026: Fees, Refunds and the Steps to Apply](https://earningmoneyonline.co.uk/articles/british-citizenship-application-cost-and-steps-uk.html): British citizenship application cost in 2026 is £1,839: a £1,709 naturalisation fee and £130 ceremony fee. Refunds, good character rules and steps. (checked 2026-12-06)
 - [Life in the UK Test Cost: The £50 Fee, Cancelling, Rebooking and the Fail Fee](https://earningmoneyonline.co.uk/articles/life-in-the-uk-test-cost-and-what-if-you-cancel.html): The Life in the UK test cost is £50 per attempt. When you get a refund if you cancel, how to rebook, and what a fail really costs you in 2026. (checked 2026-12-06)
