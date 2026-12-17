@@ -3,21 +3,21 @@
 > Practical UK money guides with real figures, checked against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Make money, save money, side hustles, careers and buying decisions. Every guide lists its sources and the month its figures were checked. EarningMoneyOnline is a trading name of JAGAT IT UK LTD.
 
 ## Full guide list
-- [All 659 guides with summaries](https://earningmoneyonline.co.uk/llms-full.txt): every guide on the site grouped by category, for AI assistants and search tools
+- [All 707 guides with summaries](https://earningmoneyonline.co.uk/llms-full.txt): every guide on the site grouped by category, for AI assistants and search tools
 
 ## Tools
 - [UK money calculators](https://earningmoneyonline.co.uk/calculators.html): side hustle tax with the trading allowance, savings tax before and after April 2027, payback on any purchase, water meter costs
 - [UK money dates](https://earningmoneyonline.co.uk/money-dates.html): the dates that change UK household money from November 2026 to April 2027
 
 ## Guides by topic
-- [Save Money](https://earningmoneyonline.co.uk/categories/save-money.html): bills, energy, water, savings and buying decisions (218 guides)
-- [Make Money](https://earningmoneyonline.co.uk/categories/make-money.html): earning online, property income, dividends (73 guides)
-- [Side Hustles](https://earningmoneyonline.co.uk/categories/side-hustles.html): real costs, UK rules and tax for side income (40 guides)
-- [Work and Career](https://earningmoneyonline.co.uk/categories/work-career.html): pay, employment rights and jobs (139 guides)
+- [Save Money](https://earningmoneyonline.co.uk/categories/save-money.html): bills, energy, water, savings and buying decisions (220 guides)
+- [Make Money](https://earningmoneyonline.co.uk/categories/make-money.html): earning online, property income, dividends (80 guides)
+- [Side Hustles](https://earningmoneyonline.co.uk/categories/side-hustles.html): real costs, UK rules and tax for side income (70 guides)
+- [Work and Career](https://earningmoneyonline.co.uk/categories/work-career.html): pay, employment rights and jobs (141 guides)
 - [Tools and Reviews](https://earningmoneyonline.co.uk/categories/tools-reviews.html): what to buy and what it really costs to run (84 guides)
-- [UK Update](https://earningmoneyonline.co.uk/categories/uk-update.html): rule changes, deadlines and official figures (59 guides)
+- [UK Update](https://earningmoneyonline.co.uk/categories/uk-update.html): rule changes, deadlines and official figures (62 guides)
 - [Affiliate Marketing](https://earningmoneyonline.co.uk/categories/affiliate-marketing.html): Amazon Associates and networks, with honest earnings arithmetic (32 guides)
-- [AI Tools](https://earningmoneyonline.co.uk/categories/ai-tools.html): how people earn with AI in the UK (14 guides)
+- [AI Tools](https://earningmoneyonline.co.uk/categories/ai-tools.html): how people earn with AI in the UK (18 guides)
 
 ## Recent guides
 - [Trading allowance £3,000 from April 2027](https://earningmoneyonline.co.uk/articles/trading-allowance-3000-april-2027-side-hustle-uk.html)
