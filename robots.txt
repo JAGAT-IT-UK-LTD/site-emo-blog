@@ -1,3 +1,30 @@
+# Search and AI crawlers named with Allow (GEO baseline, ai-memory GEO-BASELINE.md, 18 Dec 2026).
+# A named group replaces the * group, so the private paths are repeated here.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /studio/
+Disallow: /leadgen/
+Disallow: /preview/
+Disallow: /docs/
+Disallow: /tools/
+Disallow: /data/
+Disallow: /project/
+Disallow: /.github/
+Disallow: /*.md$
+Disallow: /*.py$
+
 User-agent: *
 Allow: /
 Disallow: /studio/
