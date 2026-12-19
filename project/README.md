@@ -113,6 +113,8 @@ Claude Code, GitHub Copilot; last push 2026-10-15
 
 2026-12-10, Muse workstream-5: 8 Dec 2026 articles (PR #77) wired into sitemap.xml (674 URLs), feed.xml (newest 30) and their category pages (659 articles linked); fixed their broken 404 cover.jpg image (og/twitter/JSON-LD) with topical Pexels images. 7 of 8 were unindexed on site: checks. assets/search.json update still pending (GitHub MCP CLI argument limit).
 
+2026-12-19, Claude Sonnet 5.5 (R's order): ElevenLabs affiliate link added. Three new articles (make-money-with-ai-voiceovers-uk-2026, elevenlabs-review-uk-creators-plans-uses-limits, faceless-youtube-channel-ai-voice-uk-step-by-step) and tool cards in six existing AI and YouTube articles. Every page with the link opens with an "Ad: This article contains affiliate links..." label; links use rel="sponsored nofollow noopener" and open in a new tab. affiliate-disclosure.html names ElevenLabs.
+
 ## Competitors
 TBC
 

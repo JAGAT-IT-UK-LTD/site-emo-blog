@@ -35,6 +35,8 @@ earningmoneyonline.co.uk, a plain HTML blog about earning money online (456 arti
 - Skimlinks: written about in articles, but its script is not on the site, so it earns nothing.
 - GA4 id G-GQ2B6EM9YC loads only after cookie consent.
 
+- ElevenLabs (19 Dec 2026, R's order): affiliate link `https://try.elevenlabs.io/0d567pqkunsa` (partner programme link; it redirects to elevenlabs.io with a partner key; HEAD requests return 404, GET returns 200). Used in 3 new articles (`make-money-with-ai-voiceovers-uk-2026`, `elevenlabs-review-uk-creators-plans-uses-limits`, `faceless-youtube-channel-ai-voice-uk-step-by-step`) and 6 older ones (`ai-side-hustles-that-actually-pay-uk-2026`, `make-money-with-ai-uk`, `how-to-make-money-with-ai-uk-depth-guide`, `trending-ai-tools-free-tiers-earn-uk-december-2026`, `youtube-earnings-uk`, `best-ai-tools-uk-small-business`). Rules: an "Ad:" label at the top of each page, `rel="sponsored nofollow noopener"`, new tab, no income claims. Plan facts were read from elevenlabs.io on 18 Dec 2026 (USD, excluding tax; free plan non-commercial with attribution); recheck before editing. Not tested: no clicks, signups or commission are visible yet, and the affiliate dashboard is R's.
+
 ## Affiliate next steps
 See `docs/AFFILIATE-SETUP.md`: Awin shortlist of 12 checked programmes, profile text, and the Skimlinks steps. The site loads Skimlinks only after cookie consent once `data/affiliate.json` has an ID.
 

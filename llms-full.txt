@@ -320,8 +320,10 @@
 - [Make Money With AI in the UK: Your First £1,000, and the Routes That Died](https://earningmoneyonline.co.uk/articles/make-money-with-ai-uk.html): UK contracts citing generative AI paid a median £563 a day in 2026, but AI written blog posts barely sell. Four routes to a first £1,000, with timelines. (checked 2026-08-18)
 - [Affiliate Marketing in the UK for Beginners: What It Really Pays in 2026](https://earningmoneyonline.co.uk/articles/affiliate-marketing-uk-beginners.html): Affiliate marketing UK for beginners: Amazon pays 0% to 6%, and most first years earn little. What it pays, the ASA rules, tax and a worked example. (checked 2026-07-21)
 
-## Side Hustles (50 guides)
+## Side Hustles (52 guides)
 
+- [Make Money With AI Voiceovers in the UK: A 2026 Guide](https://earningmoneyonline.co.uk/articles/make-money-with-ai-voiceovers-uk-2026.html): How to sell AI voiceover work in the UK: what clients pay for, the licence and consent rules, tool costs from $6 a month, and a first job to test.
+- [Faceless YouTube Channel With an AI Voice: UK Step by Step](https://earningmoneyonline.co.uk/articles/faceless-youtube-channel-ai-voice-uk-step-by-step.html): How to start a faceless YouTube channel with an AI voice from the UK: YouTube's rules on AI and mass-produced content, tool costs, a weekly workflow and tax.
 - [What Sells on Vinted UK in Winter 2026: Real Margins on a £16.79 Sale](https://earningmoneyonline.co.uk/articles/what-sells-on-vinted-uk-winter-2026-real-margins.html): What sells on Vinted UK in winter 2026, with the £16.79 average sale, buyer fees, a £4 sourcing example, unsold stock, time costs and HMRC reporting explained. (checked 2026-12-14)
 - [TikTok Shop UK Seller Fees: What a £25 Product Really Leaves You](https://earningmoneyonline.co.uk/articles/tiktok-shop-uk-seller-fees-25-pound-product.html): TikTok Shop UK fees worked out on a £25 beauty product: 9% commission, affiliate costs, postage, returns, Black Friday 2026 growth and the risks behind the headlines. (checked 2026-12-14)
 - [Refurbished Phones and Laptops on eBay UK: The Real Margin After Fees and Faults](https://earningmoneyonline.co.uk/articles/refurbished-phones-laptops-ebay-uk-real-margin.html): Refurbished demand is growing on eBay UK, but a £250 phone bought for £200 leaves about £26.47 before returns. Fees, IMEI checks, battery risks and the honest verdict. (checked 2026-12-14)
@@ -517,8 +519,9 @@
 - [Frozen Tax Thresholds UK: Why a Pay Rise Now Costs You More](https://earningmoneyonline.co.uk/articles/frozen-tax-thresholds-uk.html): Personal allowance £12,570 and the 40% line £50,270 are frozen to April 2031. HMRC projects 7.7m higher rate payers. Check your hit and four legal fixes. (checked 2026-08-18)
 - [Salary Sacrifice UK: The Payslip Trick Most Employees Never Ask About](https://earningmoneyonline.co.uk/articles/salary-sacrifice-uk.html): Salary sacrifice saves 8% NI on basic rate pay and 2% above £50,270. From April 2029 only £2,000 a year stays NI free. See the sums and the traps first. (checked 2026-08-18)
 
-## Tools & Reviews (84 guides)
+## Tools & Reviews (85 guides)
 
+- [ElevenLabs Review for UK Creators: Plans, Uses and Limits](https://earningmoneyonline.co.uk/articles/elevenlabs-review-uk-creators-plans-uses-limits.html): ElevenLabs reviewed for UK creators: the six plans in dollars, what credits buy, voice cloning and dubbing, and the limits that catch free users out.
 - [Missed Care Visits in Homecare: The Risk, the Rules and How to Stop Them](https://earningmoneyonline.co.uk/articles/missed-care-visits-homecare-risk-and-cqc.html): Missed care visits cost homecare agencies refunds, £300 Ombudsman awards and CQC risk. See 2026 cases, late calls, double handed calls and the fixes. (checked 2026-12-06)
 - [Care Home Rota Software for Small Homes: What It Must Check Before You Pay](https://earningmoneyonline.co.uk/articles/care-home-staff-rota-software-small-homes-uk.html): Care home rota software must keep staff inside the 48 hour average and 11 hour rest rules, and show gaps before you need agency cover. What to compare. (checked 2026-12-05)
 - [DVLA API Key: How to Get Free Access to the Vehicle Enquiry Service, and Its Limits](https://earningmoneyonline.co.uk/articles/dvla-api-key-free-vehicle-enquiry-service.html): DVLA API key for the Vehicle Enquiry Service: free today, 2 requests a second, one key per company. What it returns, how to apply, and the risks. (checked 2026-12-05)
