@@ -71,6 +71,11 @@ def articles():
         title = re.search(r"<title>(.*?)</title>", s, re.S)
         desc = re.search(r'<meta name="description" content="([^"]*)"', s)
         rt = re.search(r"(\d+) min read", w)
+        # A merged duplicate points its canonical at the guide it was merged into (19 Dec 2026 audit):
+        # it stays reachable for old links but leaves the sitemap and feed.
+        canon = re.search(r'<link rel="canonical" href="([^"]*)"', s)
+        if canon and canon.group(1) != "%s/articles/%s" % (SITE, f):
+            continue
         out.append({"f": f, "pub": pub, "upd": upd or pub, "tag": text(tag.group(1)) if tag else "",
                     "title": text(h1.group(1)) if h1 else text(title.group(1) if title else f),
                     "desc": text(desc.group(1)) if desc else "", "rt": rt.group(1) if rt else ""})
@@ -100,6 +105,8 @@ def set_lastmod(s, loc, old, new):
 
 def sync_sitemap(arts, check):
     s = dedupe(read("sitemap.xml"))
+    own = {"%s/articles/%s" % (SITE, a["f"]) for a in arts}
+    s = URL_BLOCK.sub(lambda m: "" if "/articles/" in m.group(1) and m.group(1) not in own else m.group(0), s)
     have = dict(re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", s))
     missing, bumped = [], 0
     for a in arts:

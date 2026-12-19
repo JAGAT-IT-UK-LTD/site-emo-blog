@@ -396,7 +396,7 @@ def homepage(idx):
              art_href("marriage-allowance-252-a-year-who-can-claim-uk.html"),
              art_href("warm-home-discount-150-who-gets-it-automatically-uk.html"))
     faq = [
-        ("Who writes these guides?", "Ruhul Amin. Every guide is written with the actual UK figures and the rules that apply."),
+        ("Who is behind these guides?", "The site is run by Ruhul Amin for JAGAT IT UK LTD. Guides are drafted with the help of AI tools. Each guide links the official sources for its figures and shows when they were checked."),
         ("How are the numbers checked?", "Against official sources such as GOV.UK, HMRC, Ofgem and the Bank of England. Each guide lists its sources at the end and says when the figures were checked."),
         ("How does the site make money?", 'Some links are affiliate links. If you buy through one, the site may earn a small commission at no extra cost to you. <a href="/affiliate-disclosure.html">Affiliate disclosure</a>.'),
         ("Is this financial advice?", "No. It is general guidance. Rates and rules change, so check the linked source before you act."),
@@ -448,7 +448,10 @@ def homepage(idx):
        tiles, BASE, icon("calc"), BASE, icon("cal"), latest, BASE, faq_html)
     if LIVE:
         meta = head_meta(read("index.html"))
-        write("index.html", head(meta, ld_json(meta)) + body + footer())
+        faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a).strip()}} for q, a in faq]}
+        faq_ld = '<script type="application/ld+json">%s</script>\n' % json.dumps(faq_ld, ensure_ascii=False).replace("</", "<\\/")
+        write("index.html", head(meta, ld_json(meta) + faq_ld) + body + footer())
         return
     else:
         meta = ('<title>Earning Money Online UK | Make more, spend less</title>\n'

@@ -37,6 +37,14 @@ earningmoneyonline.co.uk, a plain HTML blog about earning money online (456 arti
 
 - ElevenLabs (19 Dec 2026, R's order): affiliate link `https://try.elevenlabs.io/0d567pqkunsa` (partner programme link; it redirects to elevenlabs.io with a partner key; HEAD requests return 404, GET returns 200). Used in 3 new articles (`make-money-with-ai-voiceovers-uk-2026`, `elevenlabs-review-uk-creators-plans-uses-limits`, `faceless-youtube-channel-ai-voice-uk-step-by-step`) and 6 older ones (`ai-side-hustles-that-actually-pay-uk-2026`, `make-money-with-ai-uk`, `how-to-make-money-with-ai-uk-depth-guide`, `trending-ai-tools-free-tiers-earn-uk-december-2026`, `youtube-earnings-uk`, `best-ai-tools-uk-small-business`). Rules: an "Ad:" label at the top of each page, `rel="sponsored nofollow noopener"`, new tab, no income claims. Plan facts were read from elevenlabs.io on 18 Dec 2026 (USD, excluding tax; free plan non-commercial with attribution); recheck before editing. Not tested: no clicks, signups or commission are visible yet, and the affiliate dashboard is R's.
 
+## Audit 19 Dec 2026 (Claude Opus 5.5)
+- Google: impressions fell from about 580 a day (23 Nov) to 134 (24 Nov) and about 25 a day from 25 Nov. Pages that ranked stay indexed (11 of 12 sampled) but sit lower (for example Tesco vs Nectar position 21 to 57). 31% of the old impressions came from one page at position 77 (best cashback credit cards). Clicks were never more than 42 in 28 days.
+- URL Inspection sample, 19 Dec: 0 of 14 December articles indexed (8 unknown to Google, 6 discovered not crawled); 7 of 10 random September articles still unknown to Google.
+- The n8n article workflow is skipped every day (repo variable EMO_N8N_ARTICLES is not on). December articles came from hand batches (125 on 5 Dec, 48 on 14 Dec).
+- Fixed: about and author pages no longer claim every guide is written by hand or that the site publishes a handful a week; they say guides are drafted with AI tools. Home town removed again (schema homeLocation). Homepage rebuilt (710 guides, newest guides, FAQ schema kept). Three exact duplicate topics now point their canonical at the stronger guide and left the sitemap: induction-vs-gas-hob, fix-your-mortgage-now-or-wait-september-2026, energy-price-cap-1723. Category counts corrected.
+- Warning: `tools/build-preview.py --live` overwrites hand edits on articles (author url and sameAs in Article JSON-LD), category hub intros and the about Person schema. Rebuild only index.html, or port those edits into the generator first.
+- Still open: repo files (BRIEF.md, docs/, tools/) are public on the live site; www does not redirect to the bare domain; about 527 followed links to about 30 sister sites.
+
 ## Affiliate next steps
 See `docs/AFFILIATE-SETUP.md`: Awin shortlist of 12 checked programmes, profile text, and the Skimlinks steps. The site loads Skimlinks only after cookie consent once `data/affiliate.json` has an ID.
 
