@@ -115,6 +115,8 @@ Claude Code, GitHub Copilot; last push 2026-10-15
 
 2026-12-19, Claude Sonnet 5.5 (R's order): ElevenLabs affiliate link added. Three new articles (make-money-with-ai-voiceovers-uk-2026, elevenlabs-review-uk-creators-plans-uses-limits, faceless-youtube-channel-ai-voice-uk-step-by-step) and tool cards in six existing AI and YouTube articles. Every page with the link opens with an "Ad: This article contains affiliate links..." label; links use rel="sponsored nofollow noopener" and open in a new tab. affiliate-disclosure.html names ElevenLabs.
 
+2026-12-24, Claude Opus 5.5 (Email Desk task): ismybillfair (Awin 130561) tool card with Ad note in broadband-price-rises-uk-true-cost and switch-and-save-bills-uk; Awin section on the affiliate disclosure page. Search Console noindex email checked: every sitemap URL is indexable live; the noindex pages are /preview/ and the old privacy-policy.html, both on purpose. Note: tools/build-preview.py --live no longer matches main (it would rewrite 724 files and drop PR 109 changes), so it was not run.
+
 ## Competitors
 TBC
 
