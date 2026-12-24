@@ -76,6 +76,9 @@ def articles():
         canon = re.search(r'<link rel="canonical" href="([^"]*)"', s)
         if canon and canon.group(1) != "%s/articles/%s" % (SITE, f):
             continue
+        # Hidden from Google (data/google-noindex.txt, tools/google_index.py): stays out of the sitemap and feed.
+        if '<meta name="googlebot" content="noindex">' in s:
+            continue
         out.append({"f": f, "pub": pub, "upd": upd or pub, "tag": text(tag.group(1)) if tag else "",
                     "title": text(h1.group(1)) if h1 else text(title.group(1) if title else f),
                     "desc": text(desc.group(1)) if desc else "", "rt": rt.group(1) if rt else ""})
