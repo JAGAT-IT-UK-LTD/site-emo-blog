@@ -46,12 +46,10 @@ earningmoneyonline.co.uk, a plain HTML blog about earning money online (456 arti
 - Warning: `tools/build-preview.py --live` overwrites hand edits on articles (author url and sameAs in Article JSON-LD), category hub intros and the about Person schema. Rebuild only index.html, or port those edits into the generator first.
 - Still open: repo files (BRIEF.md, docs/, tools/) are public on the live site; www does not redirect to the bare domain; about 527 followed links to about 30 sister sites.
 
-## Google focus, 24 Dec 2026 (R's yes)
-- R: no new articles for now; fix what Google does not index and bring visitors.
-- 360 of 710 articles had never been shown by Google once. 279 of them now carry `<meta name="googlebot" content="noindex">` and left sitemap.xml and feed.xml (724 to 445 URLs). Bing, Yahoo and DuckDuckGo ignore that tag, and they bring most of the visits (GA4, 9 Nov: Bing 170, Yahoo 103, DuckDuckGo 43, Google 12 sessions).
-- Same day recheck over all 16 months, every search type: 9 pages went back to Google (1 had 4 impressions, 8 had a visit with a Google referrer in the server log), so 270 are hidden. Limits: Search Console holds this site only from 14 Oct 2026, and 180 of the hidden pages were published in December, during the drop, so Google never had a fair look at them.
-- Left open to Google: every article with a sponsored link, and 15 core earning-money guides.
-- List: `data/google-noindex.txt`. Take a line out and run `python3 -I tools/google_index.py` to open a page again; `--check` fails when pages or sitemap are out of step.
+## No hiding, 24 Dec 2026 (R)
+- R: articles are written to bring visitors, so the job is to get them shown, not to hide them. For a short time that day 279 articles carried a Google-only noindex (PR 113, 115); all of it was reversed.
+- Anything that hides, removes or unlists many pages goes to R first, with the number.
+- Next: find the reason per page in Search Console, then improve 10 to 20 pages at a time and compare after two weeks.
 
 ## Affiliate next steps
 See `docs/AFFILIATE-SETUP.md`: Awin shortlist of 12 checked programmes, profile text, and the Skimlinks steps. The site loads Skimlinks only after cookie consent once `data/affiliate.json` has an ID.
